@@ -1,4 +1,5 @@
-URL https://euraxess.ec.europa.eu/jobs/search allowed True n 10
+['Disallow: /index.php/search/', '# Disallow any search with parameter.', '# Optionally block PDFs if not important for search', 'Allow: /webinars/search', 'Allow: /extranet/centres/search', 'Allow: /jobs/hosting/search?page=', 'Allow: /jobs/search?page=', 'Allow: /funding/search?page=']
+URL https://euraxess.ec.europa.eu/jobs/search?page=1 allowed True n 10
     /jobs/486473 PhD Transformation Studies Art x Science joint programme of the University of Ap
     /jobs/486472 Architect-Researcher for the implementation of a European project
     /jobs/486471 Development of a Lunar Inter-Asset Network (Diciembre Extra 7)
@@ -9,10 +10,7 @@ URL https://euraxess.ec.europa.eu/jobs/search allowed True n 10
     /jobs/486433 Postdoctoral Researcher in Autonomous Superconducting Quantum Processors
     /jobs/486434 Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum 
     /jobs/486435 Assistant Professor, Marketing
-FORMS ['<form class="ecl-search-form ecl-site-header__search ecl-search-form__global-search ecl-search-form__mini" role="search" action="&#x2F;search" method="GET" accept-charset="UTF-8" data-ecl-search-form="" id="gl-search">', '<form class="ecl-search-form list-page-search ecl-form" data-drupal-selector="rtd-euraxess-portal-oe-list-page-search" action="/jobs/search" method="post" id="rtd-euraxess-portal-oe-list-page-search" accept-charset="UTF-8">', '<form class="oe-list-pages-facets-form ecl-form" data-drupal-selector="oe-list-pages-facets-form" action="/jobs/search" method="post" id="oe-list-pages-facets-form" accept-charset="UTF-8">', '<form class="oe-list-pages-sort-form ecl-form" data-drupal-selector="oe-list-pages-sort-form" action="/jobs/search" method="post" id="oe-list-pages-sort-form" accept-charset="UTF-8">']
-INPUTS ['keys', 'keywords', 'search_entity', 'form_build_id', 'form_id', 'offer_type[]', 'job_country[]', 'job_research_field[]', 'job_research_profile[]', 'job_organisation_type[]', 'positions[]', 'job_is_eu_founded[]', 'offer_funding_type[]', 'field_offer_category[]', 'form_build_id', 'form_id', 'form_build_id', 'form_id']
-LINKS ['/information/search?f%5B0%5D=information_topic_topic%3A877', '/jobs/search?f%5B0%5D=job_is_eu_founded%3A555', '/jobs/search?f%5B0%5D=job_is_eu_founded%3A6026', '/jobs/search?f%5B0%5D=job_is_eu_founded%3A6050', '/jobs/search?f%5B0%5D=job_research_field%3A117', '/jobs/search?f%5B0%5D=job_research_field%3A164', '/jobs/search?f%5B0%5D=job_research_field%3A21', '/jobs/search?f%5B0%5D=job_research_field%3A219', '/jobs/search?f%5B0%5D=job_research_field%3A23', '/jobs/search?f%5B0%5D=job_research_field%3A332', '/jobs/search?f%5B0%5D=job_research_field%3A345', '/jobs/search?f%5B0%5D=job_research_field%3A3485', '/jobs/search?f%5B0%5D=job_research_field%3A38', '/jobs/search?f%5B0%5D=job_research_field%3A78', '/jobs/search?f%5B0%5D=job_research_profile%3A447', '/jobs/search?f%5B0%5D=job_research_profile%3A448', '/jobs/search?f%5B0%5D=job_research_profile%3A449', '/jobs/search?f%5B0%5D=job_research_profile%3A450', '/jobs/search?f%5B0%5D=offer_type%3Afunding', '/jobs/search?f%5B0%5D=offer_type%3Ahosting', '/jobs/search?f%5B0%5D=offer_type%3Ajob_offer', '?page=1', '?page=2', '?page=658']
-URL https://euraxess.ec.europa.eu/jobs/search?keywords=assistant+professor&page=1 allowed True n 10
+URL https://euraxess.ec.europa.eu/jobs/search?page=2 allowed True n 10
     /jobs/486473 PhD Transformation Studies Art x Science joint programme of the University of Ap
     /jobs/486472 Architect-Researcher for the implementation of a European project
     /jobs/486471 Development of a Lunar Inter-Asset Network (Diciembre Extra 7)
@@ -23,7 +21,7 @@ URL https://euraxess.ec.europa.eu/jobs/search?keywords=assistant+professor&page=
     /jobs/486433 Postdoctoral Researcher in Autonomous Superconducting Quantum Processors
     /jobs/486434 Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum 
     /jobs/486435 Assistant Professor, Marketing
-URL https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=keywords%3Aassistant%20professor allowed True n 10
+URL https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=job_research_profile%3A447 allowed True n 10
     /jobs/486473 PhD Transformation Studies Art x Science joint programme of the University of Ap
     /jobs/486472 Architect-Researcher for the implementation of a European project
     /jobs/486471 Development of a Lunar Inter-Asset Network (Diciembre Extra 7)
@@ -34,7 +32,7 @@ URL https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=keywords%3Aassistant%20pr
     /jobs/486433 Postdoctoral Researcher in Autonomous Superconducting Quantum Processors
     /jobs/486434 Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum 
     /jobs/486435 Assistant Professor, Marketing
-URL https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=keywords%3Aassistant%20professor&page=1 allowed True n 10
+URL https://euraxess.ec.europa.eu/jobs/search?page=60 allowed True n 10
     /jobs/486473 PhD Transformation Studies Art x Science joint programme of the University of Ap
     /jobs/486472 Architect-Researcher for the implementation of a European project
     /jobs/486471 Development of a Lunar Inter-Asset Network (Diciembre Extra 7)
