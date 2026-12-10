@@ -8,6 +8,7 @@ import datetime as dt
 import email.utils
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -15,7 +16,7 @@ import urllib.parse
 import urllib.request
 import uuid
 
-UA = "open-calls-tracker/1.0 (+https://github.com/Khan-Mohammad-Habibullah/Job-and-Funding)"
+UA = "Mozilla/5.0 (compatible; open-calls-tracker/1.0; +https://github.com/Khan-Mohammad-Habibullah/Job-and-Funding)"
 TODAY = dt.date.today()
 OUT = "data/auto.json"
 CACHE = "data/grantsgov_cache.json"
@@ -403,7 +404,7 @@ def vinnova():
 
 
 def sitevision(funder, url, host):
-    """Forte and Formas embed their call list as JSON in the page."""
+    """Forte embeds its call list as JSON in the page."""
     t = fetch(url)
     rows, seen = [], set()
     for m in re.finditer(r"registerInitialState\('[^']*',", t):
@@ -436,10 +437,6 @@ def sitevision(funder, url, host):
 
 def forte():
     return sitevision("Forte", "https://forte.se/en/funding/funding-opportunities", "https://forte.se")
-
-
-def formas():
-    return sitevision("Formas", "https://formas.se/en/start-page/apply-for-funding/all-calls.html", "https://formas.se")
 
 
 FOREIGN = re.compile(r"non-domestic \(non-U\.?S\.?\) entities \(foreign (organizations|institutions)\)|foreign (organizations|institutions)[^.;]{0,40}\b(are|is) eligible", re.I)
@@ -501,12 +498,12 @@ FUNDING_SOURCES = {
     "EU Funding & Tenders Portal": eu_portal,
     "Vinnova": vinnova,
     "Forte": forte,
-    "Formas": formas,
     "Grants.gov (US)": grantsgov,
 }
 
 
 def main():
+    os.makedirs("data", exist_ok=True)
     try:
         old = json.load(open(OUT))
     except (OSError, ValueError):

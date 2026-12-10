@@ -2,7 +2,7 @@ name: probe-sources
 on:
   push:
     branches: [probe]
-    paths: [scripts/collect.py, .github/workflows/probe.yml]
+    paths: [scripts/collect.py, .github/workflows/probe.yml, probe/vr.py]
 permissions:
   contents: write
 jobs:
@@ -11,9 +11,10 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - run: python3 probe/vr.py > probe/vr.txt 2>&1
       - run: set -o pipefail; python3 scripts/collect.py 2>&1 | tee probe/log.txt
       - if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add probe/log.txt data 2>/dev/null; git commit -m "Trial run" && git push
+          git add -A probe; if [ -d data ]; then git add data; fi; git commit -m "Trial run" && git push
