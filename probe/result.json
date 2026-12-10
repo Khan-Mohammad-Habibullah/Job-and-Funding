@@ -1,328 +1,1491 @@
 {
- "ukri": {
-  "status": 200,
-  "type": "application/rss+xml; charset=UTF-8",
-  "bytes": 26373,
-  "items": 20,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>Opportunities &#8211; UKRI</title>\n\t<atom:link href=\"https://www.ukri.org/opportunity/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://www.ukri.org</link>\n\t<description>UK Research and Innovation</description>\n\t<lastBuildDate>Thu, 10 Dec 2026 10:59:43 +0000</lastBuildDate>\n\t<language>en-GB</language>\n\t<sy:updatePeriod>\n\thourly\t</sy:updatePeriod>\n\t<sy:updateFrequency>\n\t1\t</sy:updateFrequency>\n\t<generator>https://wordpress.org/?v=7.0.9</generator>\n\n<image>\n\t<url>https://www.ukri.org/wp-content/uploads/2020/12/cropped-ukri-site-icon-32x32.png</url>\n\t<title>Opportunities &#8211; UKRI</title>\n\t<link>https://www.ukri.org</link>\n\t<width>32</width>\n\t<height>32</height>\n</image> \n\t<item>\n\t\t<title>IS8 Life Sciences: UK First in Disease Accelerator Networks (UKFAN)</title>\n\t\t<link>https://www.ukri.org/opportunity/is8-life-sciences-uk-first-in-disease-accelerator-networks-ukfan/</link>\n\t\t\n\t\t<dc:creator><![CDATA[UKRI]]></dc:creator>\n\t\t<pubDate>Tue, 08 Dec 2026 09:00:03 +0000</pubDate>\n\t\t\t\t<category><![CDATA[UKRI]]></category>\n\t\t<guid isPermaLink=\"false\">https://beta-ukri.msappproxy.net/?post_type=opportunity&#038;p=209197</guid>\n\n\t\t\t\t\t<description><![CDATA[Apply for funding to establish a UK First-in-Disease Accelerator Network (UKFAN). UKFAN will bring together academic, clinical and industry expertise to overcome translational bottlenecks, de-risk innovation and accelerate the development of new health technologies.<br /><p aria-label=\"Councils\"><span style=\"padding: 2px 5px; margin: 10px 12px 12px 0; display: inline-block; background-color: #2E2D62; color: #FFF; border-left: 24px solid #676767;\">UKRI-wide</span> </p>]]></description>\n\t\t\n\t\t\n\t\t\n\t\t\t</item>\n\t\t<item>\n\t\t<title>Engineering Biology Infrastructure Scale-Up Fund: phase one design</title>\n\t\t<link>https://www.ukri.org/opportunity/engineering-biology-infrastructure-scale-up-fund-phase-one-design/</link>\n\t\t\n\t\t<dc:creator><![CDATA[UKRI]]></dc:creator>\n\t\t<pubDate>Mon, 07 Dec 2026 10:36:56 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Innovate UK]]></category>\n\t\t<guid isPermaLink=\"false\">https://beta-ukri.msappproxy.net/?post_type="
- },
- "nih": {
-  "status": 200,
-  "type": "text/xml",
-  "bytes": 820,
-  "items": 1,
-  "head": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\" ?>    <rss version=\"2.0\"><channel><title>NIH Funding Opportunities (Notices, PA, RFA)</title><link>http://grants.nih.gov/grants/guide/WeeklyIndex.cfm</link><description>Weekly Funding Opportunities and Policy Notices from the National Institutes of Health.</description><language>en-us</language><pubDate>Mon, 07 Dec 2026 11:19:54 EST</pubDate>     <item>      <title>Notice of Early Expiration of PAR-27-082, \"NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)\"</title>       <link>http://grants.nih.gov/grants/guide/notice-files/NOT-AI-27-001.html</link>       <description>Notice NOT-AI-27-001 from the NIH Guide for Grants and Contracts</description>       <pubDate>Mon, 07 Dec 2026 11:19:53 EST</pubDate>      </item></channel></rss>"
- },
- "nsf": {
-  "status": 200,
-  "type": "application/rss+xml; charset=utf-8",
-  "bytes": 12516,
-  "items": 15,
-  "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<rss version=\"2.0\" xml:base=\"https://search.nsf.gov/search/docs?affiliate=nsf&amp;dc=10193\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\">\n  <channel>\n    <title>NSF Program Announcements and Information</title>\n    <link>https://search.nsf.gov/search/docs?affiliate=nsf&amp;dc=10193</link>\n    <description>Program Announcements and Information posted on the NSF website, https://www.nsf.gov.</description>\n    <language>en</language>\n    <pubDate>Fri, 04 Dec 2026 13:30:07 EST</pubDate>\n\n    <item>\n  <title>Designing Materials to Revolutionize and Engineer our Future (DMREF)</title>\n  <link>https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation</link>\n  <description><![CDATA[ <P>Available Formats: <BR>HTML: <a href=\"https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation\" hreflang=\"en\">https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation</a><BR><BR />Document Number: NSF 27-504<BR /></P><P><BR />This is an NSF Program Announcements and Information item. ]]></description>\n  <guid isPermaLink=\"true\">https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation</guid>\n    </item>\n<item>\n  <title>Accelerated Bachelor&#039;s to PhD (AccelPhD)</title>\n  <link>https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation</link>\n  <description><![CDATA[ <P>Available Formats: <BR>HTML: <a href=\"https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation\" hreflang=\"en\">https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation</a><BR><BR />Document Number: NSF 27-503<BR /></P><P><BR />This is an NSF Program Announcements and Information item. ]]></description>\n  <guid isPermaLink=\"true\">https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation</guid>\n    </item>\n<item>\n  <title>Physics Frontiers Centers (PFC)</title>\n  <link>https://www.nsf.gov/funding/opportunities/pfc-physics-frontiers-centers/nsf27-502/solicitation</link>\n  <description><![CDATA[ <P>Available Formats: <BR>HTML: <a href=\"https://www.nsf.gov/funding/opportunities/pfc-physics-frontiers-centers/nsf27-502/solicitation\" hreflang=\"en\">https://"
- },
- "vinnova": {
-  "status": 200,
-  "type": "application/vnd.vinnova.opendata.v2.1+json; charset=utf-8",
-  "bytes": 181012,
-  "items": 0,
-  "head": "[{\"Diarienummer\":\"2004-01519\",\"DiarienummerProgram\":\"2009-02173\",\"Titel\":\"Program f\u00f6r forskning och innovation i mindre f\u00f6retag - SBIR\",\"Beskrivning\":\"Program f\u00f6r forskning och innovation i mindre f\u00f6retag - SBIR\",\"TitelEngelska\":\"\",\"BeskrivningEngelska\":\"\",\"Publiceringsdatum\":\"2026-09-07T14:40:06\",\"DokumentLista\":[],\"LankLista\":[],\"AnsokningsomgangDnrLista\":[],\"KontaktLista\":[],\"Publik\":1},{\"Diarienummer\":\"2008-04346\",\"DiarienummerProgram\":\"2009-02186\",\"Titel\":\"H\u00e5llbar produktion - FFI \",\"Beskrivning\":\"H\u00e5llbar produktion - FFI \",\"TitelEngelska\":\"x\",\"BeskrivningEngelska\":\"x\",\"Publiceringsdatum\":\"2025-02-28T13:30:08\",\"DokumentLista\":[{\"Titel\":\"Uppdaterad f\u00e4rdplan 180519\",\"Beskrivning\":\"Uppdaterad f\u00e4rdplan 180519\",\"FileName\":\"88535898-2631-45ad-a653-482fdd27d1d8.pdf(875103).pdf\",\"DokumentID\":\"2008-04346_87\",\"fileURL\":\"https://data.vinnova.se/api/file/2008-04346_87\",\"Lang\":\"Sv\",\"Primary\":false}],\"LankLista\":[],\"AnsokningsomgangDnrLista\":[{\"DiarienummerAnsokningsomgang\":\"2009-02562\"},{\"DiarienummerAnsokningsomgang\":\"2009-02565\"},{\"DiarienummerAnsokningsomgang\":\"2009-02584\"},{\"DiarienummerAnsokningsomgang\":\"2009-02585\"},{\"DiarienummerAnsokningsomgang\":\"2009-02586\"},{\"DiarienummerAnsokningsomgang\":\"2009-02590\"},{\"DiarienummerAnsokningsomgang\":\"2009-04522\"},{\"DiarienummerAnsokningsomgang\":\"2009-04844\"},{\"DiarienummerAnsokningsomgang\":\"2010-00769\"},{\"DiarienummerAnsokningsomgang\":\"2010-00860\"},{\"DiarienummerAnsokningsomgang\":\"2010-02549\"},{\"DiarienummerAnsokningsomgang\":\"2011-01298\"},{\"DiarienummerAnsokningsomgang\":\"2011-01836\"},{\"DiarienummerAnsokningsomgang\":\"2011-03731\"},{\"DiarienummerAnsokningsomgang\":\"2012-00069\"},{\"DiarienummerAnsokningsomgang\":\"2012-01045\"},{\"DiarienummerAnsokningsomgang\":\"2012-02182\"},{\"DiarienummerAnsokningsomgang\":\"2012-02183\"},{\"DiarienummerAnsokningsomgang\":\"2012-03735\"},{\"DiarienummerAnsokningsomgang\":\"2012-04642\"},{\"DiarienummerAnsokningsomgang\":\"2013-01489\"},{\"DiarienummerAnsokningsomgang\":\"2013-01869\"},{\"DiarienummerAnsokningsomgang\":\"2013-01927\"},{\"DiarienummerAnsokningsomgang\":\"2013-05659\"},{\"DiarienummerAnsokningsomgang\":\"2014-02965\"},{\"DiarienummerAnsokningsomgang\":\"2014-03965\"},{\"DiarienummerAnsokningsomgang\":\"2014-05309\"},{\"DiarienummerAnsokningsomgang\":\"2015-00040\"},{\"DiarienummerAnsokningsomgang\":\"2015-04024\"},{\"DiarienummerAnsokningsomgang\":\"2015-06854\"},{\"DiarienummerAnsokningsomgang\":\"2015-06940\"},{\"DiarienummerAnsokningsomgang\":\"2016-03548\"},{\"DiarienummerAnsokningsomgang\":\"2016-04640\"},{\"DiarienummerAnsokningsomgang\":\"2"
- },
- "vinnova2": {
-  "status": 200,
-  "type": "application/vnd.vinnova.opendata.v2.1+json; charset=utf-8",
-  "bytes": 981642,
-  "items": 0,
-  "head": "[{\"Diarienummer\":\"2009-02585\",\"DiarienummerUtlysning\":\"2008-04346\",\"Titel\":\"FFI - H\u00e5llbar produktionsteknik 2009-07-16\",\"Beskrivning\":\"FFI - H\u00e5llbar produktionsteknik 2009-07-16\",\"TitelEngelska\":\"x\",\"BeskrivningEngelska\":\"x\",\"Oppningsdatum\":\"1900-01-01T00:00:00\",\"Stangningsdatum\":\"1900-01-01T00:00:00\",\"DagligAvlasning\":0,\"AvlasningstillfalleLista\":[],\"UppskattatBeslutsdatum\":null,\"TidigastProjektstart\":null,\"SenastProjektstart\":null,\"SenastProjektslut\":null,\"DokumentLista\":[],\"LankLista\":[],\"KontaktLista\":[],\"Publik\":0,\"Webbsida\":0,\"Annonseringsl\u00e4ge\u00c5r\":null,\"Annonseringsl\u00e4gePeriod\":null,\"Extern\":0,\"WebTextLista\":[]},{\"Diarienummer\":\"2009-02685\",\"DiarienummerUtlysning\":\"2009-02411\",\"Titel\":\"Forska&V\u00e4x 2009 - C\",\"Beskrivning\":\"Forska&V\u00e4x 2009 - C\",\"TitelEngelska\":\"Research&Grow C 2009 Identification of needs\",\"BeskrivningEngelska\":\"Research&Grow C 2009 Identification of needs\",\"Oppningsdatum\":\"1900-01-01T00:00:00\",\"Stangningsdatum\":\"1900-01-01T00:00:00\",\"DagligAvlasning\":0,\"AvlasningstillfalleLista\":[],\"UppskattatBeslutsdatum\":null,\"TidigastProjektstart\":null,\"SenastProjektstart\":null,\"SenastProjektslut\":null,\"DokumentLista\":[],\"LankLista\":[],\"KontaktLista\":[],\"Publik\":1,\"Webbsida\":1,\"Annonseringsl\u00e4ge\u00c5r\":null,\"Annonseringsl\u00e4gePeriod\":null,\"Extern\":0,\"WebTextLista\":[]},{\"Diarienummer\":\"2009-04816\",\"DiarienummerUtlysning\":\"2009-04815\",\"Titel\":\"Forska&V\u00e4x v\u00e5ren 2010 - Erbjudande A och B\",\"Beskrivning\":\"Forska&V\u00e4x v\u00e5ren 2010 - Erbjudande A och B\",\"TitelEngelska\":\"Research&Grow 2010-10 First call 2010\",\"BeskrivningEngelska\":\"Research&Grow 2010-10\",\"Oppningsdatum\":\"2009-12-15T00:00:00\",\"Stangningsdatum\":\"2010-02-09T14:00:00\",\"DagligAvlasning\":0,\"AvlasningstillfalleLista\":[],\"UppskattatBeslutsdatum\":\"2010-03-29T00:00:00\",\"TidigastProjektstart\":null,\"SenastProjektstart\":null,\"SenastProjektslut\":null,\"DokumentLista\":[],\"LankLista\":[{\"Beskrivning\":\"Till ans\u00f6kningsfunktionen\",\"URL\":\"http://portal.vinnova.se/DynFormNet/CreateForm.aspx?request=303&BaseType=fundappl&menu=utlysningar\"}],\"KontaktLista\":[],\"Publik\":1,\"Webbsida\":1,\"Annonseringsl\u00e4ge\u00c5r\":null,\"Annonseringsl\u00e4gePeriod\":null,\"Extern\":0,\"WebTextLista\":[]},{\"Diarienummer\":\"2009-04819\",\"DiarienummerUtlysning\":\"2009-04815\",\"Titel\":\"Forska&V\u00e4x f\u00f6rsommaren 2010 - Erbjudande A och B\",\"Beskrivning\":\"Forska&V\u00e4x f\u00f6rsommaren 2010 - Erbjudande A och B. Ans\u00f6kningsomg\u00e5ngen nyttjades aldrig.\",\"TitelEngelska\":\"Research&Grow A 2010 late spring \",\"BeskrivningEngelska\":\"Research&Grow A 2010 late spring  \",\"Oppningsdatum\":\"2010-02-10T"
- },
- "formas": {
-  "status": 200,
-  "type": "text/html;charset=UTF-8",
-  "bytes": 62406,
-  "items": 0,
-  "head": "<!DOCTYPE html>\n<html lang=\"en\" class=\"sv-no-js sv-template-lista-utlysningar\">\n<head>\n   <meta charset=\"UTF-8\">\n   <script nonce=\"f5ea11c1-f48d-11f1-8e3f-59211583ba1c\">(function(c){c.add('sv-js');c.remove('sv-no-js');})(document.documentElement.classList)</script>\n   <title>All calls - Formas</title>\n   <link rel=\"preload\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/js/jquery.js\" as=\"script\">\n   <link rel=\"preload\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/envision/envision.js\" as=\"script\">\n   <link rel=\"preload\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/js/utils.js\" as=\"script\">\n   <link rel=\"preload\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/js/portlets.js\" as=\"script\">\n   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1, shrink-to-fit=no\">\n   <meta name=\"dcterms.identifier\" content=\"https://formas.se\">\n   <meta name=\"dcterms.language\" content=\"en\">\n   <meta name=\"dcterms.format\" content=\"text/html\">\n   <meta name=\"dcterms.type\" content=\"text\">\n   <link rel=\"canonical\" href=\"/en/start-page/apply-for-funding/all-calls.html\">\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.698993861662e4850db8855/1796811212669/sitevision-responsive-grids.css\">\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.698993861662e4850db8855/1796811250341/sitevision-spacing.css\">\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.698993861662e4850db8855/163/3758/print/SiteVision.css\">\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/css/portlets.css\">\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/envision/envision.css\">\n\n      <link rel=\"stylesheet\" type=\"text/css\" media=\"print\" href=\"/download/18.698993861662e4850dba0a4/1549956105947/print.css\">\n      <link rel=\"stylesheet\" type=\"text/css\" media=\"all\" href=\"/download/18.698993861662e4850dba0a5/1782828819557/main.css\">\n      <link rel=\"stylesheet\" type=\"text/css\" media=\"all\" href=\"/download/18.2ad5e706175c874043f31164/1748852570898/main-gulp3.css\">\n      <link rel=\"stylesheet\" type=\"text/css\" media=\"all\" href=\"/download/18.7357e3f3168752d5a101973d/1549956105955/read-it.css\">\n         <li"
- },
- "vr": {
-  "error": "HTTPError: HTTP Error 404: "
- },
- "forte": {
-  "status": 200,
-  "type": "text/html;charset=UTF-8",
-  "bytes": 37036,
-  "items": 0,
-  "head": "<!DOCTYPE html>\n<html lang=\"en\" class=\"sv-no-js sv-template-blank\">\n<head>\n   <meta charset=\"UTF-8\">\n   <script nonce=\"f7288530-f48d-11f1-ab50-5724f14abf05\">(function(H){H.className=H.className.replace(/\\bsv-no-js\\b/,'sv-js')})(document.documentElement)</script>\n   <title>Funding opportunities - Forte</title>\n   <link rel=\"preload\" href=\"/sitevision/system-resource/cd4c757e370733f87845d1a6b545f9dcef2abda80bbf49090150ef5608780950/js/jquery-slim.js\" as=\"script\">\n   <link rel=\"preload\" href=\"/sitevision/system-resource/cd4c757e370733f87845d1a6b545f9dcef2abda80bbf49090150ef5608780950/envision/envision.js\" as=\"script\">\n   <link rel=\"preload\" href=\"/sitevision/system-resource/cd4c757e370733f87845d1a6b545f9dcef2abda80bbf49090150ef5608780950/js/utils-slim.js\" as=\"script\">\n   <link rel=\"preload\" href=\"/sitevision/system-resource/cd4c757e370733f87845d1a6b545f9dcef2abda80bbf49090150ef5608780950/js/portlets-slim.js\" as=\"script\">\n      <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1, shrink-to-fit=no\">\n   <meta name=\"dcterms.identifier\" content=\"https://forte.se\">\n   <meta name=\"dcterms.language\" content=\"en\">\n   <meta name=\"dcterms.format\" content=\"text/html\">\n   <meta name=\"dcterms.type\" content=\"text\">\n   <link rel=\"canonical\" href=\"/en/funding/funding-opportunities\">\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.88d4b1619250d2fe5bd0/1796194900183/sitevision-responsive-grids.css?gridConfigs=651.1a94feff192bd297ae72c8d_FIXED_FLUID_GRID%2C651.1a94feff192bd297ae7a913_FIXED_FLUID_GRID%2C651.642b1a04195ffff91a16ec4_FIXED_FLUID_GRID%2C651.d2b18b4195b2913b5717d70_FIXED_FLUID_GRID&pushPull=false\">\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.88d4b1619250d2fe5bd0/1796195137275/sitevision-spacing.css\">\n   \n      <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.88d4b1619250d2fe5bd0/auto/1794845415708/SiteVision.css\">\n      <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.88d4b1619250d2fe5bd0/8602/6706/print/slim/SiteVision.css\">\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/sitevision/system-resource/cd4c757e370733f87845d1a6b545f9dcef2abda80bbf49090150ef5608780950/css/portlets-slim.css\">\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/sitevision/system-resource/cd4c757e370733f87845d1a6b545f9dcef2abda80bbf49090150ef5608780950/envision/envision.css\">\n   <link rel=\"stylesheet\" type=\"text/css\" media=\"all\" href=\"/download/18.1a94feff192bd297ae72bde/1730124360330/webfonts.css\">\n   <link rel=\"stylesheet\" type=\"text/css\" media=\"all\" hre"
- },
- "jobsacuk": {
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "bytes": 319221,
-  "items": 0,
-  "head": "<!DOCTYPE html>\n<html>\n<head>\n    \n<!-- metadata -->\n<meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/>\n<meta http-equiv=\"imagetoolbar\" content=\"no\"/>\n\n<link rel=\"canonical\" href=\"https://www.jobs.ac.uk/search\">\n\n    <title>jobs.ac.uk - Search</title>\n\n<!-- Loading the fontawesome to resolve slow icon rendering issues -->\n<link rel=\"preload\"\n    href=\"/fonts/fontawesome-webfont.woff2?v=4.7.0\"\n    as=\"font\"\n    type=\"font/woff2\"\n    crossorigin=\"anonymous\">\n\n<script>\n    // Include the following lines to define the gtag() function when\n    // calling this code prior to your gtag.js or Tag Manager snippet\n    window.dataLayer = window.dataLayer || [];\n    function gtag(){dataLayer.push(arguments);}\n\n    let ad_storage = 'denied'\n    let analytics_storage = 'denied'\n\n    cookies = document.cookie.split(';')\n\n    for (let i = 0; i < cookies.length; i++) {\n        if (cookies[i].includes('CookieControl')) {\n            let cookie = cookies[i]\n            cookie = JSON.parse(cookie.split('=')[1])\n            ad_storage = cookie['optionalCookies']['advertising'] === 'accepted' ? 'granted' : 'denied'\n            analytics_storage = cookie['optionalCookies']['analytics']  === 'accepted' ? 'granted' : 'denied'\n        }\n    }\n\n    // Call the default command before gtag.js or Tag Manager runs to\n    // adjust how the tags operate when they run. Modify the defaults\n    // per your business requirements and prior consent granted/denied, e.g.:\n    gtag('consent', 'default', {\n        'ad_storage': ad_storage,\n        'analytics_storage': analytics_storage\n    });\n</script>\n\n<!-- Google Tag Manager -->\n<script>\n    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({\n        'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-MVCS9TR');\n</script>\n<!-- End Google Tag Manager -->\n\n\n<script src=\"https://cc.cdn.civiccomputing.com/9/cookieControl-9.x.min.js\" type=\"text/javascript\"></script>\n<script type=\"text/javascript\">\n    gtag('js', new Date());\n    gtag('config', 'GA_MEASUREMENT_ID');\n    gtag('config', 'AW-CONVERSION_ID');\n\n    const config = {\n        apiKey: '8072dab28e3b67338e80046f35e1b9f6e59e984e',\n        product: 'PRO_MULTISITE',\n        setInnerHTML: true,\n        text: {\n            intro: 'Some of t"
- },
- "jobsacuk2": {
-  "error": "HTTPError: HTTP Error 500: Internal Server Error"
- },
- "jobsacuk3": {
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "bytes": 319221,
-  "items": 0,
-  "head": "<!DOCTYPE html>\n<html>\n<head>\n    \n<!-- metadata -->\n<meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/>\n<meta http-equiv=\"imagetoolbar\" content=\"no\"/>\n\n<link rel=\"canonical\" href=\"https://www.jobs.ac.uk/search\">\n\n    <title>jobs.ac.uk - Search</title>\n\n<!-- Loading the fontawesome to resolve slow icon rendering issues -->\n<link rel=\"preload\"\n    href=\"/fonts/fontawesome-webfont.woff2?v=4.7.0\"\n    as=\"font\"\n    type=\"font/woff2\"\n    crossorigin=\"anonymous\">\n\n<script>\n    // Include the following lines to define the gtag() function when\n    // calling this code prior to your gtag.js or Tag Manager snippet\n    window.dataLayer = window.dataLayer || [];\n    function gtag(){dataLayer.push(arguments);}\n\n    let ad_storage = 'denied'\n    let analytics_storage = 'denied'\n\n    cookies = document.cookie.split(';')\n\n    for (let i = 0; i < cookies.length; i++) {\n        if (cookies[i].includes('CookieControl')) {\n            let cookie = cookies[i]\n            cookie = JSON.parse(cookie.split('=')[1])\n            ad_storage = cookie['optionalCookies']['advertising'] === 'accepted' ? 'granted' : 'denied'\n            analytics_storage = cookie['optionalCookies']['analytics']  === 'accepted' ? 'granted' : 'denied'\n        }\n    }\n\n    // Call the default command before gtag.js or Tag Manager runs to\n    // adjust how the tags operate when they run. Modify the defaults\n    // per your business requirements and prior consent granted/denied, e.g.:\n    gtag('consent', 'default', {\n        'ad_storage': ad_storage,\n        'analytics_storage': analytics_storage\n    });\n</script>\n\n<!-- Google Tag Manager -->\n<script>\n    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({\n        'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-MVCS9TR');\n</script>\n<!-- End Google Tag Manager -->\n\n\n<script src=\"https://cc.cdn.civiccomputing.com/9/cookieControl-9.x.min.js\" type=\"text/javascript\"></script>\n<script type=\"text/javascript\">\n    gtag('js', new Date());\n    gtag('config', 'GA_MEASUREMENT_ID');\n    gtag('config', 'AW-CONVERSION_ID');\n\n    const config = {\n        apiKey: '8072dab28e3b67338e80046f35e1b9f6e59e984e',\n        product: 'PRO_MULTISITE',\n        setInnerHTML: true,\n        text: {\n            intro: 'Some of t"
- },
- "the": {
-  "status": 200,
-  "type": "text/xml; charset=utf-8",
-  "bytes": 18024,
-  "items": 20,
-  "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<rss version=\"2.0\"\r\n\t\txmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\"\r\n\t\txmlns:atom=\"http://www.w3.org/2005/Atom\" >\r\n\t<channel>\r\n\t\t<opensearch:totalResults>604</opensearch:totalResults>\r\n\t\t<title>Job Search RSS</title>\r\n\t\t<description></description>\r\n\t\t<link>https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=assistant+professor&amp;countrycode=GB</link>\r\n\t\t<atom:link href=\"https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=assistant+professor&amp;countrycode=GB\" rel=\"self\" type=\"application/rss+xml\" />\r\n\t\t<pubDate>Thu, 10 Dec 2026 11:36:43 +0000</pubDate>\r\n\t\t<lastBuildDate>Thu, 10 Dec 2026 11:36:43 +0000</lastBuildDate>\r\n\t\t<generator>THEunijobs</generator>\r\n\t\t<item>\r\n\t\t\t<title>AALTO UNIVERSITY: Assistant Professor, Finance</title>\r\n\t\t\t<description>\r\n\r\n\r\nAALTO UNIVERSITY:\r\nWe are now looking for an Assistant Professor in finance to strengthen our faculty team in the Department of Finance at ...\r\nFinland (FI)\r\n</description>\r\n\t\t\t<link>https://www.timeshighereducation.com/unijobs/listing/417912/assistant-professor-finance/?TrackID=8&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Mon, 23 Nov 2026 02:57:00 +0000</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://www.timeshighereducation.com/unijobs/listing/417912/assistant-professor-finance/?TrackID=8&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</guid>\r\n\t\t</item>\r\n\t\t<item>\r\n\t\t\t<title>AALTO UNIVERSITY: Assistant Professor, Marketing</title>\r\n\t\t\t<description>\r\n\r\n\r\nAALTO UNIVERSITY:\r\nWe are now inviting applications for the position of Assistant Professor in Marketing (full-time tenure track position).\r\nFinland (FI)\r\n</description>\r\n\t\t\t<link>https://www.timeshighereducation.com/unijobs/listing/418508/assistant-professor-marketing/?TrackID=8&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Wed, 09 Dec 2026 02:15:00 +0000</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://www.timeshighereducation.com/unijobs/listing/418508/assistant-professor-marketing/?TrackID=8&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</guid>\r\n\t\t</item>\r\n\t\t<item>\r\n\t\t\t<title>MASARYK UNIVERSITY: Assistant Professor for the Department of History</title>\r\n\t\t\t<description>\r\n\r\n\r\nMASARYK UNIVERSITY:\r\nThe Assistant Professor will perform activities related to the pedagogical and professional aspects of the academic profession ...\r\nBrno, Czech Republic\r\n</description>\r\n\t\t\t<link>http"
- },
- "nature": {
-  "status": 200,
-  "type": "text/xml; charset=utf-8",
-  "bytes": 19455,
-  "items": 20,
-  "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<rss version=\"2.0\"\r\n\t\txmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\"\r\n\t\txmlns:atom=\"http://www.w3.org/2005/Atom\" >\r\n\t<channel>\r\n\t\t<opensearch:totalResults>277</opensearch:totalResults>\r\n\t\t<title>Job Search RSS</title>\r\n\t\t<description></description>\r\n\t\t<link>https://www.nature.com/naturecareers/jobsrss/?keywords=assistant+professor&amp;countrycode=GB</link>\r\n\t\t<atom:link href=\"https://www.nature.com/naturecareers/jobsrss/?keywords=assistant+professor&amp;countrycode=GB\" rel=\"self\" type=\"application/rss+xml\" />\r\n\t\t<pubDate>Thu, 10 Dec 2026 11:36:44 +0000</pubDate>\r\n\t\t<lastBuildDate>Thu, 10 Dec 2026 11:36:44 +0000</lastBuildDate>\r\n\t\t<generator>Nature Careers</generator>\r\n\t\t<item>\r\n\t\t\t<title>University of Pennsylvania: Assistant Professor, Tenure Track, CHOP Division of Hematology</title>\r\n\t\t\t<description>\r\nDOE:\r\n\r\nUniversity of Pennsylvania:\r\nPerelman School of Medicine at the University of Pennsylvania seek candidates for an Assistant Professor position in the tenure track. \r\nPhiladelphia, Pennsylvania (US)\r\n</description>\r\n\t\t\t<link>https://www.nature.com/naturecareers/job/12866737/assistant-professor-tenure-track-chop-division-of-hematology/?TrackID=12&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Thu, 12 Nov 2026 21:49:00 +0000</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://www.nature.com/naturecareers/job/12866737/assistant-professor-tenure-track-chop-division-of-hematology/?TrackID=12&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</guid>\r\n\t\t</item>\r\n\t\t<item>\r\n\t\t\t<title>Zhejiang University-University of Edinburgh Institute: Faculty Positions in Biomedical Sciences/Biomedical Informatics/Intelligent Healthcare</title>\r\n\t\t\t<description>\r\nCompetitive salary:\r\n\r\nZhejiang University-University of Edinburgh Institute:\r\nZJE is seeking outstanding scholars at Assistant Professor, Associate Professor, and Full Professor levels. \r\nHaining, Zhejiang, China\r\n</description>\r\n\t\t\t<link>https://www.nature.com/naturecareers/job/12867313/faculty-positions-in-biomedical-sciences-biomedical-informatics-intelligent-healthcare/?TrackID=12&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Thu, 03 Dec 2026 00:52:00 +0000</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://www.nature.com/naturecareers/job/12867313/faculty-positions-in-biomedical-sciences-biomedical-informatics-intelligent-healthcare/?TrackID=12&amp;utm_source=rss&amp;utm_medium=feed"
- },
- "jobrxiv": {
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+ "robots_euraxess.ec.europa.eu": "#\r\n# robots.txt\r\n#\r\n# This file is to prevent the crawling and indexing of certain parts\r\n# of your site by web crawlers and spiders run by sites like Yahoo!\r\n# and Google. By telling these \"robots\" where not to go on your site,\r\n# you save bandwidth and server resources.\r\n#\r\n# This file will be ignored unless it is at the root of your host:\r\n# Used:    http://example.com/robots.txt\r\n# Ignored: http://example.com/site/robots.txt\r\n#\r\n# For more information about the robots.txt standard, see:\r\n# http://www.robotstxt.org/robotstxt.html\r\n\r\nUser-agent: *\r\n# CSS, JS, Images\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n\r\n# Directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\n# Files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n# Paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: */delete\r\nDisallow: */edit\r\nDisallow: */revisions\r\nDisallow: */translations\r\nDisallow: */quick_clone\r\nDisallow: /user/*\r\nDisallow: /my/*\r\nDisallow: /extranet/*\r\n# Paths (no clean URLs)\r\nDisallow: /index.php/admin/\r\nDisallow: /index.php/comment/reply/\r\nDisallow: /index.php/filter/tips\r\nDisallow: /index.php/node/add/\r\nDisallow: /index.php/*/delete\r\nDisallow: /index.php/*/edit\r\nDisallow: /index.php/*/revisions\r\nDisallow: /index.php/*/translations\r\nDisallow: /index.php/*/quick_clone\r\nDisallow: /index.php/search/\r\nDisallow: /index.php/user/*\r\nDisallow: /index.php/my/*\r\nDisallow: /index.php/extranet/*\r\n# Disallow any search with parameter.\r\nDisallow: /*?\r\n# Disallow Ajax\r\nDisallow: */ajax/*\r\nDisallow: */shortcode/*\r\nDisallow: *ajax_form=*\r\n# Disallow API calls\r\nDisallow: */api/*\r\nDisallow: */rest/*\r\nDisallow: /*?_format=json\r\n# Optionally block PDFs if not important for search\r\n# (Uncomment this if PDF indexing is not needed)\r\nDisallow: /*.pdf$\r\n# Allow essential content\r\nAllow: /jobs\r\nAllow: /information\r\nAllow: /career-development\r\nAllow: /frameworks\r\nAllow: /global/map\r\nAllow: /choose-your-country\r\nAllow: /worldwide\r\nAllow: /global/euraxess-support-centres\r\nAllow: /webinars/search\r\nAllow: /extranet/centres/search\r\nAllow: /news\r\nAllow: /events\r\n# Allow Sitemap\r\nSitemap:",
+ "robots_www.jobs.ac.uk": "User-agent: *\r\n\r\nDisallow: /job/feedback/\r\nDisallow: /enhanced/fp/\r\n\r\nSitemap: https://www.jobs.ac.uk/sitemapindex.xml\r\n",
+ "robots_www.academictransfer.com": "# robots.txt — AcademicTransfer\n# Policy:\n# - AI assistants may access pages for search/reference answers\n# - AI training crawlers may NOT collect data for model training\n# - Private areas are restricted\n\n############################################\n# ALLOWED AI SEARCH / REFERENCE BOTS\n############################################\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: Claude-User\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\n############################################\n# DISALLOWED AI TRAINING / DATASET BOTS\n############################################\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\n############################################\n# GENERAL RULES\n############################################\n\nUser-agent: *\nAllow: /\nAllow: /sitemap.xml\nDisallow: /account/\nDisallow: /apply/\nCrawl-delay: 10\n\n############################################\n# SITEMAP\n############################################\n\nSitemap: https://www.academictransfer.com/sitemap.xml\n",
+ "robots_www.timeshighereducation.com": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# Directories\nDisallow: /includes/\nDisallow: /misc/\nDisallow: /modules/\nDisallow: /profiles/\nDisallow: /scripts/\nDisallow: /themes/\n# Files\nDisallow: /CHANGELOG.txt\nDisallow: /cron.php\nDisallow: /INSTALL.mysql.txt\nDisallow: /INSTALL.pgsql.txt\nDisallow: /INSTALL.sqlite.txt\nDisallow: /install.php\nDisallow: /INSTALL.txt\nDisallow: /LICENSE.txt\nDisallow: /MAINTAINERS.txt\nDisallow: /update.php\nDisallow: /UPGRADE.txt\nDisallow: /xmlrpc.php\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips/\nDisallow: /node/add/\n#Disallow: /search/\nDisallow: /?q=search/\nDisallow: *?*search=*\nDisallow: /user/register/\nDisallow: /user/password/\nDisallow: /user/login/\nDisallow: /user/logout/\n# Paths (no clean URLs)\nDisallow: /?q=admin/\nDisallow: /?q=comment/reply/\nDisallow: /?q=filter/tips/\nDisallow: /?q=node/add/\nDisallow: /?q=search/\nDisallow: /?q=user/password/\nDisallow: /?q=user/register/\nDisallow: /?q=user/login/\nDisallow: /?q=user/logout\nDisallow: /*?popupvideo=true$\n\n# custom\nDisallow: /flag/\nDisallow: /sites/default/files/pdf/\n\n# Unijobs\n# See https://www.timeshighereducation.com/unijobs/robots.txt\nDisallow: /unijobs/session-img/\nDisallow: /unijobs/invalid-request/\nDisallow: /unijobs/document/\nDisallow: /unijobs/analytics/\nDisallow: /unijobs/en-us/session-img/\nDisallow: /unijobs/en-us/invalid-request/\nDisallow: /unijobs/en-us/document/\nDisallow: /unijobs/en-us/analytics/\nDisallow: /unijobs/en-au/session-img/\nDisallow: /unijobs/en-au/invalid-request/\nDisallow: /unijobs/en-au/document/\nDisallow: /unijobs/en-au/analytics/\nDisallow: /unijobs/*/searchjobs/*\nDisallow: /unijobs/*/jobsrss/*\nDisallow: /unijobs/jobsrss/*\nDisallow: /unijobs/*/jbequicksignup/*\nDisallow: /unijobs/*/emailjob/*\nDisallow: /unijobs/your-jobs/*\nDisallow: /unijobs/external-redirect-registration*\nDisallow: /unijobs/*/emailjob/*\nDisallow: /unijobs/*/previewjob/*\nDisallow: /unijobs/searchjobs/*\nDisallow: /unijobs/jobsrss/*\nDisallow: /unijobs/jbequi",
+ "robots_www.nature.com": "User-agent: *\nSitemap: https://www.nature.com/sitemap.xml\nSitemap: https://www.nature.com/subjects/sitemap.xml\nSitemap: https://www.nature.com/naturecareers/sitemapindex.xml\nSitemap: https://www.nature.com/latest-news/sitemap.xml\nSitemap: https://www.nature.com/sitemap-subjects-index.xml\nDisallow: /search\nDisallow: */1000$\nDisallow: /*/*/*/pf/\nDisallow: /*.otmi$\nDisallow: /*/*/*/*/otmi/\nDisallow: /*/*/*/*/fp/\nDisallow: /protocolexchange/labgroups/\nDisallow: /naturecareers/jobs/search\nDisallow: /webcasts/*\nDisallow: /*draft=*\nDisallow: /*foxtrotcallback=*\nDisallow: /*origin=*\nDisallow: /my-account\nDisallow: /*proof=t%2Btarget%3D\\*\nDisallow: /*proof=*\nDisallow: /*/figures\nDisallow: /*/tables\nDisallow: /*/schemes\nDisallow: /*/structures\nDisallow: /*/metrics\nDisallow: /*/save-research\nDisallow: /*/saved-research\nDisallow: /saved-research\nDisallow: /platform/contextual\nDisallow: /articles/*.ris\nDisallow: /nature-index/article-api/\nDisallow: /nature-index/articles/saudi-arabia\nDisallow: /nature-index/articles/saudi-arabia-altmetric\nDisallow: /nature-index/city-maps/\nDisallow: /nature-index/country-outputs-api/\nDisallow: /nature-index/country-suggestion\nDisallow: /nature-index/country-suggestion/news-archive\nDisallow: /nature-index/global-city-map/data\nDisallow: /nature-index/institution-outputs-api/\nDisallow: /nature-index/institution-suggestion\nDisallow: /nature-index/institution-suggestion/news-archive\nDisallow: /naturecareers/session-img/\nDisallow: /naturecareers/jobsrss/\nDisallow: /nature-index/annual-tables/export/\nDisallow: /nature-index/country-outputs/export/\nDisallow: /nature-index/country-territory-research-output/export\nDisallow: /nature-index/institution-outputs/export/\nDisallow: /nature-index/institution-research-output/export\nDisallow: /nature-index/news/archive/search/by-country\nDisallow: /nature-index/news/archive/search/by-institution\nDisallow: /nature-index/annual-tables/2021/academic-normalized\nDisallow: */platform/disqus*\nDisallow: */cas-redirect/*\nUser-Agent: Amazonbot\nDisallow: /\nUser-Agent: anthropic-ai\nDisallow: /\nUser-Agent: Applebot-Extended\nDisallow: /\nUser-Agent: Bytespider\nDisallow: /\nUser-Agent: CCBot\nDisallow: /\nUser-Agent: ClaudeBot\nDisallow: /\nUser-Agent: FacebookBot\nDisallow: /\nUser-Agent: GPTBot\nDisallow: /\nUser-Agent: Google-Extended\nDisallow: /\nUser-Agent: GoogleOther\nDisallow: /\nUser-Agent: PerplexityBot\nDisallow: /\nUser-Agent: YouBot\nDisallow: /\nUser-Agent: meta-externalagent\nDisallow: /\nUser-Agent: ImagesiftBot\nDisallow: /",
+ "robots_jobs.sciencecareers.org": "\r\n# Robot exclusion file\r\nUser-agent: *\r\n\r\n# The following pages require registration and login\r\n\r\nDisallow: /invalid-request/\r\nDisallow: /analytics/\r\nDisallow: /apply-profile/\r\nDisallow: */emailjob/*\r\nDisallow: */previewjob/*\r\n\r\n\r\n\r\nSitemap: https://jobs.sciencecareers.org/sitemapindex.xml\r\n\r\n",
+ "robots_jobs.chronicle.com": "\r\n# Robot exclusion file\r\nUser-agent: *\r\n\r\n# The following pages require registration and login\r\n\r\nDisallow: /invalid-request/\r\nDisallow: /analytics/\r\nDisallow: */emailjob/*\r\nDisallow: */previewjob/*\r\n\r\n\r\n\r\nSitemap: https://jobs.chronicle.com/sitemapindex.xml\r\n\r\n",
+ "robots_www.higheredjobs.com": "# /robots.txt file for https://www.higheredjobs.com/\r\n\r\nUser-agent: *\r\nDisallow: /ClickThru\r\nDisallow: /clickthru\r\nDisallow: /js\r\nDisallow: /jscript\r\n",
+ "robots_formas.se": "User-agent: *\nDisallow: /imagedescription.action2\nDisallow: /checkoutimages.action2\nDisallow: /mybookmarks/addbookmark.action2\nDisallow: /mybookmarks/removebookmark.action2\nDisallow: /*.html.printable\nDisallow: /*?contactPage=*\nDisallow: /*?contactUserId=*\nDisallow: /*?sv.state=*\nDisallow: /*?state=keepAlive\nDisallow: /*&state=keepAlive\nDisallow: /*?profiling=*\nDisallow: /*.pdf?properties=*\nDisallow: /*?addToCart=true\nDisallow: /*;jsessionid=*\n\nSitemap: https://formas.se/sitemapindex.xml\nDisallow: /*?*query=\nDisallow: /*?*startAtHit=\nDisallow: /*?*open=\nDisallow: /*?*sv.target=",
+ "robots_forte.se": "User-agent: *\nDisallow: /imagedescription.action2\nDisallow: /checkoutimages.action2\nDisallow: /mybookmarks/addbookmark.action2\nDisallow: /mybookmarks/removebookmark.action2\nDisallow: /*.html.printable\nDisallow: /*?contactPage=*\nDisallow: /*?contactUserId=*\nDisallow: /*?sv.state=*\nDisallow: /*?state=keepAlive\nDisallow: /*&state=keepAlive\nDisallow: /*?profiling=*\nDisallow: /*.pdf?properties=*\nDisallow: /*?addToCart=true\nDisallow: /*;jsessionid=*\n\nSitemap: https://forte.se/sitemapindex.xml",
+ "robots_www.vr.se": "User-agent: *\nDisallow: /imagedescription.action2\nDisallow: /checkoutimages.action2\nDisallow: /mybookmarks/addbookmark.action2\nDisallow: /mybookmarks/removebookmark.action2\nDisallow: /*.html.printable\nDisallow: /*?contactPage=*\nDisallow: /*?contactUserId=*\nDisallow: /*?sv.state=*\nDisallow: /*?state=keepAlive\nDisallow: /*&state=keepAlive\nDisallow: /*?profiling=*\nDisallow: /*.pdf?properties=*\nDisallow: /*?addToCart=true\nDisallow: /*;jsessionid=*\n\nSitemap: https://www.vr.se/sitemapindex.xml\nSitemap: https://www.vr.se/rest-api/swecris-sitemap-generator/sitemap/sitemapindex-sg.xml",
+ "robots_www.ukri.org": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.ukri.org/wp-sitemap.xml\n\nSitemap: https://www.ukri.org/sitemap.xml\n",
+ "varbi": [
+  "<item><title>Adjunkt Matematik inriktning mot matematisk statistik (vikariat 5 mån 50%)</title><link>https://kth.varbi.com/en/what:job/jobID:999890/</link><description>Ämnesområde\nMatematik med inriktning mot matematisk statistik.\n\nÄmnesbeskrivning\nÄmnet innefattar matematik med inriktning mot sannolikhetsteori och statistikteori samt dess tillämpningar ... ime/Central European Summer Time).\n\nDu ansöker via KTH:s rekryteringssystem.\n\nFör mer information om KTH:s bedömning, se Anställningsordning vid KTH.\n\nÖvrigt\nFör information om behandling av personuppgifter i samband med rekrytering, läs mer här.\n\nDet kan förekomma att en anställning hos KTH är placerad i säkerhetsklass. Om så är fallet för just denna anställning görs en säkerhetsprövning av sökande i enlighet med säkerhetsskyddslagen (2018:585) efter samtycke. I dessa fall är en förutsättning för anställning att sökande blir godkänd efter säkerhetsprövning.\n\nVi undanber oss all kontakt med bemannings- och rekryteringsföretag samt försäljare av ytterligare jobbannonser.\n\n\n\n\n\n \n</description><pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate><guid>https://kth.varbi.com/en/what:job/jobID:999890/</guid></item>",
+  "<item><title>Adjunkt Matematik inriktning mot matematisk statistik (vikariat 5 mån 100%)</title><link>https://kth.varbi.com/en/what:job/jobID:999837/</link><description>Ämnesområde\nMatematik med inriktning mot matematisk statistik.\n\nÄmnesbeskrivning\nÄmnet innefattar matematik med inriktning mot sannolikhetsteori och statistikteori samt dess tillämpningar ... ime/Central European Summer Time).\n\nDu ansöker via KTH:s rekryteringssystem.\n\nFör mer information om KTH:s bedömning, se Anställningsordning vid KTH.\n\nÖvrigt\nFör information om behandling av personuppgifter i samband med rekrytering, läs mer här.\n\nDet kan förekomma att en anställning hos KTH är placerad i säkerhetsklass. Om så är fallet för just denna anställning görs en säkerhetsprövning av sökande i enlighet med säkerhetsskyddslagen (2018:585) efter samtycke. I dessa fall är en förutsättning för anställning att sökande blir godkänd efter säkerhetsprövning.\n\nVi undanber oss all kontakt med bemannings- och rekryteringsföretag samt försäljare av ytterligare jobbannonser.\n\n\n\n\n\n \n</description><pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate><guid>https://kth.varbi.com/en/what:job/jobID:999837/</guid></item>"
+ ],
+ "ukri": [
+  "<item>\n\t\t<title>IS8 Life Sciences: UK First in Disease Accelerator Networks (UKFAN)</title>\n\t\t<link>https://www.ukri.org/opportunity/is8-life-sciences-uk-first-in-disease-accelerator-networks-ukfan/</link>\n\t\t\n\t\t<dc:creator><![CDATA[UKRI]]></dc:creator>\n\t\t<pubDate>Tue, 08 Dec 2026 09:00:03 +0000</pubDate>\n\t\t\t\t<category><![CDATA[UKRI]]></category>\n\t\t<guid isPermaLink=\"false\">https://beta-ukri.msappproxy.net/?post_type=opportunity&#038;p=209197</guid>\n\n\t\t\t\t\t<description><![CDATA[Apply for funding to establish a UK First-in-Disease Accelerator Network (UKFAN). UKFAN will bring together academic, clinical and industry expertise to overcome translational bottlenecks, de-risk innovation and accelerate the development of new health technologies.<br /><p aria-label=\"Councils\"><span style=\"padding: 2px 5px; margin: 10px 12px 12px 0; display: inline-block; background-color: #2E2D62; color: #FFF; border-left: 24px solid #676767;\">UKRI-wide</span> </p>]]></description>\n\t\t\n\t\t\n\t\t\n\t\t\t</item>",
+  "<item>\n\t\t<title>Engineering Biology Infrastructure Scale-Up Fund: phase one design</title>\n\t\t<link>https://www.ukri.org/opportunity/engineering-biology-infrastructure-scale-up-fund-phase-one-design/</link>\n\t\t\n\t\t<dc:creator><![CDATA[UKRI]]></dc:creator>\n\t\t<pubDate>Mon, 07 Dec 2026 10:36:56 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Innovate UK]]></category>\n\t\t<guid isPermaLink=\"false\">https://beta-ukri.msappproxy.net/?post_type=opportunity&#038;p=209174</guid>\n\n\t\t\t\t\t<description><![CDATA[UK registered businesses, academics or research and technology organisations can apply for a share of up to £6 million for phase one of the Engineering Biology Infrastructure Programme Scale-up Fund.\r\n\r\nThis funding is part of UK Research and Innovation’s Engineering Biology Priority Programme.<br /><p aria-label=\"Councils\"><span style=\"padding: 2px 5px; margin: 10px 12px 12px 0; display: inline-block; background-color: #2E2D62; color: #FFF; border-left: 24px solid #D700AF;\">Innovate UK</span> </p>]]></description>\n\t\t\n\t\t\n\t\t\n\t\t\t</item>"
+ ],
+ "madgex": {
+  "1": [
+   "417912",
+   "417912",
+   "418508",
+   "418508",
+   "418084",
+   "418084",
+   "417572",
+   "417572"
+  ],
+  "2": [
+   "416552",
+   "416552",
+   "416901",
+   "416901",
+   "416551",
+   "416551",
+   "417585",
+   "417585"
+  ],
+  "full": [
+   "<item>\r\n\t\t\t<title>University of Pennsylvania: Assistant Professor, Tenure Track, CHOP Division of Hematology</title>\r\n\t\t\t<description>\r\nDOE:\r\n\r\nUniversity of Pennsylvania:\r\nPerelman School of Medicine at the University of Pennsylvania seek candidates for an Assistant Professor position in the tenure track. \r\nPhiladelphia, Pennsylvania (US)\r\n</description>\r\n\t\t\t<link>https://www.nature.com/naturecareers/job/12866737/assistant-professor-tenure-track-chop-division-of-hematology/?TrackID=12&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Thu, 12 Nov 2026 21:49:00 +0000</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://www.nature.com/naturecareers/job/12866737/assistant-professor-tenure-track-chop-division-of-hematology/?TrackID=12&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</guid>\r\n\t\t</item>",
+   "<item>\r\n\t\t\t<title>Zhejiang University-University of Edinburgh Institute: Faculty Positions in Biomedical Sciences/Biomedical Informatics/Intelligent Healthcare</title>\r\n\t\t\t<description>\r\nCompetitive salary:\r\n\r\nZhejiang University-University of Edinburgh Institute:\r\nZJE is seeking outstanding scholars at Assistant Professor, Associate Professor, and Full Professor levels. \r\nHaining, Zhejiang, China\r\n</description>\r\n\t\t\t<link>https://www.nature.com/naturecareers/job/12867313/faculty-positions-in-biomedical-sciences-biomedical-informatics-intelligent-healthcare/?TrackID=12&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Thu, 03 Dec 2026 00:52:00 +0000</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://www.nature.com/naturecareers/job/12867313/faculty-positions-in-biomedical-sciences-biomedical-informatics-intelligent-healthcare/?TrackID=12&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</guid>\r\n\t\t</item>"
+  ]
  },
  "euraxess": {
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "bytes": 183631,
-  "items": 0,
-  "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<noscript><style>form.antibot > * { display: none !important; } form.antibot noscript { display: block !important; }</style>\n</noscript><meta name=\"description\" content=\"Advance your research career and opportunities with EURAXESS. Discover jobs, funding, and partnerships, and programmes for innovation and career growth.\" />\n<link rel=\"canonical\" href=\"https://euraxess.ec.europa.eu/jobs/search\" />\n<meta property=\"og:site_name\" content=\"EURAXESS\" />\n<meta property=\"og:type\" content=\"website\" />\n<meta property=\"og:url\" content=\"https://euraxess.ec.europa.eu/jobs/search\" />\n<meta property=\"og:title\" content=\"Jobs, Career and Funding Opportunities\" />\n<meta property=\"og:description\" content=\"Advance your research career and opportunities with EURAXESS. Discover jobs, funding, and partnerships, and programmes for innovation and career growth.\" />\n<meta property=\"og:image\" content=\"https://euraxess.ec.europa.eu//themes/custom/rtd_euraxess/images/common/EURAXESS_Logo1200x630.png\" />\n<meta property=\"og:image:secure_url\" content=\"https://euraxess.ec.europa.eu//themes/custom/rtd_euraxess/images/common/EURAXESS_Logo1200x630.png\" />\n<meta property=\"og:image:type\" content=\"image/png\" />\n<meta property=\"og:image:alt\" content=\"EURAXESS | Research in motion\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@euraxess\" />\n<meta name=\"twitter:description\" content=\"Advance your research career and opportunities with EURAXESS. Discover jobs, funding, and partnerships, and programmes for innovation and career growth.\" />\n<meta name=\"twitter:title\" content=\"Jobs, Career and Funding Opportunities | EURAXESS\" />\n<meta name=\"twitter:image\" content=\"https://euraxess.ec.europa.eu//themes/custom/rtd_euraxess/images/common/EURAXESS_Logo1200x630.png\" />\n<meta name=\"twitter:image:alt\" content=\"EURAXESS\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\" />\n<meta name=\"Generator\" content=\"Drupal 11 (https://www.drupal.org)\" />\n<meta name=\"MobileOptimized\" content=\"width\" />\n<meta name=\"HandheldFriendly\" content=\"true\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<script type=\"application/ld+json\">{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"WebSite\",\n            \"url\": \"https://euraxess.ec.europa.eu\",\n            \"potentialAction\": {\n          "
+  "len": 183611,
+  "at": 93635,
+  "snip": "tent-block__label-item\"> <span class=\"ecl-label ecl-label--highlight\" >Austria</span> </li> </ul> </div> <div> <div class=\"ecl-u-d-flex ecl-u-justify-content-end ecl-u-align-items-center\"> </div> </div> </div> <article class=\"ecl-content-item\"><div class=\"ecl-content-block ecl-content-item__content-block\"><ul class=\"ecl-content-block__primary-meta-container\"><li class=\"ecl-content-block__primary-meta-item\"><a href=\"/partnering/organisations/profile/johannes-kepler-university\" hreflang=\"en\">Johannes Kepler University</a></li><li class=\"ecl-content-block__primary-meta-item\">Posted on: 10 December 2026</li></ul><h3 class=\"ecl-content-block__title\"><a href=\"/jobs/486473\" class=\"ecl-link ecl-link--standalone\" ><span>PhD Transformation Studies Art x Science joint programme of the University of Applied Arts Vienna and Johannes Kepler University Linz, call 2027/28</span></a></h3><div class=\"ecl-content-block__description\"><p>The University of Applied Arts Vienna and Johannes Kepler University Linz invite applications to their joint PhD programme Transformation Studies Art x Science. The programme admits around ten doctoral researchers, starting in October 2027. Duration: three years, 180 ECTS. Language: English.The...</p></div><ul class=\"ecl-content-block__secondary-meta-container\"><li class=\"ecl-content-block__secondary-meta-item\"><span class=\"ecl-content-block__secondary-meta-label\"><div class=\"id-Department ecl-u-d-flex ecl-u-flex-column ecl-u-flex-s-row ecl-u-align-content-center ecl-u-mb-s ecl-u-type-m\" style=\"gap:1rem;\"><div class=\"ecl-u-d-flex ecl-u-flex-row ecl-u-align-content-center ecl-u-type-bold ecl-u-type-color-black\" style=\"gap:0.5rem;\"><svg class=\"ecl-icon ecl-icon--s ecl-link__icon\" focusable=\"false\" aria-hidden=\"true\"><use xlink:href=\"/themes/custom/rtd_euraxess/assets/icons-sprite.svg#icon-department\"></use></svg><span style=\"white-space: nowrap;\"> Department: </span></div><div class=\"ecl-text-standard ecl-u-d-flex ecl-u-flex-column\"> Transformation Studies Art x Science </div></div><div class=\"id-Work-Locations ecl-u-d-flex ecl-u-flex-column ecl-u-flex-s-row ecl-u-align-content-center ecl-u-mb-s ecl-u-type-m\" style=\"gap:1rem;\"><div class=\"ecl-u-d-flex ecl-u-flex-row ecl-u-align-content-center ecl-u-type-bold ecl-u-type-color-black\" style=\"gap:0.5rem;\"><svg class=\"ecl-icon ecl-icon--s ecl-link__icon\" focusable=\"false\" aria-hidden=\"true\"><use xlink:href=\"/themes/custom/rtd_euraxess/assets/icons-sprite.svg#location\"></use></svg><span style=\"white-space: nowrap;\"> Work Locations: </span></div><div class=\"ecl-text-standard ecl-u-d-flex ecl-u-flex-column\"> Number of offers: 10, Austria, Johannes Kepler University, Linz, 4040, Altenberger Straße 69<br>Number of offers: 10, Austria, University of Applied Arts Vienna, Vienna, 1010, Oskar Kokoschka-Platz 2 </div></div><div class=\"id-Research-Field ecl-u-d-flex ecl-u-flex-column ecl-u-flex-s-row ecl-u-align-content-center ecl-u-mb-s ecl-u-type-m\" style=\"gap:1rem;\"><div class=\"ecl-u-d-flex ecl-u-flex-row ecl-u-align-content-center ecl-u-type-bold ecl-u-type-color-black\" style=\"gap:0.5rem;\"><svg class=\"ecl-icon ecl-icon--s ecl-link__icon\" focusable=\"false\" aria-hidden=\"true\"><use xlink:href=\"/themes/custom/rtd_euraxess/assets/icons-sprite.svg#icon-research-field\"></use></svg><span style=\"white-space: nowrap;\"> Research Field: </span></div><div class=\"ecl-text-standard ecl-u-d-flex ecl-u-flex-column\"><div><a href=\"/jobs/search?f%5B0%5D=job_research_field%3A332\" aria-label=\"Filter by Philosophy\">Philosophy</a></div></div></div><div class=\"id-Researcher-Profile ecl-u-d-flex ecl-u-flex-column ecl-u-flex-s-row ecl-u-align-content-center ecl-u-mb-s ecl-u-type-m\" style=\"gap:1rem;\"><div class=\"ecl-u-d-flex ecl-u-flex-row ecl-u-align-content-center ecl-u-type-bold ecl-u-type-color-black\" style=\"gap:0.5rem;\"><svg class=\"ecl-icon ecl-icon--s ecl-link__icon\" focusable=\"false\" aria-hidden=\"true\"><use xlink:href=\"/themes/custom/rtd_euraxess/assets/icons-sprite.svg#icon-reseacher-profile\"></use></svg><span style=\"white-space: nowrap;\"> Researcher Profile: </span></div><div class=\"ecl-text-standard ecl-u-d-flex ecl-u-flex-column\"><a href=\"/jobs/search?f%5B0%5D=job_research_profile%3A447\" aria-label=\"Filter by First Stage Researcher (R1)\">First Stage Researcher (R1)</a></div></div><div class=\"id-Funding-Programme ecl-u-d-flex ecl-u-flex-column ecl-u-flex-s-row ecl-u-align-content-center ecl-u-mb-s ecl-u-type-m\" style=\"gap:1rem;\"><div class=\"ecl-u-d-flex ecl-u-flex-row ecl-u-align-content-center ecl-u-type-bold ecl-u-type-color-black\" style=\"gap:0.5rem;\"><svg class=\"ecl-icon ecl-icon--s ecl-link__icon\" focusable=\"false\" aria-hidden=\"true\"><use xlink:href=\"/themes/custom/rtd_euraxess/assets/icons-sprite.svg#icon-flag-eu\"></use></svg><span style=\"white-space: nowrap;\"> Funding Programme: </span></div><div class=\"ecl-text-standard ecl-u-d-flex ecl-u-flex-column\"><a href=\"/jobs/search?f%5B0%5D=job_is_eu_founded%3A555\" aria-label=\"Filter by Not funded by a EU programme\">Not funded by a EU programme</a></div></div><div class=\"id-Application-Deadline ecl-u-d-flex ecl-u-flex-column ecl-u-flex-s-row ecl-u-align-content-center ecl-u-mb-s ecl-u-type-m\" style=\"gap:1rem;\"><div class=\"ecl-u-d-flex ecl-u-flex-row ecl-u-align-content-center ecl-u-type-bold ecl-u-type-color-black\" style=\"gap:0.5rem;\"><svg class=\"ecl-icon ecl-icon--s ecl-link__icon\" focusable=\"false\" aria-hidden=\"true\"><use xlink:href=\"/themes/custom/rtd_euraxess/assets/icons-sprite.svg#icon-calendar\"></use></svg><span style=\"white-space: nowrap;\"> Application Deadline: </span></div><div class=\"ecl-text-standard ecl-u-d-flex ecl-u-flex-column\"><div><time datetime=\"2027-01-21T12:00:00+00:00\">21 Jan 2027 - 13:00 (Europe/Vienna)</time></div></div></div></span></li></ul></div></article></div> <div class=\"ecl-u-mt-s ecl-u-d-flex ecl-u-align-items-center ecl-u-justify-content-end\" style=\"gap: 0.75rem;\"> <div> <script type=\"application/json\"> { \"service\": \"sbkm\", \"version\": \"2.0\", \"target\": \"_blank\", \"more\": [ { "
  },
- "highered": {
-  "status": 200,
-  "type": "text/xml;charset=UTF-8",
-  "bytes": 5380,
-  "items": 12,
-  "head": "<?xml version=\"1.0\"?><rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\"><channel><title>HigherEdJobs - Higher Education</title><description>All positions appearing in the &quot;Higher Education&quot; category on HigherEdJobs</description><link>https://www.higheredjobs.com/search/advanced_action.cfm?JobCat=68</link><language>en-us</language><copyright>Copyright 1996-2026 Internet Employment Linkage, Inc.</copyright><managingEditor>rss@higheredjobs.com (HigherEdJobs)</managingEditor><atom:link href=\"https://www.higheredjobs.com/rss/categoryFeed.cfm?catID=68\" rel=\"self\" type=\"application/rss+xml\" /><item><title>Assistant Professor-Higher Education Program</title><description>University of Toledo (Toledo, OH)</description><link>https://www.higheredjobs.com/details.cfm?JobCode=179637334</link><author>rss@higheredjobs.com (HigherEdJobs)</author><pubDate>Wed, 09 Dec 2026 16:48:28 EST</pubDate><guid>https://www.higheredjobs.com/details.cfm?JobCode=179637334</guid></item><item><title>Full-time Post-doctoral Fellow (several posts) in the Faculty of Education</title><description>University of Hong Kong (Hong Kong, Hong Kong)</description><link>https://www.higheredjobs.com/details.cfm?JobCode=179633711</link><author>rss@higheredjobs.com (HigherEdJobs)</author><pubDate>Fri, 04 Dec 2026 17:35:03 EST</pubDate><guid>https://www.higheredjobs.com/details.cfm?JobCode=179633711</guid></item><item><title>Adjunct Faculty, Education 1301</title><description>Lone Star College System (The Woodlands, TX)</description><link>https://www.higheredjobs.com/details.cfm?JobCode=179632245</link><author>rss@higheredjobs.com (HigherEdJobs)</author><pubDate>Thu, 03 Dec 2026 13:35:31 EST</pubDate><guid>https://www.higheredjobs.com/details.cfm?JobCode=179632245</guid></item><item><title>Subject Matter Expert - MA Higher Education (Temporary Project-Based Assignment)</title><description>Rowan University (Glassboro, NJ)</description><link>https://www.higheredjobs.com/details.cfm?JobCode=179630604</link><author>rss@higheredjobs.com (HigherEdJobs)</author><pubDate>Wed, 02 Dec 2026 09:20:16 EST</pubDate><guid>https://www.higheredjobs.com/details.cfm?JobCode=179630604</guid></item><item><title>Academy for Teaching &amp;amp; Learning (ATL) Faculty</title><description>American University of the Caribbean (Sint Maarten, Saint Martin/Sint Maarten)</description><link>https://www.higheredjobs.com/details.cfm?JobCode=179627326</link><author>rss@higheredjobs.com (HigherEdJobs)</author><pubDate>Wed, "
+ "jobsacuk": {
+  "len": 319065,
+  "at": 266847,
+  "snip": "ddUniqueIdToXButton(1); resetSaveSteps = false; saveSearchAsJobAlert($event);\" > </div> </div> </modal> </div> </div> <div id=\"job-listings\"> <div class=\"j-search-result__result ie-border-left\" data-advert-id=\"1095926\"> <div class=\"j-search-result__text\"> <a href=\"/job/DTV214/associate-professor-assistant-professor-assistant-professor-practice-midwifery\"> Associate Professor/Assistant Professor / Assistant Professor (Practice) Midwifery </a> <div class=\"j-search-result__department\"> School of Healthcare and Nursing Sciences </div> <div class=\"j-search-result__employer\"> <b>Northumbria University</b> </div> <div>Location: Newcastle upon Tyne </div> <div class=\"j-search-result__info\"> <strong>Salary: </strong> Not Specified </div> <div> <strong>Date Placed: </strong>02 Dec </div> </div> <div class=\"j-search-result__date-logos\"> <div class=\"j-search-result__date\"> <span class=\"j-search-result__date-span j-search-result__date\">Closes</span> <span class=\"j-search-result__date-span j-search-result__date--blue \">20 Dec</span> </div> <div class=\"j-search-result__small-logo\"> <img class=\"j-image j-small-logo\" src=\"/images/employer-logos/medium/98.gif?1532708453\"> </div> <div class=\"j-search-result__save-job\" data-advert-id=\"1095926\"> <a id=\"save-job-1095926-toggle\" class=\"save-job-toggle\" title=\"Save job\"> <i class=\"fa save-job-icon\" aria-hidden=\"true\"></i> <span class=\"save-job-text\">Save</span> </a> </div> </div> </div> <div class=\"j-search-result__result j-search-result__result--highlighted ie-border-left\" data-advert-id=\"1092966\"> <div class=\"j-search-result__text\"> <a href=\"/job/DTM629/assistant-professor\"> Assistant Professor </a> <div class=\"j-search-result__department\"> Department of Chemical Engineering </div> <div class=\"j-search-result__employer\"> <b>Imperial College London</b> </div> <div>Location: London, Hybrid </div> <div class=\"j-search-result__info\"> <strong>Salary: </strong> £73,194 to £82,954 per annum </div> <div> <strong>Date Placed: </strong>05 Nov </div> </div> <div class=\"j-search-result__date-logos\"> <div class=\"j-search-result__date\"> <span class=\"j-search-result__date-span j-search-result__date\">Closes</span> <span class=\"j-search-result__date-span j-search-result__date--blue \">10 Jan</span> </div> <div class=\"j-search-result__small-logo\"> <img class=\"j-image j-small-logo\" src=\"/images/employer-logos/medium/6.gif?1719231056\"> </div> <div class=\"j-search-result__save-job\" data-advert-id=\"1092966\"> <a id=\"save-job-1092966-toggle\" class=\"save-job-toggle\" title=\"Save job\"> "
  },
- "academictransfer": {
-  "status": 200,
-  "type": "text/html;charset=utf-8",
-  "bytes": 255647,
-  "items": 0,
-  "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Job search \u2014 AcademicTransfer</title><script type=\"importmap\">{\"imports\":{\"#entry\":\"/_nuxt/Bv4NdnNy.js\"}}</script><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css?family=Bitter:400,400i,700|Source+Sans+Pro:400,400i,600,700\"><style>.layout-wrapper[data-v-372558d4]{flex-direction:column;min-height:100vh;display:flex}</style><style>.Header[data-v-f3a92152]{z-index:100;background-color:#004b68;position:relative}@media print{.Header[data-v-f3a92152]{display:none}}.Header.below-content[data-v-f3a92152]{z-index:auto}@media (width>=768px){.header-image-wrapper.has-arrow[data-v-f3a92152]{background-color:#eeebe9}.header-image-wrapper.has-arrow .header-image[data-v-f3a92152]{clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(51% - 280px) calc(100% - 10px),calc(50% - 275px) 100%,calc(49% - 270px) calc(100% - 10px),0 calc(100% - 10px))}}.header-image[data-v-f3a92152]{display:flex}.grid-container[data-v-f3a92152]{position:relative}.row[data-v-f3a92152]{flex-flow:row;justify-content:space-between}.col[data-v-f3a92152],.logo-column[data-v-f3a92152],.menu-column[data-v-f3a92152]{padding:0 20px}@media (width>=768px){.col[data-v-f3a92152],.logo-column[data-v-f3a92152],.menu-column[data-v-f3a92152]{padding:0 12.5px}}.languages-column[data-v-f3a92152]{z-index:1;order:0;height:100%;position:relative}.account-column[data-v-f3a92152]{order:1;height:100%;display:flex;position:relative}@media (width>=768px){.account-column[data-v-f3a92152],.languages-column[data-v-f3a92152]{order:unset}}.logo-column[data-v-f3a92152]{z-index:1;align-self:flex-start;width:9.6875rem}@media (width>=768px){.logo-column[data-v-f3a92152]{width:15.3125rem}}.logo-column .floating-at-logo[data-v-f3a92152]{position:absolute;top:-20px}.logo[data-v-f3a92152]{background-size:auto 100%;border-radius:3px;width:8.4375rem;height:4.5rem;box-shadow:0 4px 8px #0003,0 6px 20px #0003}@media (width>=768px){.logo[data-v-f3a92152]{width:13.75rem;height:7.3125rem}}.menu-column[data-v-f3a92152]{flex:auto;height:3.75rem;font-weight:400;display:flex}@media (width>=768px){.menu-column[data-v-f3a92152]{flex-basis:900px;max-width:900px;height:4.375rem}}.menu-items-list[data-v-f3a92152]{flex-grow:1;margin:0;padding:0;list-style:none;overflow-y:auto}@media (width>=768px){.menu-items-list[data-v-f3a92152]{display:flex;overflow:visible}}.menu-item[data-v-f3a92152]{color:#fff;cursor:default;pad"
- },
- "academicpositions": {
-  "error": "HTTPError: HTTP Error 403: Forbidden"
- },
- "ajo": {
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "bytes": 2677,
-  "items": 0,
-  "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\">\n<head>\n<title>ERROR: action &quot;rss&quot; not programmed yet.</title>\n<meta name=\"Keywords\" content=\"DukeMathYu,AJO,online faculty recruitment,faculty positions,recruiting,hiring,applicant tracking,higher ed jobs,academic jobs online,academicjobsonline,college jobs,university jobs,job applications,employment,AA/EEO\">\n<meta name=\"description\" content=\"Full service online faculty recruitment and application management system for academic institutions worldwide. We offer unique solutions tailored for academic communities.\">\n<meta name=\"robots\" content=\"noindex,nofollow\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<link rel=\"stylesheet\" type=\"text/css\" href=\"https://academicjobsonline.org/styles/ajo.css\" >\n<script src=\"https://academicjobsonline.org/styles/ajo.js\"></script>\n<script>function yousure(msg){return confirm(msg?msg:\"Are you sure to delete it?\");} if(parseInt(getCookie('txtOnly'))){document.write(\"<style>img,audio,video{display:none;}</style>\");}</script>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n</head>\n<body>\n<header class=\"table navbar\"><a href=\"#maincontent\" class=\"sr-only sr-only-focusable screenonly\" style=\"color:#004a57\">Skip to main content</a><nav class=\"tableRow\" style=\"background-image:url('https://academicjobsonline.org/icons/hexagon_bg.jpg')\">\n<div class=\"tableCell\"><h1 style=\"margin:0px\">&nbsp;<a href=\"https://academicjobsonline.org/ajo\" title=\"AcademicJobsOnline Home Page\"\n\t\tstyle=\"text-decoration:none;color:#84101D;\"><span style=\"font-size:x-large;\">AcademicJobsOnline</span><span style=\"font-size:small;\">.org</span></a></h1>\n</div><div class=\"tableCell\" style=\"text-align:center\"><div id=\"navsl\"></div><div class=\"navmenu\"><a href=\"#\" id=\"menu-icon\" title=\"main menu\" style=\"color:#000\">&zwnj;</a><ul class=\"nav\">\n<li class=\"a\"><a href=\"/ajo/jobs\">View Jobs</a></li>\n<li class=\"a\"><a href=\"/ajo/events\">Events</a></li>\n<li class=\"a\"><a href=\"/ajo/employers\">Registered Employers</a></li>\n<li class=\"a\"><a href=\"https://academicjobsonline.org/ajo/contact\">Contact Us</a></li>\n<li class=\"a\"><a href=\"https://academicjobsonline.org/ajo/login/top\">Login</a></li>\n</ul></div>\n</div><div class=\"tableRow\" style=\"vertical-align:text-top; background-color:#c0c2ce; height:1px\">\n<div class=\"tableCell\"></div><div class=\"tableCell\"></div></div>\n</nav></header><main><div id=\"maincontent\"></div>\n<h2>ERROR: action \"rss\" not p"
- },
- "mathjobs": {
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "bytes": 3160,
-  "items": 0,
-  "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\">\n<head>\n<title>ERROR: action &quot;rss&quot; not programmed yet.</title>\n<meta name=\"Keywords\" content=\"DukeMathYu,faculty recruiting,faculty positions,applicant tracking for higher ed,job sites,mathjobs,math jobs,mathematics jobs,academic jobs,college jobs,university jobs,hiring,mathematics,mathematicians,employment,American Mathematical Society,AMS,ams math job\">\n<meta name=\"description\" content=\"Full service online faculty recruitment site for mathematical institutions worldwide, offered by the American Mathematical Society (AMS).\">\n<meta name=\"og:description\" content=\"Mathjobs is an automated job application system sponsored by the AMS.\">\n<meta name=\"og:image\" content=\"https://www.ams.org/images/mathJobsSocialLogo.png\">\n<meta name=\"og:image:height\" content=\"400\">\n<meta name=\"og:image:width\" content=\"800\">\n<meta name=\"og:title\" content=\"MathJobs from the the American Mathematical Society\">\n<meta name=\"og:type\" content=\"website\">\n<meta name=\"og:url\" content=\"https://www.mathjobs.org/jobs\">\n<meta name=\"robots\" content=\"noindex,nofollow\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<link rel=\"stylesheet\" type=\"text/css\" href=\"https://www.mathjobs.org/styles/ams.css\" >\n<script src=\"https://www.mathjobs.org/styles/ams.js\"></script>\n<script>function yousure(msg){return confirm(msg?msg:\"Are you sure to delete it?\");} if(parseInt(getCookie('txtOnly'))){document.write(\"<style>img,audio,video{display:none;}</style>\");}</script>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n</head>\n<body>\n<header class=\"table navbar\"><a href=\"#maincontent\" class=\"sr-only sr-only-focusable screenonly\" style=\"color:#0057b8\">Skip to main content</a><nav class=\"tableRow\" style=\"background-color:#0057b8; color:#ffffff\">\n<div class=\"tableCell\"><h1 style=\"margin:0px\"><a href=\"https://www.mathjobs.org/jobs\" title=\"MathJobs Home Page\" style=\"text-decoration:none;color:#ffffff\"><img src=\"/icons/mathjobs_logo_sml.png\" alt=\"mathjobs logo\" id=\"logo\"></a></h1></div><div class=\"tableCell\" style=\"text-align:center\"><div id=\"navsl\"></div><div class=\"navmenu\"><a href=\"#\" id=\"menu-icon\" title=\"main menu\" style=\"color:#fff\">&zwnj;</a><ul class=\"nav\">\n<li class=\"a\"><a href=\"/jobs/list\">View Jobs</a></li>\n<li class=\"a\"><a href=\"/jobs/employers\">Registered Employers</a></li>\n<li class=\"a\"><a href=\"https://www.mathjobs.o"
- },
+ "highered_cats": [
+  [
+   "1",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "100",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "101",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "102",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "103",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "104",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "105",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "106",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "107",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "108",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "110",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "111",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "113",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "114",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "115",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "116",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "117",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "118",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "120",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "121",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "122",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "123",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "124",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "125",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "126",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "127",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "128",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "129",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "130",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "131",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "132",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "133",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "134",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "135",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "136",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "137",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "138",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "139",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "14",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "140",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "141",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "143",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "144",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "146",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "148",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "149",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "15",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "150",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "151",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "152",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "153",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "154",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "155",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "156",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "157",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "159",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "16",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "160",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "161",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "162",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "163",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "164",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "166",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "167",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "168",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "169",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "17",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "170",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "172",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "173",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "174",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "175",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "177",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "179",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "18",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "180",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "181",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "182",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "183",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "184",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "185",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "187",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "188",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "189",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "190",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "191",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "192",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "193",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "195",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "196",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "197",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "198",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "199",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "200",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "201",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "202",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "203",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "204",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "205",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "206",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "207",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "208",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "209",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "21",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "210",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "211",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "212",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "213",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "214",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "215",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "216",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "217",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "218",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "219",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "22",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "220",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "221",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "222",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "223",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "224",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "225",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "226",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "227",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "228",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "229",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "23",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "230",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "24",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "243",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "244",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "245",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "246",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "247",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "248",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "249",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "25",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "250",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "251",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "252",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "253",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "254",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "255",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "256",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "257",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "258",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "259",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "260",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "261",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "262",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "263",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "264",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "265",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "266",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "267",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "268",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "27",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "270",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "271",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "272",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "273",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "274",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "275",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "276",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "277",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "278",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "279",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "28",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "280",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "281",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "282",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "283",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "284",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "285",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "286",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "287",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "288",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "289",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "29",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "290",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "291",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "292",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "30",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "31",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "32",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "33",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "34",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "35",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "36",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "37",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "38",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "39",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "4",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "40",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "41",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "42",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "43",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "44",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "45",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "46",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ],
+  [
+   "47",
+   "\r\n\t\t\t\t\t\t\t\t\t"
+  ]
+ ],
  "ejm": {
-  "status": 200,
-  "type": "application/json",
-  "bytes": 1181821,
-  "items": 0,
-  "head": "[{\"adtitle\":\"Pre-Doctoral Program \u2013 Global Talent Common Application\",\"adtext\":\"<p><strong>Pre-Doctoral Program \u2013 Global Talent Common Application</strong></p>\\r\\n<p>Department of Economics, University of Zurich, Switzerland</p>\\r\\n<p>The Department of Economics at the University of Zurich invites applications for pre-doc positions (1-2 years) for qualified applicants from low- and middle-income countries and/or with a refugee background (see below for details).</p>\\r\\n<p>There are two application paths. Applicants should pursue both, they are not mutually exclusive.</p>\\r\\n<ul>\\r\\n<li><strong>Common Application:</strong> First, qualified applicants from eligible backgrounds can apply through this common application process. This process will lead to a pool of finalists, from which professors can choose to hire pre-docs. This job posting refers to this path.</li>\\r\\n<li><strong>Individual Postings:</strong> Second, many professors separately post job opportunities for their own pre-doc positions. These positions are open to all applicants, regardless of their origin or background. It is strongly recommended that interested candidates also apply directly through those postings.</li>\\r\\n</ul>\\r\\n<p><strong>What is the pre-doctoral research fellow\u2019s role?</strong></p>\\r\\n<p>Pre-doctoral fellows work with a professor of the economics department to support their research, with substantive opportunities for on-the-job learning about academic research in economics. Pre-docs may be involved in all stages of research \u2013 brainstorming, literature reviews, project management, data analysis, and writing. The predoctoral position is a full-time in-person commitment (70% research, 30% on-the-job-learning).</p>\\r\\n<p>The research fellow will become part of a vibrant community of predoctoral fellows at the department and of the wider research community at UZH. Predocs receive hands-on mentoring throughout. Previous pre-docs have worked, among others, with Professors Sandro Amb\u00fchl, Lorenzo Casaburi, Ana Costa-Ramon, David Dorn, Thomas Graeber, David H\u00e9mous, Mathias Hoffmann, Ronak Jain, Dina Pomeranz, Hans-Joachim Voth, David Yanagizawa-Drott and Ulf Z\u00f6litz.</p>\\r\\n<p><strong>Qualifications</strong></p>\\r\\n<p>The pre-doctoral positions are ideal for recent graduates who are interested in potentially going on to do a PhD in economics or a related field. We are looking for highly motivated candidates with strong quantitative, programming and analytical skills, and an interest"
- },
- "cra": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "jobbnorge": {
-  "status": 200,
-  "type": "application/json; charset=utf-8",
-  "bytes": 1348361,
-  "items": 0,
-  "head": "{\r\n  \"jobs\": [\r\n    {\r\n      \"id\": 312566,\r\n      \"jobScope\": \"Heltid\",\r\n      \"jobDuration\": \"Trainee\",\r\n      \"deadline\": \"04.01.2027\",\r\n      \"employer\": \"Utenriksdepartementet\",\r\n      \"employerID\": 1991,\r\n      \"regardDepartmentAsEmployer\": false,\r\n      \"department\": \"Avdeling for mennesker og organisasjon \",\r\n      \"departmentID\": 21253,\r\n      \"title\": \"Gruppeopptak til utenrikstjenestens profesjonsprogram - admiranter\",\r\n      \"summary\": \"Avdeling for mennesker og organisasjon\",\r\n      \"logo\": \"https://www.jobbnorge.no/logos/1991/7dd1c659-14f4-4fce-8a37-fff821136f72.png\",\r\n      \"link\": \"https://www.jobbnorge.no/ledige-stillinger/stilling/312566\",\r\n      \"promoted\": true,\r\n      \"positionCount\": 7,\r\n      \"locations\": [\r\n        {\r\n          \"address\": \"Einar Gerhardsens Plass 1\",\r\n          \"area\": \"Oslo\",\r\n          \"municipality\": \"Oslo\",\r\n          \"county\": \"Oslo\",\r\n          \"isDomestic\": true,\r\n          \"isPrimary\": true,\r\n          \"zipCode\": \"0251\"\r\n        }\r\n      ],\r\n      \"publicationDate\": \"04.12.2026\",\r\n      \"jobType\": {}\r\n    },\r\n    {\r\n      \"id\": 313009,\r\n      \"jobScope\": \"Heltid\",\r\n      \"jobDuration\": \"Vikariat/Midlertidig\",\r\n      \"deadline\": \"31.01.2027\",\r\n      \"employer\": \"NTNU - Norges teknisk-naturvitenskapelige universitet\",\r\n      \"employerID\": 688,\r\n      \"regardDepartmentAsEmployer\": false,\r\n      \"department\": \"Institutt for informasjonssikkerhet og kommunikasjonsteknologi\",\r\n      \"departmentID\": 11602,\r\n      \"title\": \"Postdoctoral Fellowship in Cognitive Science\",\r\n      \"summary\": \"Join NTNU's vibrant research community as a Postdoctoral Fellow.\",\r\n      \"logo\": \"https://www.jobbnorge.no/logos/688/265f77fa-8d1a-4601-8147-6b263a8b1401.png\",\r\n      \"link\": \"https://www.jobbnorge.no/ledige-stillinger/stilling/313009\",\r\n      \"promoted\": false,\r\n      \"positionCount\": 1,\r\n      \"locations\": [\r\n        {\r\n          \"address\": \"Teknologivegen 22\",\r\n          \"area\": \"Gj\u00f8vik\",\r\n          \"municipality\": \"Gj\u00f8vik\",\r\n          \"county\": \"Innlandet\",\r\n          \"isDomestic\": true,\r\n          \"isPrimary\": true,\r\n          \"zipCode\": \"2815\"\r\n        }\r\n      ],\r\n      \"publicationDate\": \"10.12.2026\",\r\n      \"jobType\": {\r\n        \"id\": 462,\r\n        \"name\": \"1352 Postdoktor\",\r\n        \"jobTypeGroup\": {\r\n          \"id\": 6,\r\n          \"name\": \"Vitenskapelige\"\r\n        }\r\n      },\r\n      \"jobRemoteWork\": \"Hjemmekontor ikke mulig\"\r\n    },\r\n    {\r\n      \"id\": 313093,\r\n      \"jobScope\": \"Heltid\",\r\n      \"jobDuration\": \"Fast\",\r\n  "
- },
- "jobbank": {
-  "error": "HTTPError: HTTP Error 403: Forbidden"
- },
- "philjobs": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "inomics": {
-  "status": 200,
-  "type": "application/rss+xml; charset=utf-8",
-  "bytes": 7194,
-  "items": 10,
-  "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<rss xmlns:dc=\"http://purl.org/dc/elements/1.1/\" version=\"2.0\" xml:base=\"https://inomics.com/\">\n  <channel>\n    <title>Social Media RSS Feed</title>\n    <link>https://inomics.com/</link>\n    <description/>\n    <language>en</language>\n    \n    <item>\n  <title>Master in Business Administration</title>\n  <link>https://inomics.com/program/master-in-business-administration-1556114</link>\n  <description>&lt;p&gt;The Master in Business Administration (MBA) program at Gulf University is designed to prepare leaders ready to contribute towards profession in varied disciplines.&lt;/p&gt;</description>\n  <pubDate>Thu, 12/10/2026 - 12:14</pubDate>\n    <dc:creator>1556114</dc:creator>\n    <guid isPermaLink=\"false\">1556114</guid>\n    </item>\n<item>\n  <title>Doctoral student in innovation and transition studies with a focus on the political dynamics of multi-system interaction</title>\n  <link>https://inomics.com/job/doctoral-student-in-innovation-and-transition-studies-with-a-focus-on-the-political-dynamics-of-multi-system-interaction-1556136</link>\n  <description>&lt;p&gt;Are you passionate about advancing research that drives the transition towards a sustainable, fossil-free society? Chalmers University of Technology is recruiting a motivated and skilled doctoral student in sustainability transitions. You will join a dynamic, international environment at the Department of Technology Management and Economics, combining research excellence with societal impact.&lt;/p&gt;&lt;p&gt;You will develop new knowledge about how political dynamics shape multi-system interactions in the decarbonisation of energy-intensive industries. The position offers a unique opportunity to work in an interdisciplinary research team with strong scientific ambition and clear policy relevance.&lt;/p&gt;</description>\n  <pubDate>Thu, 12/10/2026 - 12:05</pubDate>\n    <dc:creator>1556136</dc:creator>\n    <guid isPermaLink=\"false\">1556136</guid>\n    </item>\n<item>\n  <title>Assistant or Associate Professor - Management and Public Policy</title>\n  <link>https://inomics.com/job/assistant-or-associate-professor-management-and-public-policy-1556134</link>\n  <description>&lt;p&gt;The School of Management at the University of Los Andes seeks applications for two full-time Assistant or Associate Professor positions in Management and Public Policy. We welcome applications from both aspiring and successful mid-career candidates, focusing on rigorous scholarship that contrib"
- },
- "universityaffairs": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "aps": {
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "bytes": 88107,
-  "items": 0,
-  "head": "<!DOCTYPE html>\r\n\t\r\n\r\n\r\n\t\r\n\t<html data-placeholder-focus=\"false\" lang=\"en-US\">\r\n\t<head>\r\n\t\t<!-- SiteScope -->\r\n\t    <meta charset=\"utf-8\">\r\n\t    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n\t\t\r\n\r\n\t\t\r\n\t\t\t<title>APS Physics Jobs | jobs | Choose from 250 live job openings</title>\r\n\t\t\r\n\r\n\t    \r\n\r\n\r\n\t\t\r\n\t\t\t\r\n\t\t\t\t<link rel=\"stylesheet\" href=\"//www.apsphysicsjobs.com/assets/dist/css/package.css;p=master,sydney,branding;v=13e468058e457c719020bd3e6e61cb91\" type=\"text/css\">\r\n\t\t\t\r\n\t\t\t\r\n\t\t\t\r\n\t\t\r\n\r\n\t\t\r\n\t\t\r\n\t\t\r\n\t\t\t<link rel=\"stylesheet\" href=\"https://asset-relay.madgexjb.com/static/v5-header-footer-podlet-support-js.css\" type=\"text/css\"/>\r\n\t\t\r\n\t\t\r\n\t\t\t\r\n\t\t\t\t<link rel=\"stylesheet\" href=\"https://asset-relay.madgexjb.com/aps-Hku2b5LC/assets/style-D_f9KocZ.css\" type=\"text/css\"/>\r\n\t\t\t\r\n\t\t\r\n\t\t\r\n\t\t\t\r\n\t\t\t\t<script type=\"module\" src=\"https://asset-relay.madgexjb.com/aps-Hku2b5LC/assets/index-l0sNRNKZ.js\" ></script>\r\n\t\t\t\r\n\t\t\r\n\t\t\r\n\t\t\r\n\r\n\t\t<!--[if lt IE 10]>\r\n\t\t\t<link rel=\"stylesheet\" href=\"//www.apsphysicsjobs.com/assets/dist/css/css-columns.css;v=d73e4cd52fe177a7de02d32cb1d065d6\" type=\"text/css\">\r\n\t\t<![endif]-->\r\n\t\t<!--[if lte IE 8]>\r\n\t\t\t<script src=\"//www.apsphysicsjobs.com/assets/dist/js/html5shiv.js;v=57b8bbbbba9e995322b6283c06b8abd1\" type=\"text/javascript\"></script>\r\n\t\t\t<style>\r\n\t\t\t\t.container { width: 1180px; max-width: 1180px; }\r\n\t\t\t</style>\r\n\t\t\t<![endif]-->\r\n\t\t<!--[if IE 7 ]>\r\n\t\t\t<style>\r\n\t\t\t\t.grid-item { behavior: url(//www.apsphysicsjobs.com/assets/dist/js/boxsizing.htc;v=5914822d787c46f19fd9491de476818a); zoom: 1; }\r\n\t\t\t</style>\r\n\t\t<![endif]-->\r\n\t\t\r\n\t\t\t<meta name=\"keywords\" content=\" jobs, APS Physics Jobs, Job Search\">\r\n\t\t\t<meta name=\"description\" content=\"Search for your next job from 250 live vacancies, or upload your CV/Resume now and let employers find you\">\r\n\t\t\t<meta name=\"templatename\" content=\"Home/HomePage.mango\">\r\n\t\t\r\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\t\t\r\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\r\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\r\n    <link href=\"https://fonts.googleapis.com/css2?family=Jost:wght@400;600&display=swap\" rel=\"stylesheet\">\r\n\r\n\t\t\r\n\t\t\r\n\t\t\t\r\n\t\t\t\t<script src=\"//www.apsphysicsjobs.com/assets/dist/js/lazyad-loader.min.js;v=86b34dc83c74953854f1be4336407d2c\" async></script>\r\n\t\t\t\r\n\t\t\r\n\t\t<script>\r\n\t\t\tif ('querySelector' in document && 'localStorage' in window && 'addEventListener' in window) {\r\n\t\t\t\tdocument.documentElement.className = ' js';\r\n\t\t\t\t\r\n\r\n"
- },
- "science": {
-  "status": 200,
-  "type": "text/xml; charset=utf-8",
-  "bytes": 16846,
-  "items": 20,
-  "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<rss version=\"2.0\"\r\n\t\txmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\"\r\n\t\txmlns:atom=\"http://www.w3.org/2005/Atom\" >\r\n\t<channel>\r\n\t\t<opensearch:totalResults>187</opensearch:totalResults>\r\n\t\t<title>Job Search RSS</title>\r\n\t\t<description></description>\r\n\t\t<link>https://jobs.sciencecareers.org/jobsrss/?keywords=assistant+professor&amp;countrycode=US</link>\r\n\t\t<atom:link href=\"https://jobs.sciencecareers.org/jobsrss/?keywords=assistant+professor&amp;countrycode=US\" rel=\"self\" type=\"application/rss+xml\" />\r\n\t\t<pubDate>Thu, 10 Dec 2026 06:36:59 -0500</pubDate>\r\n\t\t<lastBuildDate>Thu, 10 Dec 2026 06:36:59 -0500</lastBuildDate>\r\n\t\t<generator>Science Careers</generator>\r\n\t\t<item>\r\n\t\t\t<title>School of Molecular Life Sciences, University of Victoria: Assistant Professor</title>\r\n\t\t\t<description>\r\nA competitive salary range of $121,000 - $150,000 inclusive of a generous benefits package, eligible leaves and pension plan.:\r\n\r\nSchool of Molecular Life Sciences, University of Victoria:\r\nTenure-track Assistant Professor position in the School of Molecular Life Sciences at the University of Victoria.\r\nVictoria, British Columbia (CA)\r\n</description>\r\n\t\t\t<link>https://jobs.sciencecareers.org/job/681094/assistant-professor/?TrackID=9&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Mon, 02 Nov 2026 23:50:00 -0500</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://jobs.sciencecareers.org/job/681094/assistant-professor/?TrackID=9&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</guid>\r\n\t\t</item>\r\n\t\t<item>\r\n\t\t\t<title>University of Colorado Boulder: Assistant Professor</title>\r\n\t\t\t<description>\r\n$115,000-$125,000 (9-month salary):\r\n\r\nUniversity of Colorado Boulder:\r\nMolecular, Cellular and Developmental Biology (MCDB) Department seeks computational candidates for Assistant Professor position.\r\nUniversity of Colorado, Boulder\r\n</description>\r\n\t\t\t<link>https://jobs.sciencecareers.org/job/681045/assistant-professor/?TrackID=9&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Fri, 30 Oct 2026 15:56:00 -0500</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://jobs.sciencecareers.org/job/681045/assistant-professor/?TrackID=9&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</guid>\r\n\t\t</item>\r\n\t\t<item>\r\n\t\t\t<title>Louisiana State University: Assistant Professor</title>\r\n\t\t\t<description>\r\nSee job description.:\r\n\r\nLouisiana State University:\r\nTenure Track A"
- },
- "chronicle": {
-  "status": 200,
-  "type": "text/xml; charset=utf-8",
-  "bytes": 18202,
-  "items": 20,
-  "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<rss version=\"2.0\"\r\n\t\txmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\"\r\n\t\txmlns:atom=\"http://www.w3.org/2005/Atom\" >\r\n\t<channel>\r\n\t\t<opensearch:totalResults>6578</opensearch:totalResults>\r\n\t\t<title>Job Search RSS</title>\r\n\t\t<description></description>\r\n\t\t<link>https://jobs.chronicle.com/jobsrss/?keywords=assistant+professor&amp;countrycode=US</link>\r\n\t\t<atom:link href=\"https://jobs.chronicle.com/jobsrss/?keywords=assistant+professor&amp;countrycode=US\" rel=\"self\" type=\"application/rss+xml\" />\r\n\t\t<pubDate>Thu, 10 Dec 2026 06:37:00 -0500</pubDate>\r\n\t\t<lastBuildDate>Thu, 10 Dec 2026 06:37:00 -0500</lastBuildDate>\r\n\t\t<generator>The Chronicle of Higher Education Jobs</generator>\r\n\t\t<item>\r\n\t\t\t<title>College of Charleston: Assistant Professor of Sociology</title>\r\n\t\t\t<description>\r\nCompetitive and commensurate with experience and qualifications.:\r\n\r\nCollege of Charleston:\r\nThe College of Charleston Department of Sociology and Anthropology invites applications for a tenure-track position at the Assistant Professor leve...\r\nCharleston, South Carolina\r\n</description>\r\n\t\t\t<link>https://jobs.chronicle.com/job/38053988/assistant-professor-of-sociology/?TrackID=10&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Tue, 20 Oct 2026 15:54:00 -0500</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://jobs.chronicle.com/job/38053988/assistant-professor-of-sociology/?TrackID=10&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</guid>\r\n\t\t</item>\r\n\t\t<item>\r\n\t\t\t<title>College of Charleston: Assistant Professor of Anthropology</title>\r\n\t\t\t<description>\r\nCompetitive and commensurate with experience and qualifications.:\r\n\r\nCollege of Charleston:\r\nThe Department of Sociology and Anthropology invites applications for a tenure-track position at the Assistant Professor level beginning in August ...\r\nCharleston, South Carolina\r\n</description>\r\n\t\t\t<link>https://jobs.chronicle.com/job/38053964/assistant-professor-of-anthropology/?TrackID=10&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</link>\r\n\t\t\t<pubDate>Tue, 20 Oct 2026 15:21:00 -0500</pubDate>\r\n\t\t\t<guid isPermaLink=\"true\">https://jobs.chronicle.com/job/38053964/assistant-professor-of-anthropology/?TrackID=10&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general</guid>\r\n\t\t</item>\r\n\t\t<item>\r\n\t\t\t<title>School of Writing, Literature, and Film: Assistant Professor of Literature (Modernism)</title>\r\n\t\t\t<description>\r\nSalary i"
- },
- "ethz": {
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "bytes": 181138,
-  "items": 0,
-  "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n\n\n<head>\n\n    <meta name=\"csrf-param\" content=\"_csrf-frontend\">\n<meta name=\"csrf-token\" content=\"tGzqhQMf_Yd2RPNMBcmpyp_WRQvAGuUxW_VINQ_HOoPSW4Hkblmc6CMUnA1P_5iOyKEQPJFsyFM8oB1Gf7RJtg==\">\n\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"ie=edge\" />\n    <meta property=\"og:title\" content=\"Stellenangebote der ETH Z&amp;uuml;rich\" />\n    <meta\n            property=\"og:description\"\n            content=\"\"\n    />\n    <link rel=\"apple-touch-icon-precomposed\" href=\"https://ethz.ch/etc/designs/ethz/img/icons/ETH-APP-Icons-Theme-corp/58-Settings.png?id=144501092022\">\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"72x72\" href=\"https://ethz.ch/etc/designs/ethz/img/icons/ETH-APP-Icons-Theme-corp/72-hdpi.png?id=144501092022\">\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"76x76\" href=\"https://ethz.ch/etc/designs/ethz/img/icons/ETH-APP-Icons-Theme-corp/76-iPad-(@1x).png?id=144501092022\">\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"120x120\" href=\"https://ethz.ch/etc/designs/ethz/img/icons/ETH-APP-Icons-Theme-corp/120-iPhone.png?id=144501092022\">\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"144x144\" href=\"https://ethz.ch/etc/designs/ethz/img/icons/ETH-APP-Icons-Theme-corp/144-xxhdpi.png?id=144501092022\">\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"152x152\" href=\"https://ethz.ch/etc/designs/ethz/img/icons/ETH-APP-Icons-Theme-corp/152-iPad.png?id=144501092022\">\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"180x180\" href=\"https://ethz.ch/etc/designs/ethz/img/icons/ETH-APP-Icons-Theme-corp/180-iPhone-6-Plus.png?id=144501092022\">\n    <link rel=\"icon\" sizes=\"192x192\" href=\"https://ethz.ch/etc/designs/ethz/img/icons/ETH-APP-Icons-Theme-white/192-xxxhpdi.png?id=144501092022\">\n    <link href=\"https://fonts.googleapis.com/icon?family=Material+Icons&id=133501042022\" rel=\"stylesheet\">\n    <meta\n            property=\"og:image\"\n            content=\"/assets/images/og-image.png\"\n    />\n    <meta property=\"og:image:type\" content=\"image/png\" />\n    <meta property=\"og:image:alt\" content=\"ETH Logo\" />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/css/index.css?v=1778700678\" />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/css/eth.css?v=1778700678\" />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/css/fonts.css?v=1778700678\" />\n    <title>Stellenangebote der ETH Z&uuml;rich</title>\n\n</head>\n\n\n<body>\n\n<!-- HE"
- },
- "epfl": {
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "bytes": 71790,
-  "items": 0,
-  "head": "<!doctype html>\n<html lang=\"en-GB\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<link rel=\"manifest\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/site.webmanifest\" />\n<link rel=\"shortcut icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon.ico\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-152.png\">\n\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-16.png\" sizes=\"16x16\">\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-32.png\" sizes=\"32x32\">\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-57.png\" sizes=\"57x57\">\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-76.png\" sizes=\"76x76\">\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-96.png\" sizes=\"96x96\">\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-120.png\" sizes=\"120x120\">\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-128.png\" sizes=\"128x128\">\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-152.png\" sizes=\"152x152\">\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-180.png\" sizes=\"180x180\">\n<link rel=\"shortcut icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/android-chrome-192x192.png\" sizes=\"192x192\">\n<link rel=\"shortcut icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/android-chrome-512x512.png\" sizes=\"512x512\">\n<link rel=\"icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/favicon-228.png\" sizes=\"228x228\">\n\n<link rel=\"apple-touch-icon\" href=\"https://www.epfl.ch/about/working/wp-content/themes/wp-theme-2018/assets/favicons/apple-touch-icon.png\">\n<link rel=\"apple-touch-icon\" href=\"https://www.epfl.ch/about/working/"
- },
- "varbi_uu": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 433230,
-  "items": 87,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos Uppsala universitet</title><description>Nya lediga jobb hos Uppsala universitet. F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://uu.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 12:16:02 +0100</pubDate><lastBuildDate>Thu, 10 Dec 2026 09:34:04 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>S\u00e4songsanst\u00e4llda tr\u00e4dg\u00e5rdsarbetare</title><link>https://uu.varbi.com/en/what:job/jobID:992483/</link><description>S\u00e4songsanst\u00e4llda tr\u00e4dg\u00e5rdsarbetare\nUppsala universitet, Uppsala linneanska tr\u00e4dg\u00e5rdar\nVarje \u00e5r s\u00e4songsanst\u00e4ller Uppsala linneanska tr\u00e4dg\u00e5rdar ett antal tr\u00e4dg\u00e5rdsarbetare som tillsammans med tr\u00e4dg\u00e5rdsm\u00e4starna utf\u00f6r den dagliga sk\u00f6tseln av v\u00e5ra anl\u00e4ggningar.\n\nArbetsuppgifter\nOdling och sk\u00f6tsel av v\u00e4xtmaterial utomhus och i viss m\u00e5n inomhus. Medverkan vid utst\u00e4llningar och evenemang samt viss handledning av praktikanter kan f\u00f6rekomma. Stor andel av arbetet utg\u00f6rs av ogr\u00e4srensning och arbetet kan vara fysiskt kr\u00e4vande. Anst\u00e4llningarna g\u00e4ller 2 - 9 m\u00e5nader under tiden mars till november. Ange i din ans\u00f6kan under vilken period du kan arbeta. Arbetet sker i n\u00e4ra samverkan med v\u00e5ra \u00f6vriga tr\u00e4dg\u00e5rdsm\u00e4stare och botanister och kommer att f\u00f6rl\u00e4ggas i alla de linneanska tr\u00e4dg\u00e5rdarnas anl\u00e4ggningar.\n\nKvalifikationskrav\nTr\u00e4dg\u00e5rdsutbildning eller motsvarande kompetens som arbetsgivaren bed\u00f6mer likv\u00e4rdig. Vana vid tr\u00e4dg\u00e5rdarbete och anv\u00e4ndande av tr\u00e4dg\u00e5rdsmaskiner. Vi v\u00e4rdes\u00e4tter god organisations- och samarbetsf\u00f6rm\u00e5ga. Det kr\u00e4vs att du \u00e4r noggrann, ansvarsfull, drivkraftig och har god arbetskapacitet och servicek\u00e4nsla. Stor vikt l\u00e4ggs vid personlig l\u00e4mplighet.\n\n\u00d6nskv\u00e4rt/meriterande i \u00f6vrigt\nL\u00e4mplig praktisk erfarenhet av tr\u00e4dg\u00e5rds- eller parkarbete i botanisk eller historisk tr\u00e4dg\u00e5rd. Vi ser g\u00e4rna att du innehar B-k\u00f6rkort.\n\n\u00d6vrigt meriterande \u00e4r motors\u00e5gskort, utbildning f\u00f6r saxlift/ skylift, truckkort eller lastmaskin, samt genomg\u00e5ngen utbildning f\u00f6r handledning av praktikanter. Det \u00e4r \u00f6nskv\u00e4rt att l\u00f6neanspr\u00e5k anges i ans\u00f6kan.\n\nOm anst\u00e4llningen\nAnst\u00e4llningen \u00e4r tidsbegr\u00e4nsad och arbetet kommer att f\u00f6rl\u00e4ggas under en period av 2 till 8 m\u00e5nader. Omfattningen \u00e4r heltid. Ange i din ans\u00f6kan under vilken peri"
- },
- "varbi_kth": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 451965,
-  "items": 90,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos KTH Royal Institute of Technology</title><description>Nya lediga jobb hos KTH Royal Institute of Technology. F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://kth.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 11:49:38 +0100</pubDate><lastBuildDate>Thu, 10 Dec 2026 08:07:55 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>Adjunkt Matematik inriktning mot matematisk statistik (vikariat 5 m\u00e5n 50%)</title><link>https://kth.varbi.com/en/what:job/jobID:999890/</link><description>\u00c4mnesomr\u00e5de\nMatematik med inriktning mot matematisk statistik.\n\n\u00c4mnesbeskrivning\n\u00c4mnet innefattar matematik med inriktning mot sannolikhetsteori och statistikteori samt dess till\u00e4mpningar.\n\nArbetsuppgifter\nI arbetsuppgifterna ing\u00e5r att undervisa i matematik, s\u00e4rskilt matematisk statistik och sannolikhetsteori, f\u00f6r civilingenj\u00f6rsstudenter p\u00e5 KTH. Arbetet omfattar handledning av examensarbeten p\u00e5 kandidatniv\u00e5, samt \u00e4ven att h\u00e5lla f\u00f6rel\u00e4sningar och \u00f6vningar. Undervisningen sker p\u00e5 svenska.\n\nBeh\u00f6righet\nBeh\u00f6rig att anst\u00e4llas som adjunkt \u00e4r den som har\n\n - avlagt examen p\u00e5 grundniv\u00e5 eller avancerad niv\u00e5 inom \u00e4mnet f\u00f6r anst\u00e4llningen eller har motsvarande kompetens.\n - yrkesskicklighet som \u00e4r av betydelse med h\u00e4nsyn till anst\u00e4llningens \u00e4mnesinneh\u00e5ll och de arbetsuppgifter som ska ing\u00e5 i anst\u00e4llningen.\n - visat pedagogisk skicklighet.\nBed\u00f6mningsgrunder\nSom bed\u00f6mningsgrunder vid anst\u00e4llning som adjunkt vid KTH g\u00e4ller de bed\u00f6mningsgrunder som anges i avsnitt 1.5. i KTH:s anst\u00e4llningsordning i f\u00f6rh\u00e5llande till fastst\u00e4lld anst\u00e4llningsprofil.\n\nDet \u00e4r av h\u00f6gsta betydelse att den s\u00f6kande har\n\n - dokumenterad yrkesskicklighet av relevans f\u00f6r anst\u00e4llningens inneh\u00e5ll,\n - dokumenterad pedagogisk skicklighet. Bed\u00f6mningen av den pedagogiska skickligheten ska ocks\u00e5 avse personens f\u00f6rm\u00e5ga till utveckling som l\u00e4rare \u00e4ven p\u00e5 l\u00e5ng sikt.\n\nDet \u00e4r av n\u00e4st h\u00f6gsta betydelse att den s\u00f6kande har\n\n - skicklighet avseende utvecklingsarbete inom omr\u00e5det,\n - h\u00f6gskolepedagogisk utbildning,\n - dokumenterad \u00e4mnesm\u00e4ssig skicklighet av relevans f\u00f6r anst\u00e4llningens inneh\u00e5ll,\n - forskarutbildning inom \u00e4mnet.\n\nDet \u00e4r \u00e4ven av betydelse att den s\u00f6kande har\n\n - yrkese"
- },
- "varbi_lu": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 732335,
-  "items": 130,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos Lunds universitet</title><description>Nya lediga jobb hos Lunds universitet. F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://lu.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 12:03:25 +0100</pubDate><lastBuildDate>Thu, 10 Dec 2026 09:12:32 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>Doktorand i mikroglial modulering av neurala kretsar vid Alzheimers sjukdom: mekanismer och terapeutiska strategier</title><link>https://lu.varbi.com/en/what:job/jobID:1000344/</link><description>Beskrivning av arbetsplatsen\nAnst\u00e4llningen \u00e4r placerad vid Institutionen f\u00f6r experimentell medicinsk vetenskap, Medicinska fakulteten, Lunds universitet. Doktorandprojektet genomf\u00f6rs inom MultiPark och i ett gemensamt forskningsprogram mellan forskningsmilj\u00f6er med inriktning mot neurala kretsar f\u00f6r emotioner och neuroinflammation.\n\nBeskrivning av projektet\nVi s\u00f6ker en motiverad doktorand som vill unders\u00f6ka genetiska mekanismer och neurala kretsar vid Alzheimers sjukdom. Forskningen syftar till att klarl\u00e4gga hur mikroglia dynamiskt p\u00e5verkar de neurala kretsar som ligger bakom kognitiva och neuropsykiatriska symtom vid sjukdomen. P\u00e5 genetisk niv\u00e5 unders\u00f6ker vi signalv\u00e4garna cGAS\u2013STING och galektin-3 i mikroglia och deras betydelse f\u00f6r sjukdomsutvecklingen. P\u00e5 cell- och kretsniv\u00e5 studerar vi samspelet mellan mikroglia och neurala kretsar f\u00f6r kognition och emotion, bland annat i prefrontala cortex, entorhinala cortex och hippocampus. Projektet anv\u00e4nder avancerade metoder s\u00e5som tv\u00e5fotonmikroskopi, optogenetik och kemogenetik, beteendefenotypning och encellstranskriptomik.\n\nArbetsuppgifter\nSom doktorand \u00e4gnar du dig i f\u00f6rsta hand \u00e5t din forskarutbildning. Du antas till utbildning p\u00e5 forskarniv\u00e5 och anst\u00e4lls som doktorand vid Lunds universitet. I arbetet ing\u00e5r att:\n\n - genomf\u00f6ra forskningsprojekt under handledning\n - utf\u00f6ra in vivo-avbildning av mikroglia och beteendef\u00f6rs\u00f6k p\u00e5 m\u00f6ss\n - analysera data om neuron- och mikrogliaaktivitet, exempelvis fr\u00e5n kalciumavbildning\n - utf\u00f6ra immunhistokemi och morfologiska analyser av mikroglia och nervceller\n - medverka i forskningssamarbeten\n - sammanst\u00e4lla och analysera resultat "
- },
- "varbi_su": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 194369,
-  "items": 42,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>New jobs at Stockholms universitet</title><description>New jobs at Stockholms universitet. To visit our jobsite go to https://su.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 12:34:06 +0100</pubDate><lastBuildDate>Thu, 10 Dec 2026 12:33:17 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>Ekonom</title><link>https://su.varbi.com/en/what:job/jobID:999494/</link><description>Kemikum, med fler \u00e4n 200 medarbetare, \u00e4r en av de st\u00f6rsta institutionerna vid Stockholms universitet. Forskningen vid Kemikum str\u00e4cker sig \u00f6ver kemins alla omr\u00e5den som analytisk kemi, fysikalisk kemi, materialkemi, oorganisk och strukturkemi samt organisk kemi. Forskningsprojekten \u00e4r m\u00e5nga fr\u00e5n teori till experiment, fr\u00e5n ren grundforskning till mer till\u00e4mpade projekt ofta med fokus p\u00e5 h\u00e5llbar kemi men \u00e4ven avancerade analysmetoder av kemikalier och material. Kemikum har en mycket v\u00e4l utbyggd forskningsinfrastruktur med en m\u00e4ngd utrustning med kvalificerat st\u00f6d fr\u00e5n stabsforskare.\n\nKemikum \u00e4r ocks\u00e5 v\u00e4rd f\u00f6r utbildningen i kemi p\u00e5 kandidatniv\u00e5 samt f\u00f6r tre mastersprogram; analytisk kemi, h\u00e5llbar kemi, samt organisk kemi. Forskarutbildning bedrivs inom fem omr\u00e5den; analytisk kemi, fysikalisk kemi, materialkemi, oorganisk kemi samt organisk kemi.\n\nKemikums administration omfattar ekonomer, personalhandl\u00e4ggare, forskningsadministrat\u00f6r, kommunikat\u00f6r, samt arkivarie och \u00e4r cirka 12 personer.\n\nMer information om oss finns p\u00e5: Kemikum\n\nArbetsuppgifter\nSom ekonom har du en central roll i institutionens ekonomiarbete med s\u00e4rskilt fokus p\u00e5 forskningsprojekt. Du ing\u00e5r i ett team av ekonomer som ansvarar f\u00f6r den ekonomiska hanteringen av institutionens externfinansierade projekt och fungerar som ett kvalificerat st\u00f6d till forskare genom hela projektets livscykel, fr\u00e5n budgetering och ans\u00f6kningsfas till uppf\u00f6ljning, rekvirering och slutredovisning. Som en del av institutionens administrativa avdelning kan det bli aktuellt att du \u00e4ven bidrar till utvecklingen av processer och rutiner inom ekonomiomr\u00e5det.\n\nDina huvudsakliga arbetsuppgifter \u00e4r att:\n\n - Ansvara f\u00f6r projektredovisning och ekonomisk administration av forskningsprojekt.\n - Arbeta med bud"
- },
- "varbi_gu": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_liu": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_umu": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 192728,
-  "items": 37,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos Ume\u00e5 universitet</title><description>Nya lediga jobb hos Ume\u00e5 universitet. F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://umu.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 11:43:05 +0100</pubDate><lastBuildDate>Thu, 10 Dec 2026 09:38:05 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>Postdoktor inom biomedicinsk teknik och kraniospinal v\u00e4tskedynamik</title><link>https://umu.varbi.com/en/what:job/jobID:999808/</link><description>Institutionen f\u00f6r klinisk vetenskap s\u00f6ker en postdoktor till ett tv\u00e4rvetenskapligt forskningsprojekt om kraniospinal dynamik av cerebrospinalv\u00e4tska och blodfl\u00f6de vid h\u00e4lsa och sjukdom. Anst\u00e4llningen \u00e4r p\u00e5 heltid under tv\u00e5 \u00e5r, med tilltr\u00e4de 18 januari 2026 eller enligt \u00f6verenskommelse. Sista ans\u00f6kningsdag \u00e4r den 31 december 2026.\n\nProjektbeskrivning\nCerebralt blodfl\u00f6de, cerebrospinalv\u00e4tskans cirkulation och intrakraniell tryckdynamik bildar ett sammanh\u00e4ngande fysiologiskt system. Projektet unders\u00f6ker kraniospinal dynamik av blod och cerebrospinalv\u00e4tska vid h\u00e4lsa och neurologisk sjukdom, med s\u00e4rskilt fokus p\u00e5 normaltryckshydrocefalus. Genom avancerad MR, fysiologisk monitorering, signalbehandling och kvantitativ modellering s\u00f6ker projektet mekanismer och mark\u00f6rer som kan f\u00f6rb\u00e4ttra diagnostik, patientselektion och bed\u00f6mning av behandlingssvar.\n\nArbetsuppgifter\nPostdoktorn kommer att bedriva sj\u00e4lvst\u00e4ndig forskning inom fysiologisk monitorering, medicinsk avbildning och kvantitativ analys av cerebral och kraniospinal v\u00e4tskedynamik. Arbetsuppgifterna omfattar att:\n\n - utveckla, optimera och till\u00e4mpa kvantitativa MR-metoder f\u00f6r studier av cerebralt blodfl\u00f6de och cerebrospinalv\u00e4tskans dynamik\n - analysera 4D-flow-MR, faskontrast-MR, BOLD-baserad cerebrovaskul\u00e4r reaktivitet och andra relevanta MR-data\n - integrera MR med fysiologiska signaler, exempelvis blodtryck, EKG, syrem\u00e4ttnad, koldioxidmonitorering samt intrakraniella eller cerebrospinalv\u00e4tskerelaterade m\u00e4tningar\n - utveckla och till\u00e4mpa signalbehandling, tidsserieanalys, bildanalys och matematisk eller ber\u00e4kningsbaserad modellering\n - unders\u00f6ka cerebrovaskul\u00e4r reaktivitet, cerebral autoreglering och samspelet me"
- },
- "varbi_ki": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 357248,
-  "items": 63,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos Karolinska Institutet (KI)</title><description>Nya lediga jobb hos Karolinska Institutet (KI). F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://ki.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 12:35:05 +0100</pubDate><lastBuildDate>Thu, 10 Dec 2026 11:44:08 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>Postdoktor i molekyl\u00e4r och cellul\u00e4r Alzheimers sjukdom</title><link>https://ki.varbi.com/en/what:job/jobID:999698/</link><description>Vill du bidra till medicinsk forskning av toppkvalitet?\nVid Institutionen f\u00f6r neurobiologi, v\u00e5rdvetenskap och samh\u00e4lle (NVS) bedrivs v\u00e4rldsledande forskning inom \u00e5ldrande, demens, epidemiologi och v\u00e5rdvetenskap. Forskningen str\u00e4cker sig fr\u00e5n grundforskning p\u00e5 molekyl- och cellniv\u00e5 till kliniska studier och forskning p\u00e5 samh\u00e4llsniv\u00e5. Vid sektionen f\u00f6r neurogeriatrik bedrivs experimentell och translationell forskning relaterad till fr\u00e4mst Alzheimers sjukdom och andra neurodegenerativa sjukdomar.\n\nDin roll\nDet ultimata m\u00e5let \u00e4r att f\u00f6rst\u00e5 de bakomliggande orsakerna till Alzheimers sjukdom. Du kommer att studera Alzheimer-relaterade mekanismer i nervceller med hj\u00e4lp av konfokalmikroskopi och superuppl\u00f6sande mikroskopi. Du kommer att ansvara f\u00f6r att preparera prim\u00e4ra nervcellskulturer fr\u00e5n mus eller r\u00e5tta. Du kommer att preparera proverna genom att f\u00e4rga in dem med antikroppar och andra inm\u00e4rkningsmetoder. Andra cellbiologiska och biokemiska metoder kommer ocks\u00e5 att anv\u00e4ndas. Du kommer \u00e4ven att testa olika molekyler och beredningar som kan f\u00f6rhindra intracellul\u00e4r proteinaggregering och minska bildandet av hyperfosforyllerat tau.\n\nTj\u00e4nsten \u00e4r en tidsbegr\u00e4nsad anst\u00e4llning p\u00e5 2 \u00e5r, med m\u00f6jlighet till f\u00f6rl\u00e4ngning.\n\nVem \u00e4r du?\nVi s\u00f6ker dig som har ett brinnande intresse f\u00f6r forskning och tidigare har jobbat med basala biokemiska och cellbiologiska metoder. Det \u00e4r ett krav att du har erfarenhet fr\u00e5n cellodling och konfokalmikroskopi eller andra fluorescensbaserade mikroskopmetoder. Tj\u00e4nsten kr\u00e4ver \u00e4ven utm\u00e4rkta kunskaper i engelska i tal och skrift.\n\nStor vikt kommer att l\u00e4ggas vid personliga egenskaper. Vi s\u00f6ker dig som \u00e4r noggrann, strukturerad och har god f\u00f6rm\u00e5g"
- },
- "varbi_slu": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_ltu": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 755,
-  "items": 0,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>New jobs at Lule\u00e5 Tekniska Universitet</title><description>New jobs at Lule\u00e5 Tekniska Universitet. To visit our jobsite go to https://ltu.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 12:10:25 +0100</pubDate><lastBuildDate>Thu, 01 Jan 1970 01:00:00 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl></channel></rss>\n<!-- Cache valid until: 2026-12-10 13:10:25 --> \n<!-- CacheKey: rssfeed_981__0_0_0___ -->"
- },
- "varbi_oru": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_kau": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 28083,
-  "items": 4,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos Karlstads universitet</title><description>Nya lediga jobb hos Karlstads universitet. F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://kau.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 11:42:45 +0100</pubDate><lastBuildDate>Thu, 10 Dec 2026 11:26:48 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>Doktorand i biologi med fokus p\u00e5 gr\u00f6n infrastruktur i skogslandskap</title><link>https://kau.varbi.com/en/what:job/jobID:950626/</link><description>Beskrivning\nFakulteten f\u00f6r h\u00e4lsa, natur- och teknikvetenskap utlyser en doktorandanst\u00e4llning i biologi vid Institutionen f\u00f6r milj\u00f6- och livsvetenskaper.\n\nDoktorandanst\u00e4llningen ing\u00e5r i det tv\u00e4rvetenskapliga forskningsprojektet Synergier f\u00f6r ekologisk h\u00e5llbarhet: Bl\u00e5-gr\u00f6n infrastruktur f\u00f6r att bevara biologisk m\u00e5ngfald och ekosystemtj\u00e4nster, finansierat av KK-stiftelsen. I projektet samarbetar forskare vid Karlstads universitet och Sveriges lantbruksuniversitet (SLU) med akt\u00f6rer inom bland annat skogs- och vattenkraftssektorn.\n\nDoktorandprojektet fokuserar p\u00e5 vad som p\u00e5verkar f\u00f6rlusten av biologisk m\u00e5ngfald i skogslandskap, inklusive kantzoner, och hur gr\u00f6n infrastruktur och h\u00e5llbart skogsbruk kan bidra till arters fortlevnad i brukade landskap. S\u00e4rskilt fokus ligger p\u00e5 skogar som brukas med hyggesfria metoder.\n\nSom doktorand blir du en del av en aktiv forskningsmilj\u00f6 och samarbetar med forskare inom skogs och landskapsekologi och naturv\u00e5rdsbiologi samt med externa partners.\n\nArbetsuppgifter \nInom doktorandprojektet kommer du bland annat att genomf\u00f6ra f\u00e4ltstudier av hur skogsbruk p\u00e5verkar v\u00e4xt- och djurarter samt arbeta med ekologisk modellering och GIS habitatl\u00e4mplighetsmodeller p\u00e5 landskapsniv\u00e5. Arbetet omfattar b\u00e5de skog i kantzoner till vatten och skog p\u00e5 fast mark och kombinerar f\u00e4ltbaserade och analytiska metoder. Arbetet genomf\u00f6rs i n\u00e4ra samarbete med forskare och praktiker inom landskap och skogsf\u00f6rvaltning.\n\nSom doktorand \u00e4gnar du huvuddelen av din tid \u00e5t egna forskarstudier. Forskarutbildningen omfattar 240 h\u00f6gskolepo\u00e4ng f\u00f6r doktorsexamen. Doktorandanst\u00e4llningen \u00e4r en avl\u00f6nad anst\u00e4llning som kombinerar studier och arbete och ger goda m\u00f6jlig"
- },
- "varbi_lnu": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_mdu": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_miun": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 28583,
-  "items": 7,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos Mittuniversitetet</title><description>Nya lediga jobb hos Mittuniversitetet. F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://miun.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 12:20:06 +0100</pubDate><lastBuildDate>Wed, 09 Dec 2026 10:39:10 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>Universitetsadjunkt i juridik</title><link>https://miun.varbi.com/en/what:job/jobID:995445/</link><description>Arbetsuppgifter\nMittuniversitetet s\u00f6ker en s\u00e4rskilt visstidsanst\u00e4lld adjunkt i juridik. Din undervisning bedrivs i f\u00f6rsta hand p\u00e5 campus p\u00e5 F\u00f6rvaltningsjuridiska programmet, ett tre\u00e5rigt kandidatprogram i \u00d6stersund som \u00e4mnet juridik driver tillsammans med statsvetenskap. Hos oss undervisar du i kurser som rustar studenterna f\u00f6r ett framtida arbete inom offentlig sektor \u2013 med profilomr\u00e5den som f\u00f6rvaltningsr\u00e4tt, socialr\u00e4tt, arbetsr\u00e4tt och offentlig upphandling.\u00a0\n\nUt\u00f6ver F\u00f6rvaltningsjuridiska programmet bidrar du till undervisningen i v\u00e5rt breda utbud av andra utbildningar, till exempel distanskurser som Juridisk \u00f6versiktskurs och i urfolks r\u00e4ttigheter, juridikkurser p\u00e5 andra utbildningsprogram p\u00e5 campus och uppdragsutbildningar.\u00a0\n\nDina arbetsuppgifter best\u00e5r i f\u00f6rsta hand av undervisning i juridik p\u00e5 grundniv\u00e5. I rollen ing\u00e5r kursansvar, examinationer, handledning av studenter samt utveckling av b\u00e5de kurser och utbildningsprogram. Du blir en del av \u00e4mnets pedagogiska utvecklingsarbete och bidrar till v\u00e5ra gemensamma arbetsuppgifter.\n\nUndervisningen och \u00f6vriga arbetsuppgifter \u00e4r huvudsakligen f\u00f6rlagda i \u00d6stersund, men genomf\u00f6rs \u00e4ven p\u00e5 distans. Arbetet inneb\u00e4r vissa resor mellan campusorterna \u00d6stersund och Sundsvall. Kompetensutveckling och administration ing\u00e5r som en naturlig del av tj\u00e4nsten, enligt g\u00e4llande arbetstidsavtal och lokala riktlinjer.\n\n\u00a0\n\nBeh\u00f6righet\u00a0\nDen som ska anst\u00e4llas som universitetsadjunkt ska vara beh\u00f6rig enligt de krav som beskrivs i Mittuniversitetets anst\u00e4llningsordning.\n\nBeh\u00f6rig f\u00f6r anst\u00e4llningen som universitetsadjunkt i juridik \u00e4r den som har avlagt juristexamen eller har motsvarande kompetens inom det \u00e4mnesomr\u00e5de anst\u00e4llningen avser.\u00a0\n\n\u00a0\n\n\u00d6vriga krav\u00a0\nDen som ska anst\u00e4"
- },
- "varbi_mau": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_bth": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_hh": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 18480,
-  "items": 3,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos H\u00f6gskolan i Halmstad</title><description>Nya lediga jobb hos H\u00f6gskolan i Halmstad. F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://hh.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 11:39:43 +0100</pubDate><lastBuildDate>Tue, 08 Dec 2026 11:49:55 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>Universitetsadjunkt i svenska och matematik</title><link>https://hh.varbi.com/en/what:job/jobID:982902/</link><description>Vill du jobba p\u00e5 en innovativ h\u00f6gskola d\u00e4r olika perspektiv m\u00f6ts?\nH\u00f6gskolan i Halmstad utlyser nu en tj\u00e4nst som universitetsadjunkt i svenska och matematik\n\nH\u00f6gskolan i Halmstad skapar v\u00e4rden, driver innovation samt utvecklar m\u00e4nniskor och samh\u00e4lle f\u00f6r framtiden. Sedan starten 1983 har verksamheten pr\u00e4glats av nyt\u00e4nkande och innovation. I dag har vi ett brett utbildningsutbud, cirka 14\u00a0000 studenter och cirka 700 medarbetare. Forskningen \u00e4r internationellt v\u00e4lrenommerad och bedrivs i m\u00e5ngvetenskapliga innovations- och forskningsmilj\u00f6er inom H\u00f6gskolans tv\u00e5 fokusomr\u00e5den: H\u00e4lsoinnovation samt Smarta st\u00e4der och samh\u00e4llen. H\u00f6gskolan deltar aktivt i samh\u00e4llsutvecklingen genom omfattande och uppm\u00e4rksammad samverkan med b\u00e5de n\u00e4ringsliv och offentlig sektor.\n\nAkademin f\u00f6r l\u00e4rande, humaniora och samh\u00e4lle\nH\u00f6gskolan best\u00e5r av fyra m\u00e5ngvetenskapliga akademier och den aktuella tj\u00e4nsten \u00e4r f\u00f6rlagd vid Akademin f\u00f6r l\u00e4rande, humaniora och samh\u00e4lle (LHS). Akademin har cirka 75 medarbetare inom avdelningen f\u00f6r l\u00e4rande och avdelningen f\u00f6r humaniora och samh\u00e4lle. Du kommer att vara knuten till avdelningen f\u00f6r humaniora och samh\u00e4lle. Akademin erbjuder utbildning p\u00e5 grundniv\u00e5 och \u00e4ven kompletterande pedagogisk utbildning, samt kompetensutveckling f\u00f6r yrkesverksamma. Forskningen vid akademin \u00e4r profilerad mot l\u00e4rande, digitalisering och social f\u00f6r\u00e4ndring. Till akademin h\u00f6r \u00e4ven Digitalt laborativt centrum (DLC), en kreativ, digital milj\u00f6 f\u00f6r utbildning, forskning och samverkan.\n\nAkademin l\u00e4rande, humaniora och samh\u00e4lle\n\nArbetsuppgifter\nUndervisning i \u00e4mnet svenska inom grundl\u00e4rarprogrammet F-3 med fokus mot l\u00e4s- och skrivutveckling f\u00f6r grundskolans yngre \u00e5ldrar, \u00e4ven svenska f\u00f6r 4-6 kan f\u00f6rekomma. De"
- },
- "varbi_his": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_ju": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 8297,
-  "items": 2,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos J\u00f6nk\u00f6ping University</title><description>Nya lediga jobb hos J\u00f6nk\u00f6ping University. F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://ju.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 12:15:16 +0100</pubDate><lastBuildDate>Thu, 10 Dec 2026 11:19:11 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>JU s\u00f6ker en Servicekoordinator</title><link>https://ju.varbi.com/en/what:job/jobID:998888/</link><description>Nu s\u00f6ker vi p\u00e5 Service Center en ny medarbetare! Teamet i Service Center \u00e4r ett positivt och serviceinriktat team som erbjuder studieadministrativ service. H\u00e4r blandas det personliga m\u00f6tet med administrativa uppgifter s\u00e5 som \u00e4rendehantering och telefoni. Arbetsuppgifterna \u00e4r varierande med koppling till flera olika studieadministrativa system. Service Center ansvarar \u00e4ven f\u00f6r J\u00f6nk\u00f6ping Universitys profilprodukter och JU-shoppen.\n\n\u00a0\n\nDu f\u00f6retr\u00e4der Service Center i olika forum och n\u00e4tverk b\u00e5de internt och externt. Vi ser att du \u00e4r en person som vill bidra till att utveckla Service Center. I tj\u00e4nsten som Servicekoordinator arbetar du med m\u00e5nga kontakter i en internationell och trivsam milj\u00f6 och du kommunicerar dagligen b\u00e5de muntligt och skriftligt p\u00e5 svenska och engelska. Du \u00e4r en person som gillar serviceyrket och har ett tydligt kundfokus d\u00e4r vi ser att lyh\u00f6rdhet \u00e4r en viktig egenskap f\u00f6r att kunna g\u00f6ra ett bra jobb. Det kan \u00e4ven inneb\u00e4ra att andra arbetsuppgifter inom avdelningen f\u00f6rekommer i arbetet. \u00a0\n\n\u00a0\nF\u00f6r att lyckas och trivas i rollen ser vi att du har god samarbetsf\u00f6rm\u00e5ga. Det \u00e4r naturligt f\u00f6r dig att vara en del av ett team samtidigt som du \u00e4r en sj\u00e4lvg\u00e5ende person. Du \u00e4r utvecklingsorienterad, l\u00f6sningsfokuserad och tar ansvar. Vi ser att du har f\u00f6rm\u00e5ga att prioritera i ditt arbete p\u00e5 ett effektivt och f\u00f6r \u00e4ndam\u00e5let anpassat s\u00e4tt. Vidare \u00e4r du serviceinriktad, flexibel och trivs med en varierad arbetsbelastning d\u00e5 det periodvis \u00e4r ett h\u00f6gt tryck i arbetet. Det kommer att l\u00e4ggas stor vikt vid personlig l\u00e4mplighet.\n\n\u00a0\n\nVi ser g\u00e4rna att du har kandidatexamen inom l\u00e4mpligt omr\u00e5de, s\u00e5som beteendevetenskap eller likv\u00e4rdig erfarenhet. Vi ser \u00e4ven att du har god:\n\n - datorvana och erfarenh"
- },
- "varbi_chalmers": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_hkr": {
-  "status": 200,
-  "type": "application/rss+xml",
-  "bytes": 21143,
-  "items": 4,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Nya lediga jobb hos H\u00f6gskolan Kristianstad</title><description>Nya lediga jobb hos H\u00f6gskolan Kristianstad. F\u00f6r att bes\u00f6ka v\u00e5r jobbsite g\u00e5 till https://hkr.varbi.com/se/</description><language>sv-se</language><pubDate>Thu, 10 Dec 2026 12:02:22 +0100</pubDate><lastBuildDate>Wed, 09 Dec 2026 14:57:05 +0100</lastBuildDate><generator>https://www.varbi.com RSS-Feed</generator><link>https://www.varbi.com</link><docs>https://cyber.harvard.edu/rss/rss.html</docs><managingEditor>dev@varbi.com (Varbi Development)</managingEditor><webMaster>dev@varbi.com (Varbi Webmaster)</webMaster><ttl>5</ttl><item><title>Avdelningschef och programomr\u00e5desansvarig f\u00f6rskolepedagogik</title><link>https://hkr.varbi.com/en/what:job/jobID:997594/</link><description>Vill du arbeta som avdelningschef inom avdelningen f\u00f6r f\u00f6rskolepedagogik? Vill du dessutom ha ett uppdrag som programomr\u00e5desansvarig? Motiveras du av att skapa trivsel, effektivitet och utveckling f\u00f6r dina medarbetare? V\u00e4lkommen med din ans\u00f6kan!\n\nAvdelningen f\u00f6r f\u00f6rskolepedagogik har i dagsl\u00e4get 17 medarbetare och bedriver utbildning inom f\u00f6rskoll\u00e4rarutbildningen. Avdelningen har en h\u00f6g akademisk och professionell kompetens. Verksamheten bedrivs inom Fakulteten f\u00f6r l\u00e4rarutbildning, d\u00e4r de olika avdelningarna samarbetar n\u00e4ra varandra, med stora krav p\u00e5 ett helhetsperspektiv bland de ansvariga. Fakulteten leds av en dekan, som \u00e4r n\u00e4rmsta chef till avdelningschefer vid fakulteten. Verksamheten bedrivs utifr\u00e5n en decentraliserad och tillitsbaserad grund, med stora m\u00f6jligheter f\u00f6r medarbetare och chefer att p\u00e5verka utvecklingsriktning.\n\nDu f\u00e5r en grundanst\u00e4llning som universitetsadjunkt med ett uppdrag som avdelningschef och samtidigt ett uppdrag som programomr\u00e5desansvarig f\u00f6r avdelningen f\u00f6r f\u00f6rskolepedagogik.\n\n\u00a0\n\nArbetsuppgifter\nSom avdelningschef hos oss f\u00f6retr\u00e4der du H\u00f6gskolan Kristianstad och med ett tydligt ledarskap st\u00f6djer och leder du dina medarbetare. I uppdraget \u00e4r det centralt att identifiera och s\u00e4kerst\u00e4lla god personalf\u00f6rs\u00f6rjning, vilket innefattar att uppr\u00e4tta individuella kompetensutvecklingsplaner, ha fortl\u00f6pande dialoger med andra avdelningschefer och med programomr\u00e5desansvariga samt ansvara f\u00f6r interna och externa rekryteringar. Du har budgetansvar f\u00f6r avdelningens personal samt kompetensutvecklingsmedel. I arbetsuppgifterna ing\u00e5r bland annat att ansvara f\u00f6r tj\u00e4nsteplanering, uppf\u00f6ljning, l\u00f6nes\u00e4ttning, arbetsmilj\u00f6, rehabilitering och introdu"
- },
- "varbi_du": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
- },
- "varbi_hb": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "n": 254,
+  "keys": [
+   "adtitle",
+   "adtext",
+   "startdate",
+   "enddate",
+   "deadline_date",
+   "department",
+   "name",
+   "latitude",
+   "longitude",
+   "locations",
+   "position_types",
+   "categories",
+   "url",
+   "logo",
+   "logo_url"
+  ],
+  "ex": [
+   {
+    "adtitle": "Pre-Doctoral Program – Global Talent Common Application",
+    "startdate": "2025-12-20",
+    "enddate": "2026-12-19",
+    "deadline_date": "2026-01-31",
+    "department": "Department of Economics",
+    "name": "University of Zurich",
+    "latitude": "47.372789082040136",
+    "longitude": "8.549736428356349",
+    "locations": "[{'addr1': 'Schönberggasse 1', 'addr2': None, 'city': 'Zürich', 'state': None, 'zip': '8001', 'country_code': 'CH', 'latitude': 47.37278908204, 'longi",
+    "position_types": "[{'name': 'Research Assistant (Pre-Doc)'}]",
+    "categories": "[{'name': 'Any field'}]",
+    "url": "https://econjobmarket.org/positions/12271",
+    "logo": "952",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/952"
+   },
+   {
+    "adtitle": "Postdoctoral Position Available in Environmental Economics",
+    "startdate": "2026-01-13",
+    "enddate": "2026-12-31",
+    "deadline_date": "2026-06-30",
+    "department": "Society Hub",
+    "name": "Hong Kong University of Science and Technology (Guangzhou)",
+    "latitude": "22.889788107747997",
+    "longitude": "113.47969722773998",
+    "locations": "[{'addr1': 'Duxue Road No 1, Dongchong, Nansha', 'addr2': None, 'city': 'Guangzhou', 'state': 'Guangdong', 'zip': '510000', 'country_code': 'CN', 'lat",
+    "position_types": "[{'name': 'Postdoctoral Scholar'}]",
+    "categories": "[{'name': 'Environmental; Energy; Ag. Econ'}]",
+    "url": "https://econjobmarket.org/positions/12293",
+    "logo": "13550",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/13550"
+   },
+   {
+    "adtitle": "Internship / Stagiaire IPP",
+    "startdate": "2026-02-02",
+    "enddate": "2026-12-31",
+    "deadline_date": "2026-12-31",
+    "department": "All departments",
+    "name": "Institut des Politiques Publiques",
+    "latitude": "48.822763848831954",
+    "longitude": "2.3309184267912153",
+    "locations": "[{'addr1': '48 boulevard Jourdan', 'addr2': None, 'city': 'Paris', 'state': None, 'zip': '75014', 'country_code': 'FR', 'latitude': 48.822763848832, '",
+    "position_types": "[{'name': 'Other nonacademic'}]",
+    "categories": "[{'name': 'Any field'}]",
+    "url": "https://econjobmarket.org/positions/12319",
+    "logo": "12234",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/12234"
+   },
+   {
+    "adtitle": "Candidature spontanée / unsolicited application",
+    "startdate": "2026-02-02",
+    "enddate": "2026-12-31",
+    "deadline_date": "2026-12-31",
+    "department": "All departments",
+    "name": "Institut des Politiques Publiques",
+    "latitude": "48.822763848831954",
+    "longitude": "2.3309184267912153",
+    "locations": "[{'addr1': '48 boulevard Jourdan', 'addr2': None, 'city': 'Paris', 'state': None, 'zip': '75014', 'country_code': 'FR', 'latitude': 48.822763848832, '",
+    "position_types": "[{'name': 'Other nonacademic'}]",
+    "categories": "[{'name': 'Any field'}]",
+    "url": "https://econjobmarket.org/positions/12320",
+    "logo": "12234",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/12234"
+   },
+   {
+    "adtitle": "International Research Fellow",
+    "startdate": "2026-02-11",
+    "enddate": "2026-12-31",
+    "deadline_date": "2026-12-31",
+    "department": "Institute for Economic and  Social Research (IESR)",
+    "name": "Jinan University",
+    "latitude": "23.133022264937715",
+    "longitude": "113.34268838167192",
+    "locations": "[{'addr1': '601 West Huangpu Road', 'addr2': None, 'city': 'Guangzhou', 'state': None, 'zip': None, 'country_code': 'CN', 'latitude': 23.133022264938,",
+    "position_types": "[{'name': 'Postdoctoral Scholar'}]",
+    "categories": "[{'name': 'Any field'}, {'name': 'Other'}, {'name': 'Statistics'}]",
+    "url": "https://econjobmarket.org/positions/12348",
+    "logo": "16547",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/16547"
+   },
+   {
+    "adtitle": "College of Economics at Shenzhen University",
+    "startdate": "2026-03-10",
+    "enddate": "2027-03-09",
+    "deadline_date": "2027-03-09",
+    "department": "College of Economics",
+    "name": "Shenzhen University",
+    "latitude": "22.60431525935732",
+    "longitude": "113.98920071871882",
+    "locations": "[{'addr1': 'Shenzhen University, Nanshan District', 'addr2': None, 'city': 'Shenzhen', 'state': None, 'zip': None, 'country_code': 'CN', 'latitude': 2",
+    "position_types": "[{'name': 'Assistant Professor'}, {'name': 'Associate Professor'}, {'name': 'Full Professor'}, {'name': 'Postdoctoral Scholar'}]",
+    "categories": "[{'name': 'Any field'}]",
+    "url": "https://econjobmarket.org/positions/12405",
+    "logo": "12585",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/12585"
+   },
+   {
+    "adtitle": "Senior Lecturer/Lecturer, Society Hub, HKUST(GZ)",
+    "startdate": "2026-03-19",
+    "enddate": "2027-01-31",
+    "deadline_date": "2026-12-31",
+    "department": "Society Hub",
+    "name": "Hong Kong University of Science and Technology (Guangzhou)",
+    "latitude": "22.889788107747997",
+    "longitude": "113.47969722773998",
+    "locations": "[{'addr1': 'Duxue Road No 1, Dongchong, Nansha', 'addr2': None, 'city': 'Guangzhou', 'state': 'Guangdong', 'zip': '510000', 'country_code': 'CN', 'lat",
+    "position_types": "[{'name': 'Lecturer'}]",
+    "categories": "[{'name': 'Any field'}]",
+    "url": "https://econjobmarket.org/positions/12410",
+    "logo": "13550",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/13550"
+   },
+   {
+    "adtitle": "Postdoctoral Fellow Positions in Platform Economics and Market Design, CUHK(SZ)",
+    "startdate": "2026-04-20",
+    "enddate": "2027-04-18",
+    "deadline_date": "2026-11-01",
+    "department": "School of Management and Economics",
+    "name": "Chinese University of Hong Kong (Shenzhen)",
+    "latitude": "40.06619350293601",
+    "longitude": "116.26900323358969",
+    "locations": "[{'addr1': 'No.6 Tangjialing N Ring Rd, Haidian District', 'addr2': '(Job Location)', 'city': 'Beijing', 'state': 'Beijing', 'zip': 'na', 'country_cod",
+    "position_types": "[{'name': 'Postdoctoral Scholar'}]",
+    "categories": "[{'name': 'Econometrics'}, {'name': 'Industrial Organization'}, {'name': 'Behavioral Economics'}, {'name': 'Business Economics'}, {'name': 'Management",
+    "url": "https://econjobmarket.org/positions/12463",
+    "logo": "3220",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/3220"
+   },
+   {
+    "adtitle": "Postdoctoral Researcher (3 Years) – Transport / Urban Economics / Data Science",
+    "startdate": "2026-05-20",
+    "enddate": "2026-12-31",
+    "deadline_date": "2026-12-31",
+    "department": "THEMA (Theorie Economique, Modelisation et Applications)",
+    "name": "CY Cergy Paris Université",
+    "latitude": "49.03924810725869",
+    "longitude": "2.0760312393473606",
+    "locations": "[{'addr1': '-', 'addr2': None, 'city': 'Cergy-Pontoise', 'state': None, 'zip': None, 'country_code': 'FR', 'latitude': 49.039248107259, 'longitude': 2",
+    "position_types": "[{'name': 'Postdoctoral Scholar'}]",
+    "categories": "[{'name': 'Econometrics'}, {'name': 'Environmental; Energy; Ag. Econ'}, {'name': 'Public Economics'}, {'name': 'Behavioral Economics'}, {'name': 'Any ",
+    "url": "https://econjobmarket.org/positions/12485",
+    "logo": "1186",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/1186"
+   },
+   {
+    "adtitle": "Lab Manager in Experimental Economics",
+    "startdate": "2026-06-11",
+    "enddate": "2027-02-01",
+    "deadline_date": "2027-02-01",
+    "department": "Economics",
+    "name": "Institut Polytechnique de Paris",
+    "latitude": "48.7110505",
+    "longitude": "2.2076606",
+    "locations": "[{'addr1': 'CREST', 'addr2': '5 avenue Le Chatelier', 'city': 'Palaiseau', 'state': None, 'zip': '91220', 'country_code': 'FR', 'latitude': 48.7110505",
+    "position_types": "[{'name': 'Other academic'}]",
+    "categories": "[{'name': 'Experimental Economics'}]",
+    "url": "https://econjobmarket.org/positions/12514",
+    "logo": "10530",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/10530"
+   },
+   {
+    "adtitle": "Economics Faculty Positions at the Thapar School of Liberal Arts and Sciences",
+    "startdate": "2026-06-15",
+    "enddate": "2027-06-10",
+    "deadline_date": "2027-06-10",
+    "department": "School of Liberal Arts and Sciences",
+    "name": "Thapar Institute of Engineering & Technology",
+    "latitude": "30.3561739",
+    "longitude": "76.372143",
+    "locations": "[{'addr1': 'TSLAS, Bhadson Road, P.O. Box 32', 'addr2': None, 'city': 'Patiala', 'state': 'Punjab', 'zip': '147004', 'country_code': 'IN', 'latitude':",
+    "position_types": "[{'name': 'Assistant Professor'}, {'name': 'Associate Professor'}, {'name': 'Full Professor'}]",
+    "categories": "[{'name': 'Economic History'}, {'name': 'Experimental Economics'}, {'name': 'International Finance/Macro'}, {'name': 'Macroeconomics; Monetary'}, {'na",
+    "url": "https://econjobmarket.org/positions/12515",
+    "logo": "11148",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/11148"
+   },
+   {
+    "adtitle": "Assistant/Associate Professor",
+    "startdate": "2026-08-18",
+    "enddate": "2027-01-31",
+    "deadline_date": "2026-12-31",
+    "department": "Department of Economics",
+    "name": "Simon Fraser University",
+    "latitude": "49.279906040961954",
+    "longitude": "-122.92174458503725",
+    "locations": "[{'addr1': 'Simon Fraser University', 'addr2': '8888 University Drive', 'city': 'Burnaby', 'state': 'BC', 'zip': 'V5A 1S6', 'country_code': 'CA', 'lat",
+    "position_types": "[{'name': 'Assistant Professor'}, {'name': 'Associate Professor'}]",
+    "categories": "[{'name': 'Econometrics'}, {'name': 'Environmental; Energy; Ag. Econ'}, {'name': 'Industrial Organization'}, {'name': 'International Trade'}, {'name':",
+    "url": "https://econjobmarket.org/positions/12554",
+    "logo": "332",
+    "logo_url": "https://backend.econjobmarket.org/data/zz_public/json/Logo/332"
+   }
+  ]
  },
  "eu": {
-  "status": 200,
-  "type": "application/json",
-  "bytes": 35819,
-  "items": 0,
-  "head": "{\"apiVersion\":\"2.161\",\"terms\":\"***\",\"responseTime\":19,\"totalResults\":1235,\"pageNumber\":1,\"pageSize\":3,\"sort\":\"[deadlineDate:ASC]\",\"groupByField\":\"sortStatus\",\"queryLanguage\":{\"language\":\"en\",\"probability\":0.0},\"bestBets\":[],\"results\":[{\"apiVersion\":\"2.161\",\"reference\":\"43963824ESCQualityLabel1623283200000\",\"url\":\"https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/ESC-HUMAID-2021-QUAL-LABEL-FP.json\",\"contentType\":\"text/plain\",\"language\":\"en\",\"databaseLabel\":\"\",\"summary\":\"Quality Label Humanitarian Aid - Full Procedure\",\"weight\":0.0,\"groupById\":\"1\",\"content\":\"Quality Label Humanitarian Aid - Full Procedure\",\"accessRestriction\":false,\"checksum\":\"126863D452699F4B09BAA5A9D0BBFC2FE536C892E5F6D9DE0C48269D4E404EB5\",\"metadata\":{\"es_SortDate\":[\"2021-06-10T00:00:00.000+0000\"],\"keywords\":[\"[]\"],\"sortStatus\":[\"1\"],\"ccmTags2\":[\"HTITLE_000017297\",\"MTAGS_000063539\",\"MTAGS_000010499\",\"MTAGS_000034415\",\"MTAGS_000009327\",\"MTAGS_000053045\",\"MTAGS_000053045\",\"MTAGS_000019537\",\"MTAGS_000052117\",\"MTAGS_000042842\",\"MTAGS_000053045\",\"MTAGS_000059060\",\"MTAGS_000010032\",\"MTAGS_000085140\",\"MTAGS_000100197\",\"MTAGS_000065197\",\"MTAGS_000041953\",\"MTAGS_000037662\",\"MTAGS_000082163\",\"MTAGS_000024699\",\"MTAGS_000001036\",\"MTAGS_000019537\",\"MTAGS_000052921\",\"MTAGS_000008886\",\"MTAGS_000040602\",\"MTAGS_000022220\",\"MTAGS_000016818\",\"MTAGS_000027412\",\"MTAGS_000053045\",\"MTAGS_000059060\",\"MTAGS_000009327\",\"MTAGS_000060301\",\"MTAGS_000023221\",\"MTAGS_000058211\",\"MTAGS_000029492\",\"MTAGS_000012017\",\"MTAGS_000019537\",\"MTAGS_000077383\",\"MTAGS_000076648\",\"MTAGS_000062489\",\"MTAGS_000073330\",\"MTAGS_000012017\",\"MTAGS_000053045\",\"MTAGS_000008061\",\"MTAGS_000061906\",\"MTAGS_000053045\",\"MTAGS_000008061\",\"MTAGS_000010426\",\"MTAGS_000053045\",\"MTAGS_000002484\",\"MTAGS_000033124\",\"MTAGS_000058914\",\"MTAGS_000068750\",\"MTAGS_000052921\",\"MTAGS_000030676\",\"MTAGS_000002484\",\"MTAGS_000063539\",\"MTAGS_000070301\",\"MTAGS_000030449\",\"MTAGS_000008061\",\"MTAGS_000053045\",\"MTAGS_000059706\",\"MTAGS_000061185\",\"MTAGS_000003715\",\"MTAGS_000059290\",\"MTAGS_000076648\",\"MTAGS_000080984\",\"MTAGS_000004434\",\"MTAGS_000089305\",\"MTAGS_000004944\",\"MTAGS_000057019\",\"MTAGS_000015207\",\"MTAGS_000036868\",\"MTAGS_000054840\",\"MTAGS_000096412\",\"MTAGS_000061723\",\"MTAGS_000100106\",\"MTAGS_000086162\",\"MTAGS_000078667\",\"MTAGS_000101382\",\"MTAGS_000012802\",\"MTAGS_000079907\",\"MTAGS_000101661\",\"MTAGS_000013806\",\"MTAGS_000065197\",\"MTAGS_000052645\",\"MTAGS_000009327\",\"MTAGS_000027656\",\"MTAGS_000001509\",\"MTAGS_000043812\",\"MTAGS_000074704\",\"MTAGS_000009"
+  "total": 1235,
+  "keys": [
+   "latestInfos",
+   "es_SortDate",
+   "keywords",
+   "language",
+   "type",
+   "focusArea",
+   "destinationDetails",
+   "typeOfMGAs",
+   "callIdentifier",
+   "callccm2Id",
+   "destinationGroup",
+   "DATASOURCE",
+   "links",
+   "callTitle",
+   "frameworkProgramme",
+   "descriptionByte",
+   "identifier",
+   "es_ContentType",
+   "programmePeriod",
+   "deadlineDate",
+   "es_Combine",
+   "esST_URL",
+   "tags",
+   "cenTagsA",
+   "esDA_QueueDate",
+   "destinationDescription",
+   "actions",
+   "startDate",
+   "deadlineModel",
+   "status",
+   "supportInfo",
+   "sepTemplate",
+   "sortStatus",
+   "destination",
+   "topicConditions",
+   "title",
+   "esST_checksum",
+   "esST_FileName",
+   "ccm2Id",
+   "REFERENCE",
+   "programmeDivision",
+   "crossCuttingPriorities",
+   "esDA_FirstIngestDate",
+   "esDA_IngestDate",
+   "typesOfAction",
+   "url",
+   "allowPartnerSearch",
+   "budgetOverview",
+   "specificObjective"
+  ],
+  "ex": [
+   {
+    "ref": "50149121TOPICSen",
+    "url": "['https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-02']",
+    "summary": "Women’s, LGBTIQ and minority rights in a context of autocracy, conflict and geopolitical shifts",
+    "type": "['1']",
+    "callIdentifier": "['HORIZON-CL2-2027-01']",
+    "callTitle": "['Culture, Creativity and Inclusive Society - 2027']",
+    "frameworkProgramme": "['43108390']",
+    "identifier": "['HORIZON-CL2-2027-01-DEMOCRACY-02']",
+    "programmePeriod": "['2021 - 2027']",
+    "deadlineDate": "['2027-09-23T00:00:00.000+0000']",
+    "startDate": "['2027-05-13T00:00:00.000+0000']",
+    "deadlineModel": "['single-stage']",
+    "status": "['31094501']",
+    "title": "['Women’s, LGBTIQ and minority rights in a context of autocracy, conflict and geopolitical shifts']",
+    "typesOfAction": "['HORIZON  Research and Innovation Actions']"
+   },
+   {
+    "ref": "50149265TOPICSen",
+    "url": "['https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-06']",
+    "summary": "Closing the learning gap: uncovering causes and effective policy interventions for declining youth skills in mathematics, reading, and science",
+    "type": "['1']",
+    "callIdentifier": "['HORIZON-CL2-2027-01']",
+    "callTitle": "['Culture, Creativity and Inclusive Society - 2027']",
+    "frameworkProgramme": "['43108390']",
+    "identifier": "['HORIZON-CL2-2027-01-TRANSFO-06']",
+    "programmePeriod": "['2021 - 2027']",
+    "deadlineDate": "['2027-09-23T00:00:00.000+0000']",
+    "startDate": "['2027-05-13T00:00:00.000+0000']",
+    "deadlineModel": "['single-stage']",
+    "status": "['31094501']",
+    "title": "['Closing the learning gap: uncovering causes and effective policy interventions for declining youth skills in mathematics, reading, and science']",
+    "typesOfAction": "['HORIZON  Research and Innovation Actions']"
+   },
+   {
+    "ref": "50149001TOPICSen",
+    "url": "['https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-02']",
+    "summary": "Impact of in-kind benefits on income distribution and on vulnerable populations",
+    "type": "['1']",
+    "callIdentifier": "['HORIZON-CL2-2027-01']",
+    "callTitle": "['Culture, Creativity and Inclusive Society - 2027']",
+    "frameworkProgramme": "['43108390']",
+    "identifier": "['HORIZON-CL2-2027-01-TRANSFO-02']",
+    "programmePeriod": "['2021 - 2027']",
+    "deadlineDate": "['2027-09-23T00:00:00.000+0000']",
+    "startDate": "['2027-05-13T00:00:00.000+0000']",
+    "deadlineModel": "['single-stage']",
+    "status": "['31094501']",
+    "title": "['Impact of in-kind benefits on income distribution and on vulnerable populations']",
+    "typesOfAction": "['HORIZON  Research and Innovation Actions']"
+   },
+   {
+    "ref": "50146996TOPICSen",
+    "url": "['https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-COMMUNITIES-01']",
+    "summary": "Strengthening rural communities' resilience to shocks",
+    "type": "['1']",
+    "callIdentifier": "['HORIZON-CL6-2027-02']",
+    "callTitle": "['Call 02 - single stage (2027)']",
+    "frameworkProgramme": "['43108390']",
+    "identifier": "['HORIZON-CL6-2027-02-COMMUNITIES-01']",
+    "programmePeriod": "['2021 - 2027']",
+    "deadlineDate": "['2027-09-23T00:00:00.000+0000']",
+    "startDate": "['2027-04-20T00:00:00.000+0000']",
+    "deadlineModel": "['single-stage']",
+    "status": "['31094501']",
+    "title": "[\"Strengthening rural communities' resilience to shocks\"]",
+    "typesOfAction": "['HORIZON  Research and Innovation Actions']"
+   },
+   {
+    "ref": "50146610TOPICSen",
+    "url": "['https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-04']",
+    "summary": "Improving understanding of the contribution of the organic farming sector to sustainability",
+    "type": "['1']",
+    "callIdentifier": "['HORIZON-CL6-2027-02']",
+    "callTitle": "['Call 02 - single stage (2027)']",
+    "frameworkProgramme": "['43108390']",
+    "identifier": "['HORIZON-CL6-2027-02-FARM2FORK-04']",
+    "programmePeriod": "['2021 - 2027']",
+    "deadlineDate": "['2027-09-23T00:00:00.000+0000']",
+    "startDate": "['2027-04-20T00:00:00.000+0000']",
+    "deadlineModel": "['single-stage']",
+    "status": "['31094501']",
+    "title": "['Improving understanding of the contribution of the organic farming sector to sustainability']",
+    "typesOfAction": "['HORIZON Coordination and Support Actions']"
+   },
+   {
+    "ref": "50146556TOPICSen",
+    "url": "['https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-02']",
+    "summary": "Increasing mitigation of GHG emissions and feed efficiency through feed additives",
+    "type": "['1']",
+    "callIdentifier": "['HORIZON-CL6-2027-02']",
+    "callTitle": "['Call 02 - single stage (2027)']",
+    "frameworkProgramme": "['43108390']",
+    "identifier": "['HORIZON-CL6-2027-02-FARM2FORK-02']",
+    "programmePeriod": "['2021 - 2027']",
+    "deadlineDate": "['2027-09-23T00:00:00.000+0000']",
+    "startDate": "['2027-04-20T00:00:00.000+0000']",
+    "deadlineModel": "['single-stage']",
+    "status": "['31094501']",
+    "title": "['Increasing mitigation of GHG emissions and feed efficiency through feed additives']",
+    "typesOfAction": "['HORIZON Innovation Actions']"
+   }
+  ]
  },
- "grantsgov": {
-  "status": 200,
-  "type": "application/json",
-  "bytes": 14172,
-  "items": 0,
-  "head": "{\"errorcode\":0,\"msg\":\"Webservice Succeeds\",\"token\":\"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.IlBHSHJMYzRVUWUvK0tCdFJUYUorOWxwbWtCUmxRS3VONzBGRzRzVHE5OHM9Ig._IKlpZOn92LPiZh3DEEvQRRn1FNXTnD04Y78bejXTp4\",\"data\":{\"searchParams\":{\"resultType\":\"json\",\"searchOnly\":false,\"oppNum\":\"\",\"cfda\":\"\",\"sortBy\":\"\",\"oppStatuses\":\"posted\",\"startRecordNum\":0,\"eligibilities\":\"\",\"fundingInstruments\":\"\",\"fundingCategories\":\"\",\"agencies\":\"\",\"rows\":3,\"keyword\":\"\",\"keywordEncoded\":false},\"hitCount\":771,\"startRecord\":0,\"oppHits\":[{\"id\":\"356893\",\"number\":\"PAR-25-144\",\"title\":\"Dissemination and Implementation Research in Health (R01 Clinical Trial Optional)\",\"agencyCode\":\"HHS-NIH11\",\"agency\":\"National Institutes of Health\",\"openDate\":\"10/29/2024\",\"closeDate\":\"01/07/2028\",\"oppStatus\":\"posted\",\"docType\":\"synopsis\",\"cfdaList\":[\"93.279\",\"93.242\",\"93.273\",\"93.866\",\"93.847\",\"93.307\",\"93.172\",\"93.846\",\"93.399\",\"93.853\",\"93.837\",\"93.361\",\"93.867\",\"93.855\",\"93.213\",\"93.121\",\"93.865\",\"93.113\",\"93.839\",\"93.840\",\"93.233\",\"93.838\",\"93.310\"]},{\"id\":\"356920\",\"number\":\"PAR-25-143\",\"title\":\"Dissemination and Implementation Research in Health (R21 Clinical Trial Optional)\",\"agencyCode\":\"HHS-NIH11\",\"agency\":\"National Institutes of Health\",\"openDate\":\"10/31/2024\",\"closeDate\":\"01/07/2028\",\"oppStatus\":\"posted\",\"docType\":\"synopsis\",\"cfdaList\":[\"93.279\",\"93.242\",\"93.273\",\"93.989\",\"93.307\",\"93.172\",\"93.866\",\"93.399\",\"93.846\",\"93.361\",\"93.173\",\"93.121\",\"93.113\",\"93.855\",\"93.865\",\"93.213\",\"93.853\",\"93.310\"]},{\"id\":\"356907\",\"number\":\"PAR-25-233\",\"title\":\"Dissemination and Implementation Research in Health (R03 Clinical Trial Not Allowed)\",\"agencyCode\":\"HHS-NIH11\",\"agency\":\"National Institutes of Health\",\"openDate\":\"10/30/2024\",\"closeDate\":\"01/07/2028\",\"oppStatus\":\"posted\",\"docType\":\"synopsis\",\"cfdaList\":[\"93.399\",\"93.242\",\"93.121\",\"93.279\",\"93.310\",\"93.113\",\"93.853\",\"93.172\",\"93.989\",\"93.273\",\"93.865\",\"93.866\"]}],\"oppStatusOptions\":[{\"label\":\"posted\",\"value\":\"posted\",\"count\":771},{\"label\":\"closed\",\"value\":\"closed\",\"count\":8759},{\"label\":\"archived\",\"value\":\"archived\",\"count\":73673},{\"label\":\"forecasted\",\"value\":\"forecasted\",\"count\":558}],\"dateRangeOptions\":[{\"label\":\"Posted Date - Last 3 Days\",\"value\":\"3\",\"count\":6},{\"label\":\"Posted Date - Last 1 Week\",\"value\":\"7\",\"count\":33},{\"label\":\"Posted Date - Last 2 Weeks\",\"value\":\"14\",\"count\":60},{\"label\":\"Posted Date - Last 3 Weeks\",\"value\":\"21\",\"count\":72},{\"label\":\"Posted Date - Last 4 Weeks\",\"value\":\"28\",\"count\":85},{\"label\":\"Posted Date - Last 5 Weeks\",\"value\":\"35\",\"count"
+ "gg": [
+  {
+   "keys": [
+    "opportunityId",
+    "version",
+    "agencyCode",
+    "agencyName",
+    "agencyPhone",
+    "agencyAddressDesc",
+    "agencyDetails",
+    "topAgencyDetails",
+    "agencyContactPhone",
+    "agencyContactName",
+    "agencyContactDesc",
+    "agencyContactEmail",
+    "agencyContactEmailDesc",
+    "synopsisDesc",
+    "responseDate",
+    "responseDateDesc",
+    "fundingDescLinkUrl",
+    "fundingDescLinkDesc",
+    "postingDate",
+    "archiveDate",
+    "costSharing",
+    "awardCeiling",
+    "awardFloor",
+    "applicantEligibilityDesc",
+    "sendEmail",
+    "createTimeStamp",
+    "modComments",
+    "createdDate",
+    "lastUpdatedDate",
+    "applicantTypes",
+    "fundingInstruments",
+    "fundingActivityCategories",
+    "responseDateStr",
+    "postingDateStr",
+    "archiveDateStr",
+    "createTimeStampStr"
+   ],
+   "applicantTypes": [
+    {
+     "id": "06",
+     "description": "Public and State controlled institutions of higher education"
+    },
+    {
+     "id": "01",
+     "description": "County governments"
+    },
+    {
+     "id": "04",
+     "description": "Special district governments"
+    },
+    {
+     "id": "12",
+     "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+    },
+    {
+     "id": "07",
+     "description": "Native American tribal governments (Federally recognized)"
+    },
+    {
+     "id": "08",
+     "description": "Public housing authorities/Indian housing authorities"
+    },
+    {
+     "id": "13",
+     "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+    },
+    {
+     "id": "00",
+     "description": "State governments"
+    },
+    {
+     "id": "22",
+     "description": "For profit organizations other than small businesses"
+    },
+    {
+     "id": "02",
+     "description": "City or township governments"
+    },
+    {
+     "id": "05",
+     "description": "Independent school districts"
+    },
+    {
+     "id": "20",
+     "description": "Private institutions of higher education"
+    },
+    {
+     "id": "23",
+     "description": "Small businesses"
+    },
+    {
+     "id": "25",
+     "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+    },
+    {
+     "id": "11",
+     "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+    }
+   ],
+   "elig": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession.",
+   "cats": [
+    {
+     "id": "ED",
+     "description": "Education"
+    },
+    {
+     "id": "ENV",
+     "description": "Environment"
+    },
+    {
+     "id": "FN",
+     "description": "Food and Nutrition"
+    },
+    {
+     "id": "HL",
+     "description": "Health"
+    },
+    {
+     "id": "ISS",
+     "description": "Income Security and Social Services"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "opportunityId",
+    "version",
+    "agencyCode",
+    "agencyName",
+    "agencyPhone",
+    "agencyAddressDesc",
+    "agencyDetails",
+    "topAgencyDetails",
+    "agencyContactPhone",
+    "agencyContactName",
+    "agencyContactDesc",
+    "agencyContactEmail",
+    "agencyContactEmailDesc",
+    "synopsisDesc",
+    "responseDate",
+    "responseDateDesc",
+    "fundingDescLinkUrl",
+    "fundingDescLinkDesc",
+    "postingDate",
+    "archiveDate",
+    "costSharing",
+    "awardCeiling",
+    "awardFloor",
+    "applicantEligibilityDesc",
+    "sendEmail",
+    "createTimeStamp",
+    "modComments",
+    "createdDate",
+    "lastUpdatedDate",
+    "applicantTypes",
+    "fundingInstruments",
+    "fundingActivityCategories",
+    "responseDateStr",
+    "postingDateStr",
+    "archiveDateStr",
+    "createTimeStampStr"
+   ],
+   "applicantTypes": [
+    {
+     "id": "22",
+     "description": "For profit organizations other than small businesses"
+    },
+    {
+     "id": "05",
+     "description": "Independent school districts"
+    },
+    {
+     "id": "01",
+     "description": "County governments"
+    },
+    {
+     "id": "08",
+     "description": "Public housing authorities/Indian housing authorities"
+    },
+    {
+     "id": "20",
+     "description": "Private institutions of higher education"
+    },
+    {
+     "id": "07",
+     "description": "Native American tribal governments (Federally recognized)"
+    },
+    {
+     "id": "04",
+     "description": "Special district governments"
+    },
+    {
+     "id": "02",
+     "description": "City or township governments"
+    },
+    {
+     "id": "13",
+     "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+    },
+    {
+     "id": "23",
+     "description": "Small businesses"
+    },
+    {
+     "id": "12",
+     "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+    },
+    {
+     "id": "06",
+     "description": "Public and State controlled institutions of higher education"
+    },
+    {
+     "id": "00",
+     "description": "State governments"
+    },
+    {
+     "id": "11",
+     "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+    },
+    {
+     "id": "25",
+     "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+    }
+   ],
+   "elig": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession.",
+   "cats": [
+    {
+     "id": "ED",
+     "description": "Education"
+    },
+    {
+     "id": "ENV",
+     "description": "Environment"
+    },
+    {
+     "id": "HL",
+     "description": "Health"
+    },
+    {
+     "id": "ISS",
+     "description": "Income Security and Social Services"
+    }
+   ]
+  }
+ ],
+ "vinnova": "ERR TimeoutError: The read operation timed out",
+ "formas": {
+  "len": 62327,
+  "at": -1,
+  "snip": "<!DOCTYPE html> <html lang=\"en\" class=\"sv-no-js sv-template-lista-utlysningar\"> <head> <meta charset=\"UTF-8\"> <script nonce=\"7df33421-f48e-11f1-bbac-457b911a8eaf\">(function(c){c.add('sv-js');c.remove('sv-no-js');})(document.documentElement.classList)</script> <title>All calls - Formas</title> <link rel=\"preload\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/js/jquery.js\" as=\"script\"> <link rel=\"preload\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/envision/envision.js\" as=\"script\"> <link rel=\"preload\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/js/utils.js\" as=\"script\"> <link rel=\"preload\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/js/portlets.js\" as=\"script\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1, shrink-to-fit=no\"> <meta name=\"dcterms.identifier\" content=\"https://formas.se\"> <meta name=\"dcterms.language\" content=\"en\"> <meta name=\"dcterms.format\" content=\"text/html\"> <meta name=\"dcterms.type\" content=\"text\"> <link rel=\"canonical\" href=\"/en/start-page/apply-for-funding/all-calls.html\"> <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.698993861662e4850db8855/1796196779495/sitevision-responsive-grids.css\"> <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.698993861662e4850db8855/1796196959556/sitevision-spacing.css\"> <link rel=\"stylesheet\" type=\"text/css\" href=\"/2.698993861662e4850db8855/5742/125/print/SiteVision.css\"> <link rel=\"stylesheet\" type=\"text/css\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/css/portlets.css\"> <link rel=\"stylesheet\" type=\"text/css\" href=\"/sitevision/system-resource/7278339a93e2d9cd3339417c4bf7ecac29829fcd1bf96202a8bc2c96421d49be/envision/envision.css\"> <link rel=\"stylesheet\" type=\"text/css\" media=\"print\" href=\"/download/18.698993861662e4850dba0a4/1549956105947/print.css\"> <link rel=\"stylesheet\" type=\"text/css\" media=\"all\" href=\"/download/18.698993861662e4850dba0a5/1782828819557/main.css\"> <link rel=\"stylesheet\" type=\"text/css\" media=\"all\" href=\"/download/18.2ad5e706175c874043f31164/1748852570898/main-gulp3.css\"> <link rel=\"stylesheet\" type=\"text/css\" media=\"all\" href=\"/download/18.7357e3f3168752d5a101973d/1549956105955/read-it.css\"> <link rel=\"stylesheet\" type=\"text/css\" href=\"/webapp-resource/4.42239a9c1666b7348d25a962/360.27f1fe4c168c1d81751e1c9/1549880974184/webapp-assets.css\"> <link rel=\"stylesheet\" type=\"text/css\" href=\"/webapp-resource/4.42239a9c1666b7348d25a962/360.3313e5ef196f10a1de5297a/1747928737102/webapp-assets.css\"> <link rel=\"stylesheet\" type=\"text/css\" href=\"/webapp-resource/4.42239a9c1666b7348d25a962/360.77bad93616ed5268a1c1294/1575558998996/webapp-assets.css\"> <link rel=\"stylesheet\" type=\"te"
+ },
+ "forte": {
+  "len": 36994,
+  "at": 21492,
+  "snip": "050-f48e-11f1-b83f-ab6ea43f73c7\" >AppRegistry.registerBootstrapData('12.d2b18b4195b2913b57bc28','12.d2b18b4195b2913b57bc28','AGNOSTIC_RENDERER');</script><script nonce=\"7e79f050-f48e-11f1-b83f-ab6ea43f73c7\">AppRegistry.registerInitialState('12.d2b18b4195b2913b57bc28',{\"articles\":[{\"url\":\"/en/funding/funding-opportunities/project-grants-2027\",\"title\":\"Project grants 2027\",\"preamble\":\"This call welcomes applications on research questions within Forte’s areas of health, working life and welfare.\",\"status\":\"Kommande\",\"opens\":\"7 January, 10.00 CET\",\"closes\":\"2 March, 14.00 CET\",\"decision\":\"October 2027\",\"projectstart\":\"January 2028\",\"areas\":[],\"openTs\":1799312400000,\"closeTs\":1803992400000,\"decisionTs\":1823551200000},{\"url\":\"/en/funding/funding-opportunities/starting-grants-2027\",\"title\":\"Starting grants 2027\",\"preamble\":\"This call welcomes applications from junior researchers on research questions within Forte’s areas of health, working life and welfare.\",\"status\":\"Kommande\",\"opens\":\"21 January 2027, 10.00 CET\",\"closes\":\"18 March 2027, 14.00 CET\",\"decision\":\"October 2027\",\"projectstart\":\"1 January 2028\",\"areas\":[],\"openTs\":1800522000000,\"closeTs\":1805374800000,\"decisionTs\":1823551200000},{\"url\":\"/en/funding/funding-opportunities/enabling-a-longer-and-sustainable-working-life-2027\",\"title\":\"Enabling a longer and sustainable working life 2027\",\"preamble\":\"The purpose of this call is to advance knowledge of the conditions that enable older people to remain in the workforce. Approximately SEK 102 million will be allocated to research project grants in this call .\",\"status\":\"Kommande\",\"opens\":\"March 2027\",\"closes\":\"May 2027\",\"decision\":\"November 2027\",\"projectstart\":\"December 2027\",\"areas\":[],\"openTs\":1805065200000,\"closeTs\":1810245600000,\"decisionTs\":1826233200000},{\"url\":\"/en/funding/funding-opportunities/healthcare-of-the-future-2027-thcs\",\"title\":\"Healthcare of the future 2027 (THCS)\",\"preamble\":\"Forte is participating in the fifth call within the European Partnership on Transforming Health and Care Systems (THCS). This call welcomes applications for research that can contribute to the long-term sustainability of the health and care workforce.\",\"status\":\"Öppen\",\"opens\":\"16 November 2026\",\"closes\":\"21 January 2027, 14.00 CET\",\"decision\":\"fall 2027\",\"projectstart\":\"spring 2028\",\"areas\":[],\"openTs\":1794819600000,\"closeTs\":1800536400000,\"decisionTs\":1826233200000},{\"url\":\"/en/funding/funding-opportunities/transdisciplinary-research-on-womens-health-nordforsk\",\"title\":\"Transdisciplinary research on women’s health (NordForsk)\",\"preamble\":\"NordForsk launches a call for proposals on women’s health research. Forte is one of the funding partners participating in the call.\",\"status\":\"Öppen\",\"opens\":\"16 November 2026\",\"closes\":\"2 March 2027, 13.00 CET\",\"decision\":\"June 2027\",\"projectstart\":\"Fall 2027\",\"areas\":[],\"openTs\":1794783600000,\"closeTs\":1803988800000,\"decisionTs\":1810504800000},{\"url\":\"/en/funding/funding-opportunities/care-and-support-for-people-with-dementia-2027\",\"title\":\"Care and support for people with dementia 2027\",\"preamble\":\"This call aims to address needs and challenges in the health and social care of people living with dementia, family members and others close to them. Applicants can apply for either an impact grant or a grant for a res"
  }
 }
