@@ -13,6 +13,7 @@ import re
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 import uuid
 
@@ -32,6 +33,53 @@ def fetch(url, data=None, headers=None, timeout=60, tries=2):
             if attempt == tries - 1:
                 raise
             time.sleep(5)
+
+
+ROBOTS = {}
+
+
+def allowed(url):
+    """True when the site's robots.txt permits this address (wildcards included)."""
+    u = urllib.parse.urlsplit(url)
+    if u.netloc not in ROBOTS:
+        try:
+            text = fetch(f"{u.scheme}://{u.netloc}/robots.txt", tries=2)
+        except urllib.error.HTTPError as e:
+            text = "" if 400 <= e.code < 500 else "User-agent: *\nDisallow: /"
+        except Exception:
+            text = "User-agent: *\nDisallow: /"
+        groups, agents, in_rules = {}, [], False
+        for line in text.splitlines():
+            key, sep, value = line.split("#")[0].partition(":")
+            key, value = key.strip().lower(), value.strip()
+            if not sep:
+                continue
+            if key == "user-agent":
+                if in_rules:
+                    agents, in_rules = [], False
+                agents.append(value.lower())
+                groups.setdefault(value.lower(), [])
+            elif key in ("allow", "disallow"):
+                in_rules = True
+                for a in agents:
+                    if value:
+                        groups[a].append((key == "allow", value))
+        ROBOTS[u.netloc] = groups.get("open-calls-tracker", groups.get("*", []))
+    path = (u.path or "/") + (f"?{u.query}" if u.query else "")
+    best = (0, True)
+    for ok, rule in ROBOTS[u.netloc]:
+        pattern = re.escape(rule).replace(r"\*", ".*")
+        if pattern.endswith(r"\$"):
+            pattern = pattern[:-2] + "$"
+        if re.match(pattern, path):
+            best = max(best, (len(rule), ok))
+    return best[1]
+
+
+def page(url, **kw):
+    if not allowed(url):
+        raise RuntimeError("robots.txt does not allow this page")
+    return fetch(url, **kw)
 
 
 def clean(s, limit=None):
@@ -80,7 +128,7 @@ CODES = dict(x.split(":") for x in (
     "LU:Luxembourg MO:Macau MX:Mexico MY:Malaysia NL:Netherlands NO:Norway NZ:New_Zealand PL:Poland PT:Portugal "
     "QA:Qatar RO:Romania SA:Saudi_Arabia SE:Sweden SG:Singapore SI:Slovenia SK:Slovakia TH:Thailand TR:Turkey "
     "TW:Taiwan UA:Ukraine AE:United_Arab_Emirates UK:United_Kingdom US:United_States ZA:South_Africa EG:Egypt "
-    "PE:Peru AR:Argentina VN:Vietnam ID:Indonesia PK:Pakistan BD:Bangladesh").split())
+    "MA:Morocco AM:Armenia GE:Georgia PE:Peru AR:Argentina VN:Vietnam ID:Indonesia PK:Pakistan BD:Bangladesh").split())
 CODES = {k: v.replace("_", " ") for k, v in CODES.items()}
 US_STATES = ("Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Hawaii|Idaho|Illinois|"
              "Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|"
@@ -148,7 +196,7 @@ def job(deadline, country, institution, title, detail, url, source, posted=None,
     if posted:
         note += f" Posted {iso(posted)}."
     return {"deadline": iso(deadline) or "See advert", "country": country or "Not stated",
-            "institution": clean(institution, 120) or "See advert", "title": clean(title, 200),
+            "institution": re.sub(r"^Texas A$", "Texas A&M University", clean(institution, 120)) or "See advert", "title": clean(title, 200),
             "field": field_of(title, detail), "type": kind, "detail": clean(detail, 220) or "See advert.",
             "url": url, "source": source, "note": note}
 
@@ -158,7 +206,7 @@ def madgex(name, base):
     for kw in ("assistant professor", "tenure track"):
         for page in range(1, 11):
             url = f"{base}?{urllib.parse.urlencode({'keywords': kw, 'page': page})}"
-            items = re.findall(r"<item[ >].*?</item>", fetch(url), re.S)
+            items = re.findall(r"<item[ >].*?</item>", page(url), re.S)
             new = 0
             for it in items:
                 tag = lambda t: (re.search(rf"<{t}[^>]*>(.*?)</{t}>", it, re.S) or [0, ""])[1]
@@ -194,7 +242,7 @@ def euraxess():
     for kw in ("assistant professor", "tenure track"):
         for page in range(0, 15):
             q = urllib.parse.urlencode({"keywords": kw, "page": page, "sort[name]": "created", "sort[direction]": "DESC"})
-            t = fetch(f"https://euraxess.ec.europa.eu/jobs/search?{q}")
+            t = page(f"https://euraxess.ec.europa.eu/jobs/search?{q}")
             blocks = re.split(r'(?=<ul class="ecl-content-block__primary-meta-container")', t)[1:]
             new = 0
             for b in blocks:
@@ -229,7 +277,7 @@ def jobsacuk():
     rows, seen, total = [], set(), 0
     for kw in ("assistant professor", "tenure track"):
         q = urllib.parse.urlencode({"keywords": kw, "pageSize": 200, "sortOrder": 1})
-        t = fetch(f"https://www.jobs.ac.uk/search/?{q}")
+        t = page(f"https://www.jobs.ac.uk/search/?{q}")
         for b in re.split(r'(?=<div class="j-search-result__result)', t)[1:]:
             m = re.search(r'<a href="(/job/[^"]+)">(.*?)</a>', b, re.S)
             if not m or m.group(1) in seen:
@@ -405,7 +453,7 @@ def vinnova():
 
 def sitevision(funder, url, host):
     """Forte embeds its call list as JSON in the page."""
-    t = fetch(url)
+    t = page(url)
     rows, seen = [], set()
     for m in re.finditer(r"registerInitialState\('[^']*',", t):
         try:
@@ -483,15 +531,46 @@ def grantsgov():
     return rows
 
 
+def add_deadlines(rows):
+    """Job-board feeds omit the closing date; read it once from each advert page."""
+    path = "data/deadline_cache.json"
+    try:
+        cache = json.load(open(path))
+    except (OSError, ValueError):
+        cache = {}
+    boards = ("Science Careers", "Chronicle of Higher Education")
+    checked, failures, keep = 0, {b: 0 for b in boards}, []
+    for r in rows:
+        if r["source"] in boards and r["deadline"] == "See advert":
+            url = r["url"]
+            if url not in cache and checked < 900 and failures[r["source"]] < 5:
+                try:
+                    t = page(url, timeout=30, tries=1)
+                    m = re.search(r'"validThrough"\s*:\s*"(\d{4}-\d\d-\d\d)', t)
+                    cache[url] = m.group(1) if m else ""
+                    failures[r["source"]] = 0
+                except Exception:
+                    failures[r["source"]] += 1
+                checked += 1
+                time.sleep(0.7)
+            if cache.get(url):
+                if cache[url] < iso(TODAY):
+                    continue
+                r["deadline"] = cache[url]
+                r["note"] += " Deadline is the advert's listed end date."
+        keep.append(r)
+    json.dump(cache, open(path, "w"), indent=0, sort_keys=True)
+    print(f"advert pages read for deadlines: {checked}", flush=True)
+    return keep
+
+
 JOB_SOURCES = {
     "EURAXESS": euraxess,
     "jobs.ac.uk": jobsacuk,
     "Swedish university vacancy feeds": varbi,
     "Jobbnorge (Norway)": jobbnorge,
     "EconJobMarket": econjobmarket,
-    "Nature Careers": lambda: madgex("Nature Careers", "https://www.nature.com/naturecareers/jobsrss/"),
     "Science Careers": lambda: madgex("Science Careers", "https://jobs.sciencecareers.org/jobsrss/"),
-    "Times Higher Education": lambda: madgex("Times Higher Education", "https://www.timeshighereducation.com/unijobs/jobsrss/"),
     "Chronicle of Higher Education": lambda: madgex("Chronicle of Higher Education", "https://jobs.chronicle.com/jobsrss/"),
 }
 FUNDING_SOURCES = {
@@ -533,7 +612,7 @@ def main():
         unique.update([r["url"], key])
         jobs.append(r)
     order = lambda r: (parse_date(r["deadline"]) or dt.date.max, r["title"])
-    result["jobs"] = sorted(jobs, key=order)
+    result["jobs"] = sorted(add_deadlines(jobs), key=order)
     result["funding"] = sorted(result["funding"], key=order)
     result["europe"] = sorted(EUROPE)
     with open(OUT, "w") as f:
