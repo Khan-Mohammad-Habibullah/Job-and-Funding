@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open funding and job calls</title>
-<meta name="claude:search" content="A tracker of assistant professor calls in Europe and research funding calls in Sweden and the EU. Two spreadsheet-style tabs with searchable rows, deadline countdowns, fit ratings and source links.">
+<meta name="claude:search" content="A tracker of assistant professor calls in Europe and research funding calls in Sweden and the EU. Two spreadsheet-style tabs with searchable rows, column filter dropdowns, deadline countdowns, fit ratings and source links.">
 <meta name="robots" content="noindex">
 <style>
 :root{--bg:#f6f7f4;--card:#fff;--ink:#17201c;--mute:#5a675f;--line:#dde2dc;--acc:#0d6b57;--warn:#9a5b00;--off:#8b918d;--head:#eef0ec}
@@ -32,6 +32,16 @@ tr.closed td:not(.num){color:var(--off)}
 .left{display:block;font-size:12px;color:var(--acc)}
 .left.soon{color:var(--warn)}
 .left.gone{color:var(--off)}
+.fbtn{float:right;margin-left:6px;padding:0 5px;font:inherit;font-size:11px;line-height:18px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--mute);cursor:pointer}
+.fbtn.on{background:var(--acc);border-color:var(--acc);color:var(--card)}
+.menu{position:absolute;z-index:10;width:280px;padding:8px;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:13px}
+.menu button,#clear{font:inherit;padding:5px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);cursor:pointer}
+.menu .row{display:flex;gap:6px;margin-bottom:6px}
+.menu .row button{flex:1}
+.menu input[type=search]{width:100%;min-width:0;margin-bottom:6px;padding:5px 8px}
+.menu .values{max-height:220px;overflow:auto;border:1px solid var(--line);border-radius:6px;padding:4px 6px;margin-bottom:6px}
+.menu label{display:flex;gap:6px;align-items:flex-start;padding:2px 0;overflow-wrap:anywhere}
+.menu label[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -44,8 +54,8 @@ tr.closed td:not(.num){color:var(--off)}
 </nav>
 <div class="tools">
 <input type="search" id="q" placeholder="Search field, country, funder…" aria-label="Search">
-<select id="pick" aria-label="Filter"></select>
 <label><input type="checkbox" id="hide"> Hide passed deadlines</label>
+<button type="button" id="clear">Clear filters</button>
 </div>
 <p class="count" id="count"></p>
 <div class="grid" id="list"></div>
@@ -56,6 +66,7 @@ const $ = id => document.getElementById(id);
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 const now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
 let view = "jobs";
+const state = {jobs: {filters: new Map(), sort: null}, funding: {filters: new Map(), sort: null}};
 const COLS = {
   jobs: [["Deadline",110],["Country",100],["Institution",200],["Position",300],["Field",180],["Type",160],["Early-career fit / eligibility",300],["Link",260],["Link type",140],["Verification note",300]],
   funding: [["Funder",150],["Call / programme",260],["Deadline or window",190],["Type",160],["Early-career fit",120],["Why (fit for postdocs / early career)",320],["Link",300],["Link type",120],["Date status / notes",260]]
@@ -71,15 +82,24 @@ function items(){
   });
 }
 function render(){
-  const q = $("q").value.toLowerCase(), pick = $("pick").value, hide = $("hide").checked;
+  const q = $("q").value.toLowerCase(), hide = $("hide").checked, {filters, sort} = state[view];
   const all = items();
-  const shown = all.filter(i => (!hide || !i.closed) && (!pick || i.key === pick) && (!q || i.cells.join(" ").toLowerCase().includes(q)));
+  const shown = all.filter(i => (!hide || !i.closed) && [...filters].every(([c, ok]) => ok.has(i.cells[c])) && (!q || i.cells.join(" ").toLowerCase().includes(q)));
+  if (sort) shown.sort((a, b) => sort.dir * a.cells[sort.col].localeCompare(b.cells[sort.col], "en", {numeric: true}));
   $("count").textContent = shown.length + " of " + all.length + " rows";
   const table = el("table"), group = el("colgroup"), head = el("tr"), body = el("tbody");
   const cols = [["#",44], ...COLS[view]];
   cols.forEach(([name, w], c) => {
     const col = el("col"); col.style.width = w + "px"; group.append(col);
-    head.append(el("th", name, c ? "" : "num"));
+    const th = el("th", name, c ? "" : "num");
+    if (c) {
+      const active = filters.has(c - 1) || (sort && sort.col === c - 1);
+      const b = el("button", "▼", active ? "fbtn on" : "fbtn");
+      b.type = "button"; b.dataset.col = c - 1; b.setAttribute("aria-label", "Filter " + name);
+      b.addEventListener("click", () => openMenu(c - 1, name));
+      th.prepend(b);
+    }
+    head.append(th);
   });
   table.style.width = cols.reduce((sum, c) => sum + c[1], 0) + "px";
   const thead = el("thead"); thead.append(head);
@@ -102,14 +122,64 @@ function render(){
   table.append(group, thead, body);
   $("list").replaceChildren(table);
 }
+let menu = null, menuCol = null;
+function closeMenu(){ if (menu) menu.remove(); menu = null; menuCol = null; }
+function openMenu(col, name){
+  const again = menuCol === col;
+  closeMenu();
+  if (again) return;
+  const st = state[view];
+  const values = [...new Set(items().map(i => i.cells[col]))].sort((a, b) => a.localeCompare(b, "en", {numeric: true}));
+  const picked = new Set(st.filters.get(col) || values);
+  menu = el("div", "", "menu"); menuCol = col;
+  menu.setAttribute("role", "dialog"); menu.setAttribute("aria-label", "Filter " + name);
+  const button = (text, run) => { const b = el("button", text); b.type = "button"; b.addEventListener("click", run); return b; };
+  const sorting = el("div", "", "row");
+  sorting.append(button("Sort A → Z", () => { st.sort = {col, dir: 1}; render(); closeMenu(); }),
+                 button("Sort Z → A", () => { st.sort = {col, dir: -1}; render(); closeMenu(); }));
+  const find = el("input"); find.type = "search"; find.placeholder = "Find a value…"; find.setAttribute("aria-label", "Find a value");
+  const list = el("div", "", "values");
+  const check = (text, on) => { const l = el("label"), c = el("input"); c.type = "checkbox"; c.checked = on; l.append(c, el("span", text)); return [l, c]; };
+  const [allLabel, allBox] = check("(Select all)", true);
+  const rows = values.map(v => {
+    const [label, box] = check(v || "(blank)", picked.has(v));
+    box.addEventListener("change", () => { box.checked ? picked.add(v) : picked.delete(v); apply(); });
+    return {v, label, box};
+  });
+  const visible = () => rows.filter(r => !r.label.hidden);
+  const sync = () => {
+    const n = visible().filter(r => r.box.checked).length;
+    allBox.checked = n > 0 && n === visible().length;
+    allBox.indeterminate = n > 0 && n < visible().length;
+  };
+  const apply = () => {
+    picked.size === values.length ? st.filters.delete(col) : st.filters.set(col, new Set(picked));
+    sync(); render();
+  };
+  allBox.addEventListener("change", () => { const on = allBox.checked; visible().forEach(r => { r.box.checked = on; on ? picked.add(r.v) : picked.delete(r.v); }); apply(); });
+  find.addEventListener("input", () => { rows.forEach(r => r.label.hidden = !r.v.toLowerCase().includes(find.value.toLowerCase())); sync(); });
+  list.append(allLabel, ...rows.map(r => r.label));
+  const foot = el("div", "", "row");
+  foot.append(button("Reset column", () => { st.filters.delete(col); if (st.sort && st.sort.col === col) st.sort = null; render(); closeMenu(); }),
+              button("Done", closeMenu));
+  menu.append(sorting, find, list, foot);
+  document.body.append(menu);
+  sync();
+  const r = document.querySelector('.fbtn[data-col="' + col + '"]').getBoundingClientRect();
+  menu.style.top = (r.bottom + scrollY + 4) + "px";
+  menu.style.left = Math.max(8, Math.min(r.right - menu.offsetWidth, document.documentElement.clientWidth - menu.offsetWidth - 8)) + scrollX + "px";
+}
+document.addEventListener("pointerdown", e => { if (menu && !menu.contains(e.target) && !e.target.closest(".fbtn")) closeMenu(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+["wheel", "touchmove"].forEach(t => $("list").addEventListener(t, closeMenu, {passive: true}));
+$("clear").addEventListener("click", () => { state[view].filters.clear(); state[view].sort = null; $("q").value = ""; $("hide").checked = false; closeMenu(); render(); });
 function show(){
+  closeMenu();
   view = location.hash === "#funding" ? "funding" : "jobs";
   document.querySelectorAll("nav a").forEach(a => a.dataset.v === view ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
-  const keys = view === "jobs" ? [...new Set(DATA.jobs.map(r => r[1]))].sort() : ["High","Medium–High","Medium","Low–Medium","Low"];
-  $("pick").replaceChildren(new Option(view === "jobs" ? "All countries" : "Any early-career fit", ""), ...keys.map(k => new Option(k, k)));
   render();
 }
-["q","pick","hide"].forEach(id => $(id).addEventListener("input", render));
+["q","hide"].forEach(id => $(id).addEventListener("input", render));
 addEventListener("hashchange", show);
 show();
 </script>
