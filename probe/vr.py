@@ -6,12 +6,9 @@ def look(u):
     print("URL", u, "allowed", c.allowed(u), "n", len(titles))
     for h, x in titles[:10]: print("   ", h, x[:80])
     return t
-t = look("https://euraxess.ec.europa.eu/jobs/search")
-print("FORMS", re.findall(r"<form[^>]*>", t)[:6])
-print("INPUTS", [x for x in re.findall(r'<(?:input|select)[^>]*name="([^"]+)"', t)][:30])
-print("LINKS", sorted(set(html.unescape(x) for x in re.findall(r'href="([^"]*(?:\?|&amp;)(?:f%5B|f\[|page=)[^"]*)"', t)))[:25])
-for u in ["https://euraxess.ec.europa.eu/jobs/search?keywords=assistant+professor&page=1",
-          "https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=keywords%3Aassistant%20professor",
-          "https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=keywords%3Aassistant%20professor&page=1"]:
-    time.sleep(3)
+import urllib.request
+print([l for l in c.fetch("https://euraxess.ec.europa.eu/robots.txt").splitlines() if "delay" in l.lower() or "search" in l.lower() or "page" in l.lower()])
+for u in ["https://euraxess.ec.europa.eu/jobs/search?page=1", "https://euraxess.ec.europa.eu/jobs/search?page=2",
+          "https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=job_research_profile%3A447", "https://euraxess.ec.europa.eu/jobs/search?page=60"]:
+    time.sleep(10)
     look(u)
