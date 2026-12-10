@@ -238,38 +238,39 @@ def madgex(name, base):
 
 
 def euraxess():
+    """The portal serves its ten newest adverts whatever the query, so matches are kept from day to day."""
     rows, seen = [], set()
-    for kw in ("assistant professor", "tenure track"):
-        for page in range(0, 15):
-            q = urllib.parse.urlencode({"keywords": kw, "page": page, "sort[name]": "created", "sort[direction]": "DESC"})
-            t = re.sub(r"\s+", " ", get_page(f"https://euraxess.ec.europa.eu/jobs/search?{q}"))
-            blocks = re.split(r'(?=<ul class="ecl-content-block__primary-meta-container")', t)[1:]
-            new = 0
-            for b in blocks:
-                m = re.search(r'<h3 class="ecl-content-block__title">\s*<a href="(/jobs/\d+)"[^>]*>(.*?)</a>', b, re.S)
-                if not m or m.group(1) in seen:
-                    continue
-                seen.add(m.group(1))
-                new += 1
-                title = clean(m.group(2))
-                if UNWANTED.search(title) or not WANTED.search(title):
-                    continue
-                org = clean((re.search(r'primary-meta-item">(.*?)</li>', b, re.S) or [0, ""])[1])
-                posted = parse_date((re.search(r"Posted on:\s*([^<]+)", b) or [0, ""])[1])
-                text = clean(b)
-                deadline = parse_date((re.search(r"Application Deadline:\s*(.{0,40})", text) or [0, ""])[1])
-                if deadline and deadline < TODAY:
-                    continue
-                loc = (re.search(r"Work Locations:\s*(.*?)(?:Research Field:|Researcher Profile:|$)", text) or [0, ""])[1]
-                cm = re.search(r"Number of offers:\s*\d+,\s*([^,]+),", loc)
-                desc = clean((re.search(r'content-block__description">(.*?)</div>', b, re.S) or [0, ""])[1])
-                rows.append(job(deadline, country_of(cm.group(1) if cm else loc), org, title, desc,
-                                "https://euraxess.ec.europa.eu" + m.group(1), "EURAXESS", posted))
-            time.sleep(2)
-            if not new:
-                break
+    t = re.sub(r"\s+", " ", get_page("https://euraxess.ec.europa.eu/jobs/search"))
+    blocks = re.split(r'(?=<ul class="ecl-content-block__primary-meta-container")', t)[1:]
+    for b in blocks:
+        m = re.search(r'<h3 class="ecl-content-block__title">\s*<a href="(/jobs/\d+)"[^>]*>(.*?)</a>', b, re.S)
+        if not m or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        title = clean(m.group(2))
+        if UNWANTED.search(title) or not WANTED.search(title):
+            continue
+        org = clean((re.search(r'primary-meta-item">(.*?)</li>', b, re.S) or [0, ""])[1])
+        posted = parse_date((re.search(r"Posted on:\s*([^<]+)", b) or [0, ""])[1])
+        text = clean(b)
+        deadline = parse_date((re.search(r"Application Deadline:\s*(.{0,40})", text) or [0, ""])[1])
+        if deadline and deadline < TODAY:
+            continue
+        loc = (re.search(r"Work Locations:\s*(.*?)(?:Research Field:|Researcher Profile:|$)", text) or [0, ""])[1]
+        cm = re.search(r"Number of offers:\s*\d+,\s*([^,]+),", loc)
+        desc = clean((re.search(r'content-block__description">(.*?)</div>', b, re.S) or [0, ""])[1])
+        rows.append(job(deadline, country_of(cm.group(1) if cm else loc), org, title, desc,
+                        "https://euraxess.ec.europa.eu" + m.group(1), "EURAXESS", posted))
     if not seen:
         raise RuntimeError("no listings found; page layout may have changed")
+    try:
+        earlier = [r for r in json.load(open(OUT))["jobs"] if r.get("feed") == "EURAXESS"]
+    except (OSError, ValueError, KeyError):
+        earlier = []
+    have = {r["url"] for r in rows}
+    cutoff = TODAY - dt.timedelta(days=90)
+    rows += [r for r in earlier if r["url"] not in have and
+             ((parse_date(r["deadline"]) or TODAY) >= TODAY) and (parse_date(r["deadline"]) or (parse_date(r["seen"]) or TODAY) >= cutoff)]
     return rows
 
 
