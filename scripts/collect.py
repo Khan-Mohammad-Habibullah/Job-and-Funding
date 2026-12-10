@@ -76,7 +76,7 @@ def allowed(url):
     return best[1]
 
 
-def page(url, **kw):
+def get_page(url, **kw):
     if not allowed(url):
         raise RuntimeError("robots.txt does not allow this page")
     return fetch(url, **kw)
@@ -206,7 +206,7 @@ def madgex(name, base):
     for kw in ("assistant professor", "tenure track"):
         for page in range(1, 11):
             url = f"{base}?{urllib.parse.urlencode({'keywords': kw, 'page': page})}"
-            items = re.findall(r"<item[ >].*?</item>", page(url), re.S)
+            items = re.findall(r"<item[ >].*?</item>", get_page(url), re.S)
             new = 0
             for it in items:
                 tag = lambda t: (re.search(rf"<{t}[^>]*>(.*?)</{t}>", it, re.S) or [0, ""])[1]
@@ -242,7 +242,7 @@ def euraxess():
     for kw in ("assistant professor", "tenure track"):
         for page in range(0, 15):
             q = urllib.parse.urlencode({"keywords": kw, "page": page, "sort[name]": "created", "sort[direction]": "DESC"})
-            t = re.sub(r"\s+", " ", page(f"https://euraxess.ec.europa.eu/jobs/search?{q}"))
+            t = re.sub(r"\s+", " ", get_page(f"https://euraxess.ec.europa.eu/jobs/search?{q}"))
             blocks = re.split(r'(?=<ul class="ecl-content-block__primary-meta-container")', t)[1:]
             new = 0
             for b in blocks:
@@ -277,7 +277,7 @@ def jobsacuk():
     rows, seen, total = [], set(), 0
     for kw in ("assistant professor", "tenure track"):
         q = urllib.parse.urlencode({"keywords": kw, "pageSize": 200, "sortOrder": 1})
-        t = page(f"https://www.jobs.ac.uk/search/?{q}")
+        t = get_page(f"https://www.jobs.ac.uk/search/?{q}")
         for b in re.split(r'(?=<div class="j-search-result__result)', t)[1:]:
             m = re.search(r'<a href="(/job/[^"]+)">(.*?)</a>', b, re.S)
             if not m or m.group(1) in seen:
@@ -453,7 +453,7 @@ def vinnova():
 
 def sitevision(funder, url, host):
     """Forte embeds its call list as JSON in the page."""
-    t = page(url)
+    t = get_page(url)
     rows, seen = [], set()
     for m in re.finditer(r"registerInitialState\('[^']*',", t):
         try:
@@ -545,7 +545,7 @@ def add_deadlines(rows):
             url = r["url"]
             if url not in cache and checked < 900 and failures[r["source"]] < 5:
                 try:
-                    t = page(url, timeout=30, tries=1)
+                    t = get_page(url, timeout=30, tries=1)
                     m = re.search(r'"validThrough"\s*:\s*"(\d{4}-\d\d-\d\d)', t)
                     cache[url] = m.group(1) if m else ""
                     failures[r["source"]] = 0
