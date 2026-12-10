@@ -1,0 +1,549 @@
+#!/usr/bin/env python3
+"""Daily collector for the open calls page. Standard library only.
+
+Each source is independent: if one fails, its rows from the previous run are kept.
+Writes data/auto.json.
+"""
+import datetime as dt
+import email.utils
+import html
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import uuid
+
+UA = "open-calls-tracker/1.0 (+https://github.com/Khan-Mohammad-Habibullah/Job-and-Funding)"
+TODAY = dt.date.today()
+OUT = "data/auto.json"
+CACHE = "data/grantsgov_cache.json"
+
+
+def fetch(url, data=None, headers=None, timeout=60, tries=2):
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Accept": "*/*", **(headers or {})})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception:
+            if attempt == tries - 1:
+                raise
+            time.sleep(5)
+
+
+def clean(s, limit=None):
+    s = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(s or "")))
+    s = re.sub(r"\s+", " ", s).strip()
+    if limit and len(s) > limit:
+        s = s[:limit].rsplit(" ", 1)[0] + "…"
+    return s
+
+
+def iso(d):
+    return d.isoformat() if d else ""
+
+
+def parse_date(s):
+    s = (s or "").strip()
+    for fmt, pat in (("%Y-%m-%d", r"\d{4}-\d{2}-\d{2}"), ("%d.%m.%Y", r"\d{1,2}\.\d{1,2}\.\d{4}"),
+                     ("%m/%d/%Y", r"\d{1,2}/\d{1,2}/\d{4}"), ("%d %B %Y", r"\d{1,2} [A-Z][a-z]+ \d{4}"),
+                     ("%d %b %Y", r"\d{1,2} [A-Z][a-z]{2} \d{4}"), ("%d.%b.%Y", r"\d{1,2}\.[A-Z][a-z]{2}\.\d{4}")):
+        m = re.search(pat, s)
+        if m:
+            try:
+                return dt.datetime.strptime(m.group(0), fmt).date()
+            except ValueError:
+                pass
+    return None
+
+
+# ---------------------------------------------------------------- places
+EUROPE = {
+    "Albania", "Andorra", "Armenia", "Austria", "Belgium", "Bosnia and Herzegovina", "Bulgaria", "Croatia", "Cyprus",
+    "Czechia", "Denmark", "Estonia", "Finland", "France", "Georgia", "Germany", "Greece", "Hungary", "Iceland",
+    "Ireland", "Italy", "Kosovo", "Latvia", "Liechtenstein", "Lithuania", "Luxembourg", "Malta", "Moldova", "Monaco",
+    "Montenegro", "Netherlands", "North Macedonia", "Norway", "Poland", "Portugal", "Romania", "Serbia", "Slovakia",
+    "Slovenia", "Spain", "Sweden", "Switzerland", "Turkey", "Ukraine", "United Kingdom"}
+OTHER = {
+    "Argentina", "Australia", "Bangladesh", "Brazil", "Brunei", "Canada", "Chile", "China", "Colombia", "Egypt",
+    "Ethiopia", "Ghana", "Hong Kong", "India", "Indonesia", "Iran", "Iraq", "Israel", "Japan", "Jordan", "Kazakhstan",
+    "Kenya", "Kuwait", "Lebanon", "Macau", "Malaysia", "Mexico", "Morocco", "New Zealand", "Nigeria", "Oman",
+    "Pakistan", "Peru", "Philippines", "Qatar", "Saudi Arabia", "Singapore", "South Africa", "South Korea",
+    "Sri Lanka", "Taiwan", "Thailand", "Tunisia", "United Arab Emirates", "United States", "Uruguay", "Vietnam"}
+CODES = dict(x.split(":") for x in (
+    "AT:Austria AU:Australia BE:Belgium BR:Brazil CA:Canada CH:Switzerland CL:Chile CN:China CO:Colombia CY:Cyprus "
+    "CZ:Czechia DE:Germany DK:Denmark EE:Estonia ES:Spain FI:Finland FR:France GB:United_Kingdom GR:Greece HK:Hong_Kong "
+    "HU:Hungary IE:Ireland IL:Israel IN:India IS:Iceland IT:Italy JP:Japan KR:South_Korea KZ:Kazakhstan LB:Lebanon "
+    "LU:Luxembourg MO:Macau MX:Mexico MY:Malaysia NL:Netherlands NO:Norway NZ:New_Zealand PL:Poland PT:Portugal "
+    "QA:Qatar RO:Romania SA:Saudi_Arabia SE:Sweden SG:Singapore SI:Slovenia SK:Slovakia TH:Thailand TR:Turkey "
+    "TW:Taiwan UA:Ukraine AE:United_Arab_Emirates UK:United_Kingdom US:United_States ZA:South_Africa EG:Egypt "
+    "PE:Peru AR:Argentina VN:Vietnam ID:Indonesia PK:Pakistan BD:Bangladesh").split())
+CODES = {k: v.replace("_", " ") for k, v in CODES.items()}
+US_STATES = ("Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Hawaii|Idaho|Illinois|"
+             "Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|"
+             "Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|"
+             "North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|"
+             "Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming|District of Columbia")
+ALIASES = {"USA": "United States", "U.S.": "United States", "UK": "United Kingdom", "England": "United Kingdom",
+           "Scotland": "United Kingdom", "Wales": "United Kingdom", "Northern Ireland": "United Kingdom",
+           "Czech Republic": "Czechia", "Korea": "South Korea", "Türkiye": "Turkey", "UAE": "United Arab Emirates",
+           "The Netherlands": "Netherlands"}
+
+
+def country_of(text):
+    text = text or ""
+    m = re.search(r"\(([A-Z]{2})\)\s*$", text.strip())
+    if m and m.group(1) in CODES:
+        return CODES[m.group(1)]
+    names = {**{n: n for n in EUROPE | OTHER}, **ALIASES}
+    found = [(text.rfind(k), v) for k, v in names.items() if re.search(rf"\b{re.escape(k)}(?!\w)", text)]
+    if re.search(rf"\b({US_STATES})\b", text) and not found:
+        return "United States"
+    if re.search(r",\s*(A[LKZR]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\b", text) and not found:
+        return "United States"
+    return max(found)[1] if found else "Not stated"
+
+
+# ---------------------------------------------------------------- job helpers
+WANTED = re.compile(r"assistant[\s/-]+professor|tenure[\s-]*track|biträdande\s+(universitets)?lektor|"
+                    r"associate senior lecturer|førsteamanuensis.*innsteg|junior professor|juniorprofess|"
+                    r"faculty position", re.I)
+UNWANTED = re.compile(r"post-?doc|\bphd\b|doctoral (student|candidate|position)|research assistant|"
+                      r"teaching assistant|doktorand|intern\b|assistant to", re.I)
+FIELDS = [
+    ("Computer science & AI", r"comput|software|informat(ic|ion (system|tech|secur))|artificial intelligence|\bAI\b|machine learning|data scien|cyber|robot|datavetenskap|datalog"),
+    ("Engineering", r"engineer|mechanic|electr|civil|aerospace|materials|manufactur|energy|teknik"),
+    ("Mathematics & statistics", r"mathemat|statisti|matematik"),
+    ("Physics & astronomy", r"physic|astro|quantum|photonic|fysik"),
+    ("Chemistry", r"chemi|kemi"),
+    ("Life sciences", r"biolog|biotech|genetic|genom|ecolog|neuro|zoolog|botan|microb|molecular"),
+    ("Medicine & health", r"medic|health|clinic|nurs|pharm|surg|oncolog|psychiatr|dent|pediatr|radiolog|pathology|vård|hälso"),
+    ("Earth & environment", r"environment|climate|geo|ocean|sustainab|agricult|forest|miljö"),
+    ("Economics & business", r"econom|business|financ|account|management|marketing|ekonom"),
+    ("Social sciences", r"sociolog|politic|psycholog|education|law\b|policy|anthropolog|communication|social|pedagog"),
+    ("Arts & humanities", r"histor|philosoph|language|linguist|literature|art\b|arts|music|design|humanit|religio|architect"),
+]
+
+
+def field_of(*texts):
+    for text in texts:
+        for name, pat in FIELDS:
+            if re.search(rf"\b(?:{pat})", text or "", re.I):
+                return name
+    return "Other / not stated"
+
+
+def job(deadline, country, institution, title, detail, url, source, posted=None, context=""):
+    blob = f"{title} {detail} {context}"
+    if re.search(r"tenure[\s-]*track|biträdande", blob, re.I):
+        kind = "Tenure track"
+    elif re.search(r"fixed[\s-]term|temporary|visiting", blob, re.I):
+        kind = "Fixed term"
+    else:
+        kind = "Not stated"
+    note = "Collected automatically, not checked by hand."
+    if posted:
+        note += f" Posted {iso(posted)}."
+    return {"deadline": iso(deadline) or "See advert", "country": country or "Not stated",
+            "institution": clean(institution, 120) or "See advert", "title": clean(title, 200),
+            "field": field_of(title, detail), "type": kind, "detail": clean(detail, 220) or "See advert.",
+            "url": url, "source": source, "note": note}
+
+
+def madgex(name, base):
+    rows, seen = [], set()
+    for kw in ("assistant professor", "tenure track"):
+        for page in range(1, 11):
+            url = f"{base}?{urllib.parse.urlencode({'keywords': kw, 'page': page})}"
+            items = re.findall(r"<item[ >].*?</item>", fetch(url), re.S)
+            new = 0
+            for it in items:
+                tag = lambda t: (re.search(rf"<{t}[^>]*>(.*?)</{t}>", it, re.S) or [0, ""])[1]
+                link = html.unescape(tag("link")).strip().split("?")[0]
+                if not link or link in seen:
+                    continue
+                seen.add(link)
+                new += 1
+                head = clean(tag("title"))
+                employer, _, title = head.partition(": ")
+                if not title:
+                    employer, title = "", head
+                raw = html.unescape(tag("description"))
+                lines = [x.strip() for x in raw.splitlines() if x.strip()]
+                location = lines[-1] if lines else ""
+                body = " ".join(lines[:-1])
+                if employer and f"{employer}:" in body:
+                    body = body.split(f"{employer}:", 1)[1]
+                posted = email.utils.parsedate_to_datetime(tag("pubDate")).date() if tag("pubDate") else None
+                if posted and (TODAY - posted).days > 90:
+                    continue
+                if UNWANTED.search(title) or not WANTED.search(f"{title} {body}"):
+                    continue
+                rows.append(job(None, country_of(location), employer, title, body, link, name, posted))
+            time.sleep(1)
+            if not new:
+                break
+    return rows
+
+
+def euraxess():
+    rows, seen = [], set()
+    for kw in ("assistant professor", "tenure track"):
+        for page in range(0, 15):
+            q = urllib.parse.urlencode({"keywords": kw, "page": page, "sort[name]": "created", "sort[direction]": "DESC"})
+            t = fetch(f"https://euraxess.ec.europa.eu/jobs/search?{q}")
+            blocks = re.split(r'(?=<ul class="ecl-content-block__primary-meta-container")', t)[1:]
+            new = 0
+            for b in blocks:
+                m = re.search(r'<h3 class="ecl-content-block__title">\s*<a href="(/jobs/\d+)"[^>]*>(.*?)</a>', b, re.S)
+                if not m or m.group(1) in seen:
+                    continue
+                seen.add(m.group(1))
+                new += 1
+                title = clean(m.group(2))
+                if UNWANTED.search(title) or not WANTED.search(title):
+                    continue
+                org = clean((re.search(r'primary-meta-item">(.*?)</li>', b, re.S) or [0, ""])[1])
+                posted = parse_date((re.search(r"Posted on:\s*([^<]+)", b) or [0, ""])[1])
+                text = clean(b)
+                deadline = parse_date((re.search(r"Application Deadline:\s*(.{0,40})", text) or [0, ""])[1])
+                if deadline and deadline < TODAY:
+                    continue
+                loc = (re.search(r"Work Locations:\s*(.*?)(?:Research Field:|Researcher Profile:|$)", text) or [0, ""])[1]
+                cm = re.search(r"Number of offers:\s*\d+,\s*([^,]+),", loc)
+                desc = clean((re.search(r'content-block__description">(.*?)</div>', b, re.S) or [0, ""])[1])
+                rows.append(job(deadline, country_of(cm.group(1) if cm else loc), org, title, desc,
+                                "https://euraxess.ec.europa.eu" + m.group(1), "EURAXESS", posted))
+            time.sleep(2)
+            if not new:
+                break
+    if not seen:
+        raise RuntimeError("no listings found; page layout may have changed")
+    return rows
+
+
+def jobsacuk():
+    rows, seen, total = [], set(), 0
+    for kw in ("assistant professor", "tenure track"):
+        q = urllib.parse.urlencode({"keywords": kw, "pageSize": 200, "sortOrder": 1})
+        t = fetch(f"https://www.jobs.ac.uk/search/?{q}")
+        for b in re.split(r'(?=<div class="j-search-result__result)', t)[1:]:
+            m = re.search(r'<a href="(/job/[^"]+)">(.*?)</a>', b, re.S)
+            if not m or m.group(1) in seen:
+                continue
+            seen.add(m.group(1))
+            total += 1
+            title = clean(m.group(2))
+            if UNWANTED.search(title) or not WANTED.search(title):
+                continue
+            org = clean((re.search(r'j-search-result__employer">(.*?)</div>', b, re.S) or [0, ""])[1])
+            dept = clean((re.search(r'j-search-result__department">(.*?)</div>', b, re.S) or [0, ""])[1])
+            loc = clean((re.search(r"Location:(.*?)</div>", b, re.S) or [0, ""])[1])
+            closes = re.search(r'date--blue[^"]*">\s*(\d{1,2} [A-Z][a-z]{2})', b)
+            deadline = None
+            if closes:
+                deadline = dt.datetime.strptime(f"{closes.group(1)} {TODAY.year}", "%d %b %Y").date()
+                if (TODAY - deadline).days > 30:
+                    deadline = deadline.replace(year=TODAY.year + 1)
+            if deadline and deadline < TODAY:
+                continue
+            country = country_of(loc)
+            rows.append(job(deadline, "United Kingdom" if country == "Not stated" else country, org, title,
+                            f"{dept}. Location: {loc}", "https://www.jobs.ac.uk" + m.group(1), "jobs.ac.uk"))
+        time.sleep(2)
+    if not total:
+        raise RuntimeError("no listings found; page layout may have changed")
+    return rows
+
+
+VARBI = {"uu": "Uppsala University", "kth": "KTH", "lu": "Lund University", "su": "Stockholm University",
+         "umu": "Umeå University", "ki": "Karolinska Institutet", "ltu": "Luleå University of Technology",
+         "kau": "Karlstad University", "miun": "Mid Sweden University", "hh": "Halmstad University",
+         "ju": "Jönköping University", "hkr": "Kristianstad University"}
+
+
+def varbi():
+    rows, failed = [], []
+    for code, name in VARBI.items():
+        try:
+            feed = fetch(f"https://{code}.varbi.com/what:rssfeed/")
+        except Exception:
+            failed.append(code)
+            continue
+        for it in re.findall(r"<item>.*?</item>", feed, re.S):
+            tag = lambda t: (re.search(rf"<{t}[^>]*>(.*?)</{t}>", it, re.S) or [0, ""])[1]
+            title, link = clean(tag("title")), tag("link").strip()
+            if UNWANTED.search(title) or not WANTED.search(title):
+                continue
+            deadline = None
+            try:
+                page = clean(fetch(link))
+                m = re.search(r"(?:Last application date|Sista ansökningsdag|Application deadline|Last day of application)\s*:?\s*(.{0,40})", page, re.I)
+                deadline = parse_date(m.group(1)) if m else None
+                time.sleep(1)
+            except Exception:
+                pass
+            if deadline and deadline < TODAY:
+                continue
+            posted = email.utils.parsedate_to_datetime(tag("pubDate")).date() if tag("pubDate") else None
+            rows.append(job(deadline, "Sweden", name, title, clean(tag("description"), 220), link,
+                            "University vacancy feed", posted))
+        time.sleep(1)
+    if len(failed) == len(VARBI):
+        raise RuntimeError("all university feeds failed")
+    return rows
+
+
+def jobbnorge():
+    rows, seen = [], set()
+    for kw in ("assistant professor", "tenure track"):
+        data = json.loads(fetch("https://publicapi.jobbnorge.no/v3/Jobs?" + urllib.parse.urlencode({"text": kw})))
+        for j in data["jobs"]:
+            title = clean(j.get("title"))
+            if j["id"] in seen or UNWANTED.search(title) or not WANTED.search(f"{title} {j.get('summary')}"):
+                continue
+            seen.add(j["id"])
+            deadline = parse_date(j.get("deadline"))
+            if deadline and deadline < TODAY:
+                continue
+            rows.append(job(deadline, "Norway", j.get("employer"), title, j.get("summary"), j.get("link"),
+                            "Jobbnorge", parse_date(j.get("publicationDate"))))
+    return rows
+
+
+def econjobmarket():
+    rows = []
+    for a in json.loads(fetch("https://backend.econjobmarket.org/data/zz_public/json/Ads")):
+        kinds = str(a.get("position_types"))
+        title = clean(a.get("adtitle"))
+        if "Assistant Professor" not in kinds or UNWANTED.search(title):
+            continue
+        deadline = parse_date(a.get("deadline_date"))
+        if deadline and deadline < TODAY:
+            continue
+        m = re.search(r"country_code['\"]?\s*:\s*['\"]([A-Z]{2})", str(a.get("locations")))
+        r = job(deadline, CODES.get(m.group(1), m.group(1)) if m else "Not stated", a.get("name"), title,
+                a.get("department"), a.get("url"), "EconJobMarket", parse_date(a.get("startdate")), a.get("adtext", "")[:3000])
+        r["field"] = "Economics & business"
+        rows.append(r)
+    return rows
+
+
+# ---------------------------------------------------------------- funding
+EARLY = re.compile(r"early[\s-]career|early[\s-]stage|post-?doc|starting grant|junior researcher|fellowship|young|career[\s-]start", re.I)
+
+
+def call(funder, title, deadline, kind, why, url, source, region, status="", opens=None, context=""):
+    note = "Collected automatically, not checked by hand."
+    if opens and opens > TODAY:
+        note += f" Opens {iso(opens)}."
+    if status:
+        note += " " + status
+    return {"funder": funder, "title": clean(title, 220), "deadline": iso(deadline) or "See call page",
+            "type": kind, "fit": "High" if EARLY.search(f"{title} {context}") else "Not rated",
+            "why": why, "url": url, "source": source, "region": region, "note": note}
+
+
+EU_PROGRAMMES = ("HORIZON", "ERC", "EURATOM", "DIGITAL", "LIFE", "EU4H", "ERASMUS", "RFCS", "EDF")
+
+
+def eu_portal():
+    rows, seen, page, total = [], set(), 1, 1
+    query = {"bool": {"must": [{"terms": {"type": ["1", "2", "8"]}}, {"terms": {"status": ["31094501", "31094502"]}}]}}
+    while (page - 1) * 100 < total and page <= 30:
+        b = uuid.uuid4().hex
+        body = "".join(f'--{b}\r\nContent-Disposition: form-data; name="{n}"; filename="blob"\r\nContent-Type: application/json\r\n\r\n{json.dumps(v)}\r\n'
+                       for n, v in (("query", query), ("languages", ["en"]), ("sort", {"field": "deadlineDate", "order": "DESC"})))
+        d = json.loads(fetch(f"https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=100&pageNumber={page}",
+                             (body + f"--{b}--\r\n").encode(), {"Content-Type": f"multipart/form-data; boundary={b}"}))
+        total = d["totalResults"]
+        for r in d["results"]:
+            m = r.get("metadata", {})
+            one = lambda k: (m.get(k) or [""])[0]
+            ident = one("identifier") or one("callIdentifier")
+            if not ident.upper().startswith(EU_PROGRAMMES) or ident in seen:
+                continue
+            dates = sorted(x for x in (parse_date(v) for v in m.get("deadlineDate", [])) if x and x >= TODAY)
+            if not dates:
+                continue
+            seen.add(ident)
+            url = one("url") or r.get("url")
+            if not url or url.endswith(".json"):
+                url = "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/" + urllib.parse.quote(ident)
+            kind = clean(one("typesOfAction")) or ("Cascade funding" if one("type") == "8" else "EU call")
+            more = f" Later deadlines: {', '.join(iso(x) for x in dates[1:4])}." if len(dates) > 1 else ""
+            rows.append(call(f"EU – {ident.split('-')[0]}", one("title") or r.get("summary"), dates[0], kind,
+                             clean(f"{ident}. {one('callTitle')}", 200), url, "EU Funding & Tenders Portal", "eu",
+                             more.strip(), parse_date(one("startDate")), kind))
+        page += 1
+        time.sleep(1)
+    return rows
+
+
+def vinnova():
+    since = (TODAY - dt.timedelta(days=550)).isoformat()
+    calls = {c["Diarienummer"]: c for c in json.loads(fetch(f"https://data.vinnova.se/api/utlysningar/{since}", timeout=180))}
+    rounds = json.loads(fetch(f"https://data.vinnova.se/api/ansokningsomgangar/{since}", timeout=180))
+    rows = []
+    for x in rounds:
+        deadline = parse_date(x.get("Stangningsdatum"))
+        if x.get("Publik") != 1 or not deadline or deadline < TODAY or (deadline - TODAY).days > 730:
+            continue
+        parent = calls.get(x.get("DiarienummerUtlysning"), {})
+        english = lambda d: d.get("TitelEngelska") if len(d.get("TitelEngelska") or "") > 3 else d.get("Titel")
+        title = english(x) or english(parent)
+        links = [l.get("URL") for l in (x.get("LankLista") or []) + (parent.get("LankLista") or []) if str(l.get("URL", "")).startswith("https://www.vinnova.se")]
+        url = links[0] if links else "https://www.vinnova.se/sok-finansiering/hitta-finansiering/"
+        desc = parent.get("BeskrivningEngelska") if len(parent.get("BeskrivningEngelska") or "") > 3 else parent.get("Beskrivning")
+        rows.append(call("Vinnova", title, deadline, "Swedish innovation funding", clean(desc, 220) or "See call page.", url,
+                         "Vinnova open data", "se", f"Diary no. {x.get('Diarienummer')}.", parse_date(x.get("Oppningsdatum"))))
+    return rows
+
+
+def sitevision(funder, url, host):
+    """Forte and Formas embed their call list as JSON in the page."""
+    t = fetch(url)
+    rows, seen = [], set()
+    for m in re.finditer(r"registerInitialState\('[^']*',", t):
+        try:
+            state, _ = json.JSONDecoder().raw_decode(t[m.end():])
+        except ValueError:
+            continue
+        stack = [state]
+        while stack:
+            node = stack.pop()
+            if isinstance(node, list):
+                stack.extend(node)
+                continue
+            if not isinstance(node, dict):
+                continue
+            stack.extend(node.values())
+            title, link = node.get("title"), node.get("url") or node.get("uri")
+            ts = node.get("closeTs")
+            deadline = dt.date.fromtimestamp(ts / 1000) if isinstance(ts, (int, float)) and ts > 0 else parse_date(str(node.get("closes") or node.get("closeDate") or ""))
+            if not title or not link or not deadline or deadline < TODAY or link in seen:
+                continue
+            seen.add(link)
+            opens = dt.date.fromtimestamp(node["openTs"] / 1000) if node.get("openTs") else None
+            rows.append(call(funder, title, deadline, "Swedish research grant", clean(node.get("preamble"), 220) or "See call page.",
+                             urllib.parse.urljoin(host, link), f"{funder} website", "se", "", opens, node.get("preamble") or ""))
+    if not rows:
+        raise RuntimeError("no call list found on page")
+    return rows
+
+
+def forte():
+    return sitevision("Forte", "https://forte.se/en/funding/funding-opportunities", "https://forte.se")
+
+
+def formas():
+    return sitevision("Formas", "https://formas.se/en/start-page/apply-for-funding/all-calls.html", "https://formas.se")
+
+
+FOREIGN = re.compile(r"non-domestic \(non-U\.?S\.?\) entities \(foreign (organizations|institutions)\)|foreign (organizations|institutions)[^.;]{0,40}\b(are|is) eligible", re.I)
+NOT_FOREIGN = re.compile(r"(foreign (organizations|institutions|entities)\)?[^.;]{0,60}\b(not eligible|not allowed|ineligible|may not apply))", re.I)
+
+
+def grantsgov():
+    """US federal grants whose notice says foreign organisations may apply."""
+    try:
+        cache = json.load(open(CACHE))
+    except (OSError, ValueError):
+        cache = {}
+    hits, start, total = [], 0, 1
+    while start < total:
+        d = json.loads(fetch("https://api.grants.gov/v1/api/search2",
+                             json.dumps({"rows": 200, "startRecordNum": start, "oppStatuses": "posted",
+                                         "fundingCategories": "ST|HL|ED|ENV|EN|AG|ISS|HU|NR"}).encode(),
+                             {"Content-Type": "application/json"}))["data"]
+        total = d["hitCount"]
+        hits += d["oppHits"]
+        start += 200
+    rows, checked = [], 0
+    for h in hits:
+        deadline = parse_date(h.get("closeDate"))
+        if deadline and deadline < TODAY:
+            continue
+        key = str(h["id"])
+        if key not in cache and checked < 900:
+            try:
+                s = json.loads(fetch("https://api.grants.gov/v1/api/fetchOpportunity", json.dumps({"opportunityId": int(key)}).encode(),
+                                     {"Content-Type": "application/json"}))["data"].get("synopsis", {})
+            except Exception:
+                continue
+            checked += 1
+            text = clean(f"{s.get('applicantEligibilityDesc')} {s.get('synopsisDesc')}")
+            cache[key] = {"foreign": bool(FOREIGN.search(text)) and not NOT_FOREIGN.search(text),
+                          "summary": clean(s.get("synopsisDesc"), 200)}
+            time.sleep(0.3)
+        if cache.get(key, {}).get("foreign"):
+            rows.append(call(f"US – {h.get('agency')}", h.get("title"), deadline, "US federal grant",
+                             cache[key]["summary"] or "See notice.", f"https://www.grants.gov/search-results-detail/{key}",
+                             "Grants.gov", "world", "The notice lists foreign organisations as eligible; confirm current rules."))
+    json.dump(cache, open(CACHE, "w"), indent=0, sort_keys=True)
+    return rows
+
+
+JOB_SOURCES = {
+    "EURAXESS": euraxess,
+    "jobs.ac.uk": jobsacuk,
+    "Swedish university vacancy feeds": varbi,
+    "Jobbnorge (Norway)": jobbnorge,
+    "EconJobMarket": econjobmarket,
+    "Nature Careers": lambda: madgex("Nature Careers", "https://www.nature.com/naturecareers/jobsrss/"),
+    "Science Careers": lambda: madgex("Science Careers", "https://jobs.sciencecareers.org/jobsrss/"),
+    "Times Higher Education": lambda: madgex("Times Higher Education", "https://www.timeshighereducation.com/unijobs/jobsrss/"),
+    "Chronicle of Higher Education": lambda: madgex("Chronicle of Higher Education", "https://jobs.chronicle.com/jobsrss/"),
+}
+FUNDING_SOURCES = {
+    "EU Funding & Tenders Portal": eu_portal,
+    "Vinnova": vinnova,
+    "Forte": forte,
+    "Formas": formas,
+    "Grants.gov (US)": grantsgov,
+}
+
+
+def main():
+    try:
+        old = json.load(open(OUT))
+    except (OSError, ValueError):
+        old = {}
+    result = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "sources": [], "jobs": [], "funding": []}
+    for kind, sources in (("jobs", JOB_SOURCES), ("funding", FUNDING_SOURCES)):
+        before = {(r["feed"], r["url"], r["title"]): r["seen"] for r in old.get(kind, [])}
+        for name, fn in sources.items():
+            started = time.time()
+            try:
+                rows, ok, error = fn(), True, ""
+                for r in rows:
+                    r["feed"] = name
+                    r["seen"] = before.get((name, r["url"], r["title"]), iso(TODAY))
+            except Exception as e:
+                rows = [r for r in old.get(kind, []) if r["feed"] == name and (parse_date(r["deadline"]) or TODAY) >= TODAY]
+                ok, error = False, f"{type(e).__name__}: {e}"[:200]
+            result[kind] += rows
+            result["sources"].append({"name": name, "kind": kind, "ok": ok, "count": len(rows), "error": error})
+            print(f"{name}: {'ok' if ok else 'FAILED'} {len(rows)} rows {error} ({time.time() - started:.0f}s)", flush=True)
+    # one row per advert, even when two portals carry it
+    unique, jobs = set(), []
+    for r in result["jobs"]:
+        key = (re.sub(r"\W", "", r["title"].lower())[:80], re.sub(r"\W", "", r["institution"].lower())[:30])
+        if r["url"] in unique or key in unique:
+            continue
+        unique.update([r["url"], key])
+        jobs.append(r)
+    order = lambda r: (parse_date(r["deadline"]) or dt.date.max, r["title"])
+    result["jobs"] = sorted(jobs, key=order)
+    result["funding"] = sorted(result["funding"], key=order)
+    result["europe"] = sorted(EUROPE)
+    with open(OUT, "w") as f:
+        json.dump(result, f, ensure_ascii=False, indent=0)
+    if not any(s["ok"] for s in result["sources"]):
+        sys.exit("every source failed")
+
+
+if __name__ == "__main__":
+    main()
