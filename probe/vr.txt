@@ -1,10 +1,18 @@
-OK https://www.vr.se/english/applying-for-funding/calls-and-decisions.html 53760 states: 3
-links: ['/english/applying-for-funding/calls-and-decisions.html']
-STATE: registerInitialState:function(t,n){i[t]=n},registerApp:function(n){var e=n.applicationId,i=r(e);if(t){var s={};s[e]=i,s[e].instances=[n],t.start(s)}else i.instances.push(n)},registerModule:function(t){r(t.applicationId).modules[t.path]=t},registerBundle:function(t){r(t.applicationId).bundle=t.bundle},getRegistry:function(){return n},setAppStarter:function(n){t=n},getBootstrapData:function(t){return e[t]},getInitialState:function(t){return i[t]}};window.AppRegistry=s}();</script> <script> window.dataLayer = window.dataLayer || []; window.dataLayer.push({"event":"default_consent_set","consent":{"ad_storage":"denied","analytics_storage":"denied","functionality_storage":"denied","pers
-STATE: registerInitialState('12.1419f63817f44a724d8f283',{"settings":{"displayType":"modal","baseHeadingLevel":2,"message":"","settingsSubTitle":null,"cookiePolicyUri":"/english/about-the-website/about-cookies-on-the-website.html","title":"We use cookies to improve your experience of the website","cookiePolicyLinkText":"Here you can read more about our use of cookies.","usePolicyPage":true,"manageButtonText":"Hantera cookies","buttonType":"acceptAllAndNecessary","appearance":{"bannerTheme":"env-ui-section","manageBoxTheme":"env-block-primary","manageBoxBorder":true,"paddingBlock":"x-small"},"openLinkInNewTab":false,"usePiwikPro":false},"categories":[{"id":"necessary","title":"Nödvändiga cookies | N
-STATE: registerInitialState('12.e1547eb18b86285014bfb6',{"color":"brand","icon":"angleBoldUp","distanceToShowIcon":"100","position":"right","size":"small","visibleInMobile":true,"useLabel":false,"borderRadius":"borderRound"});</script> <script nonce="c984e0c0-f491-11f1-b754-114fe2f7282a">AppRegistry.registerApp({applicationId:'marketplace.sitevision.toTop|2.1.11',htmlElementId:'svid12_e1547eb18b86285014bfb6',route:'/',portletId:'12.e1547eb18b86285014bfb6',locale:'en',defaultLocale:'en',webAppId:'marketplace.sitevision.toTop',webAppVersion:'2.1.11',webAppAopId:'360.2564b481a24f86aa06a59',webAppImportTime:'1796663865661',requiredLibs:{"react":"18.3.1"},childComponentStateExtractionStrategy:'BY_ID'});
-AT -1 
-ERR https://www.vr.se/english/applying-for-funding/calls.html HTTP Error 404: 
-OK https://www.vr.se/robots.txt 582 states: 0
-links: []
-AT -1 
+ALLOWED https://euraxess.ec.europa.eu/jobs/search?keywords=assistant+professor
+ALLOWED https://euraxess.ec.europa.eu/jobs/search?keywords=assistant+professor&page=0&sort%5Bname%5D=created&sort%5Bdirection%5D=DESC
+ALLOWED https://www.jobs.ac.uk/search/?keywords=tenure+track
+ALLOWED https://kth.varbi.com/what:rssfeed/
+ALLOWED https://forte.se/en/funding/funding-opportunities
+ALLOWED https://jobs.sciencecareers.org/jobsrss/?page=1
+ALLOWED https://jobs.chronicle.com/jobsrss/?page=1
+ALLOWED https://jobs.sciencecareers.org/job/680808/x/
+ALLOWED https://jobs.chronicle.com/job/38062931/assistant-professor/
+BLOCKED https://www.nature.com/naturecareers/jobsrss/?page=1
+BLOCKED https://www.timeshighereducation.com/unijobs/jobsrss/?page=1
+GET https://euraxess.ec.europa.eu/jobs/search?keywords=assistant+professor 200 183612 titles 10 validThrough []
+   <title> ['Jobs, Career and Funding Opportunities | EURAXESS'] challenge: False
+GET https://euraxess.ec.europa.eu/jobs/search?keywords=assistant+professor&page=0&sort%5Bname%5D=created&sort%5Bdirection%5D=DESC 200 183612 titles 10 validThrough []
+   <title> ['Jobs, Career and Funding Opportunities | EURAXESS'] challenge: False
+GET https://jobs.sciencecareers.org/job/680808/x/ ERR HTTP Error 403: Forbidden
+GET https://jobs.chronicle.com/job/38062931/assistant-professor/ 200 118501 titles 0 validThrough ['2027-01-09T04:59:00.000Z']
+   <title> ['Assistant Professor job with University of North Carolina at Charlotte | 38062931'] challenge: False
