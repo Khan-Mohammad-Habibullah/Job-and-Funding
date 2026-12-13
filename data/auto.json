@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T19:44:21Z",
+"updated": "2026-12-13T19:11:01Z",
 "sources": [
 {
 "name": "EURAXESS",
@@ -80,34 +80,6 @@
 }
 ],
 "jobs": [
-{
-"deadline": "2026-12-13",
-"country": "United States",
-"institution": "Electrical and Computer Engineering Department",
-"title": "Associate Professor (Tenure Track)",
-"field": "Computer science & AI",
-"type": "Tenure track",
-"detail": "position at the Assistant or Associate Professor level. We are hiring in all areas of ECE, including but not limited to artificial intelligence and...",
-"url": "https://jobs.chronicle.com/job/38051167/associate-professor-tenure-track-/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-13. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-13",
-"country": "United States",
-"institution": "Rutgers University - New Brunswick",
-"title": "School of Communication and Information: Tenured faculty position in Media Industries?Department of Journalism and Media Studies",
-"field": "Social sciences",
-"type": "Not stated",
-"detail": "School of Communication and Information: Department of Journalism and Media Studies Tenured Faculty Position in Media Industries We invite applications for an advanced associate or full",
-"url": "https://jobs.chronicle.com/job/38051200/tenured-faculty-position-in-media-industries-department-of-journalism-and-media-studies/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-14. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
 {
 "deadline": "2026-12-13",
 "country": "China",
@@ -919,6 +891,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-10-28. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2026-12-27",
+"country": "United States",
+"institution": "El Paso Community College",
+"title": "Tenure Track Faculty Openings",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "El Paso Community College (EPCC) is a dynamic, innovative, and multicultural institution serving the greater El Paso metropolitan area along the U....",
+"url": "https://jobs.chronicle.com/job/38056618/tenure-track-faculty-openings-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-27. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-13"
 },
 {
 "deadline": "2026-12-28",
@@ -3414,6 +3400,20 @@
 },
 {
 "deadline": "2027-02-06",
+"country": "United States",
+"institution": "Eastern Kentucky University",
+"title": "Assistant Professor, Social Work",
+"field": "Social sciences",
+"type": "Not stated",
+"detail": "Assistant Professor, Social Work Eastern Kentucky University Title: Assistant Professor, Social Work Position Type: Fulltime Faculty Search",
+"url": "https://jobs.chronicle.com/job/38075271/assistant-professor-social-work/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-08. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-13"
+},
+{
+"deadline": "2027-02-06",
 "country": "Not stated",
 "institution": "Stony Brook University",
 "title": "Lecturer (Non Tenure Track), Sustainability Studies",
@@ -3705,6 +3705,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-11"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Florida Gulf Coast University",
+"title": "Assistant Professor, Criminal Justice",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor, Criminal Justice Florida Gulf Coast University Job Summary As Assistant Professor of Criminal Justice, the successful",
+"url": "https://jobs.chronicle.com/job/38076621/assistant-professor-criminal-justice/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-13"
 },
 {
 "deadline": "2027-02-08",
@@ -4277,20 +4291,6 @@
 "url": "https://jobs.chronicle.com/job/38076199/tenure-track-assist-prof-or-assoc-prof-clinical-rehabilitation-and-mental-health-counseling/",
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-11"
-},
-{
-"deadline": "2027-02-10",
-"country": "United States",
-"institution": "University of Southern Indiana",
-"title": "Assistant Professor of Dental Hygiene/Dental Assisting",
-"field": "Medicine & health",
-"type": "Tenure track",
-"detail": "10 month, tenure track Assistant Professor of Dental Hygiene/Dental Assisting",
-"url": "https://jobs.chronicle.com/job/38076945/assistant-professor-of-dental-hygiene-dental-assisting-/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-11"
 },
