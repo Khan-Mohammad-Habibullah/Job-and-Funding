@@ -1,18 +1,18 @@
 {
-"updated": "2026-12-14T20:59:38Z",
+"updated": "2026-12-16T00:27:36Z",
 "sources": [
 {
 "name": "EURAXESS",
 "kind": "jobs",
-"ok": true,
+"ok": false,
 "count": 2,
-"error": ""
+"error": "RuntimeError: robots.txt does not allow this page"
 },
 {
 "name": "jobs.ac.uk",
 "kind": "jobs",
 "ok": true,
-"count": 21,
+"count": 22,
 "error": ""
 },
 {
@@ -33,28 +33,28 @@
 "name": "EconJobMarket",
 "kind": "jobs",
 "ok": true,
-"count": 60,
+"count": 58,
 "error": ""
 },
 {
 "name": "Science Careers",
 "kind": "jobs",
 "ok": true,
-"count": 147,
+"count": 149,
 "error": ""
 },
 {
 "name": "Chronicle of Higher Education",
 "kind": "jobs",
 "ok": true,
-"count": 148,
+"count": 149,
 "error": ""
 },
 {
 "name": "EU Funding & Tenders Portal",
 "kind": "funding",
 "ok": true,
-"count": 443,
+"count": 440,
 "error": ""
 },
 {
@@ -75,81 +75,11 @@
 "name": "Grants.gov (US)",
 "kind": "funding",
 "ok": true,
-"count": 175,
+"count": 172,
 "error": ""
 }
 ],
 "jobs": [
-{
-"deadline": "2026-12-15",
-"country": "United States",
-"institution": "University of Illinois at Urbana-Champaign",
-"title": "Assistant Professor in Medical Speech-Language Pathology",
-"field": "Medicine & health",
-"type": "Not stated",
-"detail": "Assistant Professor in Medical Speech-Language Pathology Department of Speech and Hearing Science College of Applied Health Sciences University of ...",
-"url": "https://jobs.chronicle.com/job/38063947/assistant-professor-in-medical-speech-language-pathology/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-10. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-15",
-"country": "United States",
-"institution": "Saginaw Valley State University",
-"title": "Faculty Positions",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Saginaw Valley State University is a comprehensive university with more than 100 programs of study for its roughly 7,000 students. Located on a",
-"url": "https://jobs.chronicle.com/job/38052481/faculty-positions/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-16. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-15",
-"country": "Turkey",
-"institution": "Bilkent University",
-"title": "Faculty Positions in Finance",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "Faculty of Business Administration",
-"url": "https://econjobmarket.org/positions/12757",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-06.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-15",
-"country": "India",
-"institution": "Indian Institute of Management Bangalore",
-"title": "IIMB Dorabji Tata School of Undergraduate Studies",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Economics",
-"url": "https://econjobmarket.org/positions/12919",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-29.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-15",
-"country": "United States",
-"institution": "University of Alabama at Birmingham",
-"title": "Two Clinical Assistant Professor positions in Counseling",
-"field": "Medicine & health",
-"type": "Not stated",
-"detail": "The Department of Human Studies and the Counseling Program at the University of Alabama at Birmingham invites applications for two full-time,",
-"url": "https://jobs.chronicle.com/job/38052482/two-clinical-assistant-professor-positions-in-counseling/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-16. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
 {
 "deadline": "2026-12-17",
 "country": "Norway",
@@ -250,20 +180,6 @@
 },
 {
 "deadline": "2026-12-20",
-"country": "United Kingdom",
-"institution": "University of Birmingham",
-"title": "Assistant Professor in Aerospace Engineering - Metallurgy and Materials - Engineering and Physical Sciences",
-"field": "Engineering",
-"type": "Not stated",
-"detail": "School of Metallurgy and Materials. Location: Birmingham",
-"url": "https://www.jobs.ac.uk/job/DTY763/assistant-professor-in-aerospace-engineering-metallurgy-and-materials-engineering-and-physical-sciences",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-14"
-},
-{
-"deadline": "2026-12-20",
 "country": "United States",
 "institution": "College of Charleston",
 "title": "Assistant Professor of Anthropology",
@@ -343,20 +259,6 @@
 "url": "https://jobs.chronicle.com/job/38054765/instructional-assistant-professor-of-chemistry/",
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-21. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-21",
-"country": "United States",
-"institution": "Miami University (Ohio)",
-"title": "Assistant Professor",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Job Title Assistant Professor Department Marketing Department Worker Type Regular Pay Type Salary Salary will be commensurate with the",
-"url": "https://jobs.chronicle.com/job/38042067/assistant-professor/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-21. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
 },
@@ -613,6 +515,20 @@
 "seen": "2026-12-10"
 },
 {
+"deadline": "2026-12-29",
+"country": "United States",
+"institution": "Texas A&M University",
+"title": "Instructional Assistant Professor of Physics",
+"field": "Physics & astronomy",
+"type": "Not stated",
+"detail": "Instructional Assistant Professor of Physics Job Title Instructional Assistant Professor of Physics Agency Texas A&M International",
+"url": "https://jobs.chronicle.com/job/38058596/instructional-assistant-professor-of-physics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
 "deadline": "2026-12-30",
 "country": "Lebanon",
 "institution": "Lebanese American University",
@@ -865,20 +781,6 @@
 "seen": "2026-12-10"
 },
 {
-"deadline": "2027-01-02",
-"country": "United States",
-"institution": "California State University, Fullerton",
-"title": "Assistant Professor of Journalism",
-"field": "Social sciences",
-"type": "Not stated",
-"detail": "Assistant Professor of Journalism Department of Communications College of Communications Assistant Professor of Journalism Fall 2027 The",
-"url": "https://jobs.chronicle.com/job/38060043/assistant-professor-of-journalism/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-14"
-},
-{
 "deadline": "2027-01-03",
 "country": "United States",
 "institution": "University of North Carolina at Pembroke",
@@ -947,6 +849,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-04",
+"country": "United Kingdom",
+"institution": "Coventry University Group (CUG)",
+"title": "Assistant Professor (Teaching) in Nursing Practice Education",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Nurse Practice Education Team. Location: Coventry",
+"url": "https://www.jobs.ac.uk/job/DTZ096/assistant-professor-teaching-in-nursing-practice-education",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-16"
 },
 {
 "deadline": "2027-01-04",
@@ -1188,20 +1104,6 @@
 },
 {
 "deadline": "2027-01-11",
-"country": "United States",
-"institution": "University of Utah",
-"title": "Assistant Professor, Associate Professor or Professor (DOQ)",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Assistant Professor, Associate Professor or Professor (DOQ) Details The Department of Dermatology (Allergy & Immunology Section) at the",
-"url": "https://jobs.chronicle.com/job/38065124/assistant-professor-associate-professor-or-professor-doq-/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-12. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-11",
 "country": "Not stated",
 "institution": "Lamar University",
 "title": "Assistant Professor, Physiology",
@@ -1311,34 +1213,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-15",
-"country": "United States",
-"institution": "California State University, Fullerton",
-"title": "Assistant Professor of Counseling",
-"field": "Medicine & health",
-"type": "Not stated",
-"detail": "Assistant Professor of Counseling Department of Counseling College of Health and Human Development Assistant Professor Fall 2027 The Department",
-"url": "https://jobs.chronicle.com/job/38066869/assistant-professor-of-counseling/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-14"
-},
-{
-"deadline": "2027-01-15",
-"country": "United States",
-"institution": "California State University, Fullerton",
-"title": "Assistant Professor of Economics",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Assistant Professor of Economics Department of Economics College of Business and Economics Assistant Professor Fall 2027 The Department of",
-"url": "https://jobs.chronicle.com/job/38066946/assistant-professor-of-economics/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-14"
 },
 {
 "deadline": "2027-01-15",
@@ -1454,34 +1328,6 @@
 },
 {
 "deadline": "2027-01-17",
-"country": "United Kingdom",
-"institution": "Imperial College London",
-"title": "Assistant Professor (three positions)",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": ". Location: London",
-"url": "https://www.jobs.ac.uk/job/DTY346/assistant-professor-three-positions",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-11"
-},
-{
-"deadline": "2027-01-17",
-"country": "United Kingdom",
-"institution": "University of Cambridge",
-"title": "Assistant Professor of Palaeography",
-"field": "Arts & humanities",
-"type": "Not stated",
-"detail": "Faculty of History. Location: Cambridge",
-"url": "https://www.jobs.ac.uk/job/DTY406/assistant-professor-of-palaeography",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-11"
-},
-{
-"deadline": "2027-01-17",
 "country": "United States",
 "institution": "College of Connected Computing",
 "title": "Multiple open-rank faculty positions | College of Connected Computing, Vanderbilt University",
@@ -1507,6 +1353,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-19. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-18",
+"country": "Not stated",
+"institution": "Louisiana State University",
+"title": "Tenure-Track Assistant Professor (Construction Robotics)",
+"field": "Computer science & AI",
+"type": "Tenure track",
+"detail": "Tenure-Track Assistant Professor (Construction Robotics)Tenure-Track Assistant Professor (Construction Robotics)",
+"url": "https://jobs.chronicle.com/job/38068482/tenure-track-assistant-professor-construction-robotics-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-19. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
 },
 {
 "deadline": "2027-01-18",
@@ -1577,6 +1437,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-20. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-20",
+"country": "United Kingdom",
+"institution": "University of Birmingham",
+"title": "Assistant Professor in Aerospace Engineering - Metallurgy and Materials - Engineering and Physical Sciences",
+"field": "Engineering",
+"type": "Not stated",
+"detail": "School of Metallurgy and Materials. Location: Birmingham",
+"url": "https://www.jobs.ac.uk/job/DTY763/assistant-professor-in-aerospace-engineering-metallurgy-and-materials-engineering-and-physical-sciences",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-14"
 },
 {
 "deadline": "2027-01-20",
@@ -1804,20 +1678,6 @@
 },
 {
 "deadline": "2027-01-23",
-"country": "Not stated",
-"institution": "SUNY Purchase",
-"title": "Assistant Professor of Painting and Drawing",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Assistant Professor of Painting and DrawingAssistant Professor of Painting and Drawing",
-"url": "https://jobs.chronicle.com/job/38070739/assistant-professor-of-painting-and-drawing/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-24. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-23",
 "country": "United States",
 "institution": "The University of Alabama School of Social Work",
 "title": "Clinical Assistant Professor - Renewable Contract, Non-Tenure-Track",
@@ -1902,6 +1762,20 @@
 },
 {
 "deadline": "2027-01-25",
+"country": "United Kingdom",
+"institution": "Coventry University Group (CUG)",
+"title": "Assistant Professor (Teaching) in Architecture",
+"field": "Arts & humanities",
+"type": "Not stated",
+"detail": "School of Arts & Creative Industries. Location: Coventry, Hybrid",
+"url": "https://www.jobs.ac.uk/job/DTZ200/assistant-professor-teaching-in-architecture",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-01-25",
 "country": "United States",
 "institution": "University of Illinois, College of ACES - Department of Agricultural & Consumer Economics",
 "title": "Open Rank Tenure Track Faculty Position in Agricultural Economics - ACE",
@@ -1943,20 +1817,6 @@
 "seen": "2026-12-10"
 },
 {
-"deadline": "2027-01-28",
-"country": "United States",
-"institution": "University of Utah",
-"title": "Assistant Professor (Clinical)",
-"field": "Medicine & health",
-"type": "Not stated",
-"detail": "Assistant Professor (Clinical) Details Faculty Position Description: Clinical Instructor/Assistant Professor, Clinical track Position",
-"url": "https://jobs.chronicle.com/job/38071630/assistant-professor-clinical-/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-29. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-14"
-},
-{
 "deadline": "2027-01-29",
 "country": "Not stated",
 "institution": "University of California Riverside",
@@ -1990,13 +1850,13 @@
 "institution": "University of Utah",
 "title": "Assistant Professor",
 "field": "Medicine & health",
-"type": "Not stated",
-"detail": "Assistant Professor Details University of Utah, College of Health Department of Health & Kinesiology Assistant Professor – Behavioral Science",
-"url": "https://jobs.chronicle.com/job/38072342/assistant-professor/",
+"type": "Tenure track",
+"detail": "Assistant Professor Details University of Utah, College of Health Department of Health & Kinesiology Assistant Professor – Tenure Track The",
+"url": "https://jobs.chronicle.com/job/38072334/assistant-professor/",
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-01. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-14"
+"seen": "2026-12-16"
 },
 {
 "deadline": "2027-01-30",
@@ -2421,20 +2281,6 @@
 {
 "deadline": "2027-02-08",
 "country": "United States",
-"institution": "University of Colorado System",
-"title": "Assistant Professor",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Position Details University of Colorado | Denver Faculty Level/Title: Assistant Professor Working Title: Assistant Professor FTE: Full-time Salary",
-"url": "https://jobs.chronicle.com/job/38039456/assistant-professor/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-16. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-02-08",
-"country": "United States",
 "institution": "Mississippi State University",
 "title": "Assistant Professor",
 "field": "Other / not stated",
@@ -2485,34 +2331,6 @@
 "url": "https://jobs.chronicle.com/job/38057388/assistant-professor/",
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-27. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-02-08",
-"country": "United States",
-"institution": "Wayne State University",
-"title": "Assistant Professor - Biological Sciences",
-"field": "Life sciences",
-"type": "Not stated",
-"detail": "Assistant Professor - Biological Sciences Wayne State University is searching for an experienced Assistant Professor - Biological Sciences at its",
-"url": "https://jobs.chronicle.com/job/38067336/assistant-professor-biological-sciences/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-13. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-14"
-},
-{
-"deadline": "2027-02-08",
-"country": "United States",
-"institution": "SUNY Cortland",
-"title": "Assistant Professor - Psychology",
-"field": "Social sciences",
-"type": "Not stated",
-"detail": "Position Details Position Information Budget Title Assistant Professor Campus Title Assistant Professor - Psychology School/Division Academic",
-"url": "https://jobs.chronicle.com/job/38038949/assistant-professor-psychology/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-15. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
 },
@@ -2701,20 +2519,6 @@
 {
 "deadline": "2027-02-09",
 "country": "United States",
-"institution": "Bucknell University",
-"title": "Assistant Professor Of Economics",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Assistant Professor Of Economics R0000002915 Academic West Building Position Title: Assistant Professor of Economics Position Type: Full",
-"url": "https://jobs.chronicle.com/job/38077145/assistant-professor-of-economics/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-12"
-},
-{
-"deadline": "2027-02-09",
-"country": "United States",
 "institution": "Eastern Kentucky University",
 "title": "Assistant Professor of Management",
 "field": "Economics & business",
@@ -2755,6 +2559,90 @@
 "seen": "2026-12-11"
 },
 {
+"deadline": "2027-02-12",
+"country": "Hong Kong",
+"institution": "The Hang Seng University of Hong Kong",
+"title": "Associate Professor / Assistant Professor",
+"field": "Arts & humanities",
+"type": "Not stated",
+"detail": "School of Translation and Foreign Languages. Location: Hong Kong",
+"url": "https://www.jobs.ac.uk/job/DTY835/associate-professor-assistant-professor",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-13",
+"country": "United States",
+"institution": "Miami University (Ohio)",
+"title": "Assistant Professor",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Assistant Professor Job Title Assistant Professor Department Marketing Department Worker Type Regular Pay Type Salary Salary will be",
+"url": "https://jobs.chronicle.com/job/38078775/assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-13",
+"country": "United States",
+"institution": "Miami University (Ohio)",
+"title": "Assistant Professor - Biology",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Assistant Professor - Biology Job Title Assistant Professor - Biology Department Biology Department Worker Type Regular Pay Type Salary",
+"url": "https://jobs.chronicle.com/job/38078818/assistant-professor-biology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-13",
+"country": "United States",
+"institution": "Miami University (Ohio)",
+"title": "Assistant Professor - Cognitive Neuroscience",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Assistant Professor - Cognitive Neuroscience Job Title Assistant Professor - Cognitive Neuroscience Department Psychology Department Worker",
+"url": "https://jobs.chronicle.com/job/38078809/assistant-professor-cognitive-neuroscience/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-13",
+"country": "United States",
+"institution": "Miami University (Ohio)",
+"title": "Assistant Professor - Economics",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Assistant Professor - Economics Job Title Assistant Professor - Economics Department Economics Department Worker Type Regular Pay Type",
+"url": "https://jobs.chronicle.com/job/38078749/assistant-professor-economics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-13",
+"country": "United States",
+"institution": "Miami University (Ohio)",
+"title": "Assistant Professor - Entrepreneurship",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor - Entrepreneurship Job Title Assistant Professor - Entrepreneurship Department Entrepreneurship Department Worker Type",
+"url": "https://jobs.chronicle.com/job/38078783/assistant-professor-entrepreneurship/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
 "deadline": "2027-02-13",
 "country": "United States",
 "institution": "Marist University",
@@ -2771,6 +2659,20 @@
 {
 "deadline": "2027-02-13",
 "country": "United States",
+"institution": "University of Utah",
+"title": "Assistant Professor, Associate Professor or Professor (DOQ)",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor, Associate Professor or Professor (DOQ) Details Assistant Professor, Associate Professor, or Professor – Clinical Track",
+"url": "https://jobs.chronicle.com/job/38078720/assistant-professor-associate-professor-or-professor-doq-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-13",
+"country": "United States",
 "institution": "Rhode Island School Of Design",
 "title": "Assistant Professor, Literary Arts and Studies (1100-1800)",
 "field": "Arts & humanities",
@@ -2781,6 +2683,62 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-14"
+},
+{
+"deadline": "2027-02-13",
+"country": "Mexico",
+"institution": "University of New Mexico Honors College",
+"title": "Assistant Professor, University of New Mexico Honors College",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "UNM Honors College seeks a tenure-track Assistant Professor in Latin American studies to teach, research, mentor, and lead Conexiones Study Abroad Pro",
+"url": "https://jobs.chronicle.com/job/38078248/assistant-professor-university-of-new-mexico-honors-college/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-13",
+"country": "Not stated",
+"institution": "Western Michigan University Homer Stryker M.D. School of Medicine",
+"title": "Psychiatry Assistant Professor",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Psychiatry Assistant ProfessorPsychiatry Assistant Professor",
+"url": "https://jobs.chronicle.com/job/38078831/psychiatry-assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-14",
+"country": "United States",
+"institution": "Wayne State University",
+"title": "Assistant Professor",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor Wayne State University is searching for an experienced Assistant Professor at its Detroit campus location. Wayne State is a",
+"url": "https://jobs.chronicle.com/job/38078593/assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-14",
+"country": "United States",
+"institution": "University of Colorado System",
+"title": "Assistant Professor",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "University of Colorado Anschutz Department: DOM/Division of Geriatric Medicine Job Title: Assistant Professor Position #: 00853960 – Requisition",
+"url": "https://jobs.chronicle.com/job/38054623/assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-21. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-16"
 },
 {
 "deadline": "2027-02-14",
@@ -3569,6 +3527,20 @@
 {
 "deadline": "See advert",
 "country": "United States",
+"institution": "Bryant University",
+"title": "Assistant Professor Faculty position in Biomedical Sciences and Mechanisms of Human Disease",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Bryant University’s College seeks a tenure-track Assistant Professor Faculty position in Biomedical Sciences and Mechanisms of Human Disease.",
+"url": "https://jobs.sciencecareers.org/job/681620/assistant-professor-faculty-position-in-biomedical-sciences-and-mechanisms-of-human-disease-/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15.",
+"feed": "Science Careers",
+"seen": "2026-12-16"
+},
+{
+"deadline": "See advert",
+"country": "United States",
 "institution": "Chicago Medical School, Rosalind Franklin University of Medicine and Sciences",
 "title": "Assistant Professor Tenure-track",
 "field": "Medicine & health",
@@ -3719,20 +3691,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-11.",
 "feed": "Science Careers",
 "seen": "2026-12-14"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "University of Kentucky",
-"title": "Assistant Professor of Pharmacology and Nutritional Sciences",
-"field": "Medicine & health",
-"type": "Not stated",
-"detail": "Job Summary The Department of Pharmacology and Nutritional Sciences at the University of Kentucky College of Medicine invites applications for a te...",
-"url": "https://jobs.sciencecareers.org/job/680755/assistant-professor-of-pharmacology-and-nutritional-sciences/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-15.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
 },
 {
 "deadline": "See advert",
@@ -4086,6 +4044,20 @@
 },
 {
 "deadline": "See advert",
+"country": "United States",
+"institution": "University of Utah School of Medicine",
+"title": "Basic Science Investigator in Pediatric Cancer",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "University of Utah SOM/Huntsman Cancer, looking for tenure-track faculty, rank of Assistant, Associate, or Professor in pediatric cancer research.",
+"url": "https://jobs.sciencecareers.org/job/681595/-basic-science-investigator-in-pediatric-cancer/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-14.",
+"feed": "Science Careers",
+"seen": "2026-12-16"
+},
+{
+"deadline": "See advert",
 "country": "Sweden",
 "institution": "KTH",
 "title": "Biträdande lektor i experimentell astrofysik",
@@ -4338,20 +4310,6 @@
 },
 {
 "deadline": "See advert",
-"country": "United States",
-"institution": "University of Michigan Med School Dpt. of Biological Chemistry",
-"title": "Faculty Positions – Biochemistry",
-"field": "Computer science & AI",
-"type": "Not stated",
-"detail": "We seek colleagues whose research brings innovative biochemical, structural, cellular, or computational approaches to uncover molecular mechanisms...",
-"url": "https://jobs.sciencecareers.org/job/680753/faculty-positions-biochemistry/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-15.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
 "country": "China",
 "institution": "ShanghaiTech University",
 "title": "Faculty Positions(Life Science and Technology) in ShanghaiTech University",
@@ -4599,20 +4557,6 @@
 "url": "https://jobs.sciencecareers.org/job/681365/open-rank-faculty-position-in-materials-science-and-engineering/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-23.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "University of Virginia, School of Medicine, Dept. of Pharmacology",
-"title": "Open Rank Professor of Pharmacology, Tenured/Tenure-Track-UVA School of Medicine",
-"field": "Medicine & health",
-"type": "Tenure track",
-"detail": "The Department of Pharmacology in the School of Medicine at the University of Virginia invites applications for two open rank tenured/tenure-track fac",
-"url": "https://jobs.sciencecareers.org/job/680201/open-rank-professor-of-pharmacology-tenured-tenure-track-uva-school-of-medicine/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-16.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -4909,6 +4853,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-04.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
+},
+{
+"deadline": "See advert",
+"country": "United States",
+"institution": "UW-Madison",
+"title": "Tenure Track Faculty, Oncology - UW-Madison",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Tenure Track Faculty, Oncology at the University of Wisconsin-Madison School of Medicine and Public Health",
+"url": "https://jobs.sciencecareers.org/job/681613/tenure-track-faculty-oncology-uw-madison/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15.",
+"feed": "Science Careers",
+"seen": "2026-12-16"
 },
 {
 "deadline": "See advert",
@@ -5235,20 +5193,6 @@
 {
 "deadline": "See advert",
 "country": "United States",
-"institution": "UTHealth Houston",
-"title": "Tenure-track faculty position in the Department of Biochemistry and Molecular Biology at UTHealth Ho",
-"field": "Life sciences",
-"type": "Tenure track",
-"detail": "Tenure-track faculty position in the Department of Biochemistry and Molecular Biology at UTHealth Houston The Department of Biochemistry and Molecu...",
-"url": "https://jobs.sciencecareers.org/job/680759/tenure-track-faculty-position-in-the-department-of-biochemistry-and-molecular-biology-at-uthealth-ho/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-15.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
 "institution": "University of Texas at Austin",
 "title": "Tenure/Tenure Track Assistant or Associate Professor",
 "field": "Other / not stated",
@@ -5290,104 +5234,6 @@
 }
 ],
 "funding": [
-{
-"funder": "US – National Institutes of Health",
-"title": "Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed)",
-"deadline": "2026-12-14",
-"type": "US federal grant",
-"fit": "Not rated",
-"why": "The purpose of this Notice of Funding Opportunity (NOFO) is to solicit applications to develop, apply, and test predictive models and perform integrative analyses to determine the impact of genomic…",
-"url": "https://www.grants.gov/search-results-detail/359170",
-"source": "Grants.gov",
-"region": "world",
-"note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
-"feed": "Grants.gov (US)",
-"seen": "2026-12-10"
-},
-{
-"funder": "EU – HORIZON",
-"title": "Cross-KIC EIT Entrepreneurial Education & Skills Business Plan 2026",
-"deadline": "2026-12-14",
-"type": "Cascade funding",
-"fit": "Not rated",
-"why": "HORIZON-EIT-2025-KIC-IBA-EntrEduSkills. EIT STEM Tech Talent Induction Call: Building Future-Ready STEM Talent",
-"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939712",
-"source": "EU Funding & Tenders Portal",
-"region": "eu",
-"note": "Collected automatically, not checked by hand.",
-"feed": "EU Funding & Tenders Portal",
-"seen": "2026-12-10"
-},
-{
-"funder": "US – National Institutes of Health",
-"title": "Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed)",
-"deadline": "2026-12-14",
-"type": "US federal grant",
-"fit": "Not rated",
-"why": "The purpose of this Notice of Funding Opportunity (NOFO) is to solicit applications to study the effects of genetic or environmental interactions on genomic variant impact. To accomplish this,…",
-"url": "https://www.grants.gov/search-results-detail/359277",
-"source": "Grants.gov",
-"region": "world",
-"note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
-"feed": "Grants.gov (US)",
-"seen": "2026-12-10"
-},
-{
-"funder": "EU – HORIZON",
-"title": "Rolling out the ERA Policy Agenda results",
-"deadline": "2026-12-14",
-"type": "Cascade funding",
-"fit": "Not rated",
-"why": "HORIZON-WIDERA-2025-06-ERA-01. VALLEYS Open Call #1",
-"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48351491",
-"source": "EU Funding & Tenders Portal",
-"region": "eu",
-"note": "Collected automatically, not checked by hand.",
-"feed": "EU Funding & Tenders Portal",
-"seen": "2026-12-10"
-},
-{
-"funder": "US – National Institutes of Health",
-"title": "Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed)",
-"deadline": "2026-12-14",
-"type": "US federal grant",
-"fit": "Not rated",
-"why": "The purpose of this Notice of Funding Opportunity (NOFO) is to solicit applications to characterize genomic variation to assess the impact of individual variants on genome function. This will be…",
-"url": "https://www.grants.gov/search-results-detail/358854",
-"source": "Grants.gov",
-"region": "world",
-"note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
-"feed": "Grants.gov (US)",
-"seen": "2026-12-10"
-},
-{
-"funder": "EU – HORIZON",
-"title": "Climate-smart use of wood in the construction sector to support the New European Bauhaus",
-"deadline": "2026-12-15",
-"type": "Cascade funding",
-"fit": "Not rated",
-"why": "HORIZON-CL6-2024-CLIMATE-01-5. WoodStock Grants to support climate-smart wood construction solutions",
-"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45656490",
-"source": "EU Funding & Tenders Portal",
-"region": "eu",
-"note": "Collected automatically, not checked by hand.",
-"feed": "EU Funding & Tenders Portal",
-"seen": "2026-12-10"
-},
-{
-"funder": "EU – EDF",
-"title": "Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap",
-"deadline": "2026-12-15",
-"type": "EDF Lump Sum Grants",
-"fit": "Not rated",
-"why": "EDF-EDIP-P-2026-FNLC-CSA-PREP. Call for proposals for coordination and support actions for potential future European Defence Projects of Common Interest (EDPCIs) under the Programme",
-"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2026-FNLC-CSA-PREP",
-"source": "EU Funding & Tenders Portal",
-"region": "eu",
-"note": "Collected automatically, not checked by hand.",
-"feed": "EU Funding & Tenders Portal",
-"seen": "2026-12-10"
-},
 {
 "funder": "EU – HORIZON",
 "title": "EITFOOD Business Plan 2026",
@@ -6684,6 +6530,20 @@
 "fit": "Not rated",
 "why": "HORIZON-CL4-2027-01-MAT-PROD-22. INDUSTRY",
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-22",
+"source": "EU Funding & Tenders Portal",
+"region": "eu",
+"note": "Collected automatically, not checked by hand.",
+"feed": "EU Funding & Tenders Portal",
+"seen": "2026-12-10"
+},
+{
+"funder": "EU – EDF",
+"title": "Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap",
+"deadline": "2027-02-02",
+"type": "EDF Lump Sum Grants",
+"fit": "Not rated",
+"why": "EDF-EDIP-P-2026-FNLC-CSA-PREP. Call for proposals for coordination and support actions for potential future European Defence Projects of Common Interest (EDPCIs) under the Programme",
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2026-FNLC-CSA-PREP",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
 "note": "Collected automatically, not checked by hand.",
@@ -9234,7 +9094,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-SE-01-01",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9248,7 +9108,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-20",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9262,7 +9122,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9276,7 +9136,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-03",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9290,7 +9150,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9304,7 +9164,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9318,7 +9178,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9332,7 +9192,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-05",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9346,7 +9206,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9360,7 +9220,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D5-09",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15. Later deadlines: 2027-10-07.",
+"note": "Collected automatically, not checked by hand. Later deadlines: 2027-10-07.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9374,7 +9234,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15. Later deadlines: 2027-10-07.",
+"note": "Collected automatically, not checked by hand. Later deadlines: 2027-10-07.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9388,7 +9248,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-14",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9402,7 +9262,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-15",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -9416,7 +9276,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-15.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -10130,7 +9990,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-16.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-11"
 },
@@ -10144,7 +10004,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-16.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-11"
 },
