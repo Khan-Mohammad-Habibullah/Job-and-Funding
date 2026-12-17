@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T15:26:44Z",
+"updated": "2026-12-17T11:00:16Z",
 "sources": [
 {
 "name": "EURAXESS",
@@ -12,7 +12,7 @@
 "name": "jobs.ac.uk",
 "kind": "jobs",
 "ok": true,
-"count": 20,
+"count": 19,
 "error": ""
 },
 {
@@ -33,7 +33,7 @@
 "name": "EconJobMarket",
 "kind": "jobs",
 "ok": true,
-"count": 59,
+"count": 58,
 "error": ""
 },
 {
@@ -61,7 +61,7 @@
 "name": "Vinnova",
 "kind": "funding",
 "ok": true,
-"count": 18,
+"count": 19,
 "error": ""
 },
 {
@@ -106,20 +106,6 @@
 "source": "University vacancy feed",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-26.",
 "feed": "Swedish university vacancy feeds",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-17",
-"country": "Finland",
-"institution": "University of Turku",
-"title": "Professor or Associate/Assistant Professor in Macroeconomics",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "School of Economics",
-"url": "https://econjobmarket.org/positions/12993",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-07.",
-"feed": "EconJobMarket",
 "seen": "2026-12-10"
 },
 {
@@ -1089,6 +1075,34 @@
 "seen": "2026-12-10"
 },
 {
+"deadline": "2027-01-10",
+"country": "United Kingdom",
+"institution": "London School of Hygiene & Tropical Medicine",
+"title": "Research Fellow or Assistant Professor",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Department of Population Health. Location: London",
+"url": "https://www.jobs.ac.uk/job/DTZ813/research-fellow-or-assistant-professor",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-17"
+},
+{
+"deadline": "2027-01-11",
+"country": "United Kingdom",
+"institution": "University of Warwick",
+"title": "Assistant Professor",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Department of English and Comparative Literary Studies. Location: Coventry, University of Warwick",
+"url": "https://www.jobs.ac.uk/job/DTZ476/assistant-professor",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-17"
+},
+{
 "deadline": "2027-01-11",
 "country": "Not stated",
 "institution": "Lamar University",
@@ -1157,20 +1171,6 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
 "seen": "2026-12-16"
-},
-{
-"deadline": "2027-01-12",
-"country": "United Kingdom",
-"institution": "University of Nottingham Ningbo China",
-"title": "Assistant Professor in Building Services Engineering",
-"field": "Engineering",
-"type": "Not stated",
-"detail": "Department of Architecture and Built Environment. Location: Ningbo",
-"url": "https://www.jobs.ac.uk/job/DTY411/assistant-professor-in-building-services-engineering",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-14"
 },
 {
 "deadline": "2027-01-12",
@@ -1286,20 +1286,6 @@
 },
 {
 "deadline": "2027-01-16",
-"country": "United States",
-"institution": "LSU Department of English",
-"title": "Assistant Professor - Rhetoric and Writing (AI and Emerging Technologies)",
-"field": "Computer science & AI",
-"type": "Tenure track",
-"detail": "Assistant Professor of Rhetoric and Writing, specializing in AI and Emerging Technology, at LSU; this position is tenure-track.",
-"url": "https://jobs.chronicle.com/job/38066636/assistant-professor-rhetoric-and-writing-ai-and-emerging-technologies-/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-16",
 "country": "Netherlands",
 "institution": "Utrecht University",
 "title": "Assistant Professor in Economics (tenure track)",
@@ -1395,20 +1381,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-18. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-18",
-"country": "Not stated",
-"institution": "Louisiana State University",
-"title": "Tenure/Tenure Track Assistant, Associate Professor, or Professor (Digital Construction)",
-"field": "Other / not stated",
-"type": "Tenure track",
-"detail": "Tenure/Tenure Track Assistant, Associate Professor, or Professor (Digital Construction)Open Rank, Tenure-Track Assistant Professor, Tenure/Tenure Track Associate Professor, or Tenure/Tenure Track Professor (Digital…",
-"url": "https://jobs.chronicle.com/job/38068481/tenure-tenure-track-assistant-associate-professor-or-professor-digital-construction-/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-19. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-11"
 },
 {
 "deadline": "2027-01-19",
@@ -1759,20 +1731,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-24. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-25",
-"country": "United Kingdom",
-"institution": "Coventry University Group (CUG)",
-"title": "Assistant Professor (Teaching) in Architecture",
-"field": "Arts & humanities",
-"type": "Not stated",
-"detail": "School of Arts & Creative Industries. Location: Coventry, Hybrid",
-"url": "https://www.jobs.ac.uk/job/DTZ200/assistant-professor-teaching-in-architecture",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-16"
 },
 {
 "deadline": "2027-01-25",
@@ -2309,6 +2267,20 @@
 {
 "deadline": "2027-02-08",
 "country": "United States",
+"institution": "Appalachian State University",
+"title": "Assistant Professor",
+"field": "Physics & astronomy",
+"type": "Tenure track",
+"detail": "Assistant Professor Tenure Status: Tenure Track Department: Physics & Astronomy - 250700 Minimum Qualifications Applicants must hold a Ph.D.",
+"url": "https://jobs.chronicle.com/job/38076410/assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-17"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
 "institution": "University of Kansas",
 "title": "Assistant Professor",
 "field": "Other / not stated",
@@ -2714,6 +2686,20 @@
 },
 {
 "deadline": "2027-02-14",
+"country": "United States",
+"institution": "Bucknell University",
+"title": "Assistant Professor Of Economics",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Assistant Professor Of Economics R0000002915 Academic West Building Position Title: Assistant Professor of Economics Position Type: Full",
+"url": "https://jobs.chronicle.com/job/38079463/assistant-professor-of-economics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-17"
+},
+{
+"deadline": "2027-02-14",
 "country": "Romania",
 "institution": "Spiru Haret University",
 "title": "Assistant Professor, position 32",
@@ -2739,6 +2725,34 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10.",
 "feed": "Swedish university vacancy feeds",
 "seen": "2026-12-11"
+},
+{
+"deadline": "2027-02-15",
+"country": "United States",
+"institution": "University of North Florida",
+"title": "Assistant Professor",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "University of North Florida is seeking an Assistant Professor for the Department of Management.",
+"url": "https://jobs.chronicle.com/job/38079550/assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-17"
+},
+{
+"deadline": "2027-02-15",
+"country": "United States",
+"institution": "Southern Oregon University",
+"title": "Assistant Professor In Teacher Education",
+"field": "Social sciences",
+"type": "Not stated",
+"detail": "Assistant Professor In Teacher EducationAssistant Professor In Teacher Education",
+"url": "https://jobs.chronicle.com/job/38079805/assistant-professor-in-teacher-education/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-17"
 },
 {
 "deadline": "2027-02-15",
@@ -3133,20 +3147,6 @@
 "seen": "2026-12-10"
 },
 {
-"deadline": "2027-09-01",
-"country": "United Kingdom",
-"institution": "NUIST Reading Academy, Nanjing University of Information Science & Technology (NUIST)",
-"title": "ONE Full-time Lecturer/Assistant Professor/Associate Professor/Professor post in Data Science / Computer Science",
-"field": "Computer science & AI",
-"type": "Not stated",
-"detail": ". Location: Nanjing",
-"url": "https://www.jobs.ac.uk/job/DTY734/one-full-time-lecturer-assistant-professor-associate-professor-professor-post-in-data-science-computer-science",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-14"
-},
-{
 "deadline": "2027-10-19",
 "country": "China",
 "institution": "Hong Kong University of Science and Technology (Guangzhou)",
@@ -3213,20 +3213,6 @@
 "url": "https://jobs.sciencecareers.org/job/681094/assistant-professor/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-02.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "Not stated",
-"institution": "Louisiana State University",
-"title": "Assistant Professor",
-"field": "Other / not stated",
-"type": "Tenure track",
-"detail": "Tenure Track Assistant Professor in Comparative Biomedical Science Position Type: Faculty Department: LSU A&M Vet Med - Comparative Biomedical Sc",
-"url": "https://jobs.sciencecareers.org/job/681274/assistant-professor/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-17.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -5147,23 +5133,23 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-01.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
+},
+{
+"deadline": "See advert",
+"country": "United States",
+"institution": "Swarthmore College - Biology Department",
+"title": "Visiting Assistant Professor in Genetics/Molecular Biology",
+"field": "Life sciences",
+"type": "Fixed term",
+"detail": "The Dept. of Biology at Swarthmore College invites applications for a two-year visiting assistant professor position starting in August of 2027...",
+"url": "https://jobs.sciencecareers.org/job/681639/visiting-assistant-professor-in-genetics-molecular-biology/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-16.",
+"feed": "Science Careers",
+"seen": "2026-12-17"
 }
 ],
 "funding": [
-{
-"funder": "EU – HORIZON",
-"title": "EITFOOD Business Plan 2026",
-"deadline": "2026-12-16",
-"type": "Cascade funding",
-"fit": "Not rated",
-"why": "HORIZON-EIT-2025-KIC-IBA-F. Seedbed Venture Catalyst Call for Startups",
-"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
-"source": "EU Funding & Tenders Portal",
-"region": "eu",
-"note": "Collected automatically, not checked by hand. Later deadlines: 2027-01-27.",
-"feed": "EU Funding & Tenders Portal",
-"seen": "2026-12-10"
-},
 {
 "funder": "EU – LIFE",
 "title": "European City Facility",
@@ -6096,6 +6082,20 @@
 "fit": "Not rated",
 "why": "HORIZON-CL2-2024-HERITAGE-ECCCH-01-05. COLOURS External Pilots Open Call",
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46906387",
+"source": "EU Funding & Tenders Portal",
+"region": "eu",
+"note": "Collected automatically, not checked by hand.",
+"feed": "EU Funding & Tenders Portal",
+"seen": "2026-12-10"
+},
+{
+"funder": "EU – HORIZON",
+"title": "EITFOOD Business Plan 2026",
+"deadline": "2027-01-27",
+"type": "Cascade funding",
+"fit": "Not rated",
+"why": "HORIZON-EIT-2025-KIC-IBA-F. Seedbed Venture Catalyst Call for Startups",
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
 "note": "Collected automatically, not checked by hand.",
@@ -7960,7 +7960,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44087099",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-17.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -7988,7 +7988,7 @@
 "url": "https://www.vinnova.se/m/eurostars/",
 "source": "Vinnova open data",
 "region": "se",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-17. Diary no. 2026-02710.",
+"note": "Collected automatically, not checked by hand. Diary no. 2026-02710.",
 "feed": "Vinnova",
 "seen": "2026-12-10"
 },
@@ -8089,6 +8089,20 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Vinnova",
+"title": "Investing together in the mental health of children and young people",
+"deadline": "2027-03-05",
+"type": "Swedish innovation funding",
+"fit": "High",
+"why": "National call for applications",
+"url": "https://www.vinnova.se/sok-finansiering/hitta-finansiering/",
+"source": "Vinnova open data",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-11. Diary no. 2026-04266.",
+"feed": "Vinnova",
+"seen": "2026-12-17"
 },
 {
 "funder": "US – National Institutes of Health",
@@ -8198,7 +8212,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SCP",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-17.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -8212,7 +8226,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-CB",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-17.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
@@ -8268,7 +8282,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-17.",
+"note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
 },
