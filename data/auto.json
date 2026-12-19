@@ -1,32 +1,32 @@
 {
-"updated": "2026-12-18T10:37:01Z",
+"updated": "2026-12-19T10:06:53Z",
 "sources": [
 {
 "name": "EURAXESS",
 "kind": "jobs",
-"ok": false,
-"count": 2,
-"error": "RuntimeError: robots.txt does not allow this page"
+"ok": true,
+"count": 3,
+"error": ""
 },
 {
 "name": "jobs.ac.uk",
 "kind": "jobs",
 "ok": true,
-"count": 18,
+"count": 21,
 "error": ""
 },
 {
 "name": "Swedish university vacancy feeds",
 "kind": "jobs",
 "ok": true,
-"count": 9,
+"count": 10,
 "error": ""
 },
 {
 "name": "Jobbnorge (Norway)",
 "kind": "jobs",
 "ok": true,
-"count": 6,
+"count": 5,
 "error": ""
 },
 {
@@ -40,14 +40,14 @@
 "name": "Science Careers",
 "kind": "jobs",
 "ok": true,
-"count": 144,
+"count": 140,
 "error": ""
 },
 {
 "name": "Chronicle of Higher Education",
 "kind": "jobs",
 "ok": true,
-"count": 147,
+"count": 149,
 "error": ""
 },
 {
@@ -61,7 +61,7 @@
 "name": "Vinnova",
 "kind": "funding",
 "ok": true,
-"count": 19,
+"count": 21,
 "error": ""
 },
 {
@@ -80,34 +80,6 @@
 }
 ],
 "jobs": [
-{
-"deadline": "2026-12-18",
-"country": "Sweden",
-"institution": "Karolinska Institutet",
-"title": "Biträdande lektor i folkhälsoepidemiologi med inriktning mot ojämlikhet i hälsa och skadereducering",
-"field": "Other / not stated",
-"type": "Tenure track",
-"detail": "Vill du bidra till en bättre hälsa för alla? Institutionen för global folkhälsa är en tvärvetenskaplig institution med mål att fördjupa kunskapen om hur befolkningens hälsa kan förbättras på lokal, nationell och global…",
-"url": "https://ki.varbi.com/en/what:job/jobID:987006/",
-"source": "University vacancy feed",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-27.",
-"feed": "Swedish university vacancy feeds",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-18",
-"country": "Norway",
-"institution": "Universitetet i Stavanger",
-"title": "Førsteamanuensis i kvantitativ markedsføring (innstegsstilling)",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Vær med på å forme fremtiden for kvantitativ markedsføring ved UiS",
-"url": "https://www.jobbnorge.no/ledige-stillinger/stilling/311511",
-"source": "Jobbnorge",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-30.",
-"feed": "Jobbnorge (Norway)",
-"seen": "2026-12-10"
-},
 {
 "deadline": "2026-12-20",
 "country": "Finland",
@@ -787,7 +759,7 @@
 "title": "Assistant Professor Position in Management (any field) at ISEG - Lisbon",
 "field": "Economics & business",
 "type": "Tenure track",
-"detail": "Lisbon School of Economics and Management (ISEG)",
+"detail": "Instituto Superior de Economia e Gestão",
 "url": "https://econjobmarket.org/positions/13098",
 "source": "EconJobMarket",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-05.",
@@ -1034,20 +1006,6 @@
 },
 {
 "deadline": "2027-01-11",
-"country": "United Kingdom",
-"institution": "University of Warwick",
-"title": "Assistant Professor",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Department of English and Comparative Literary Studies. Location: Coventry, University of Warwick",
-"url": "https://www.jobs.ac.uk/job/DTZ476/assistant-professor",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-17"
-},
-{
-"deadline": "2027-01-11",
 "country": "Not stated",
 "institution": "Lamar University",
 "title": "Assistant Professor, Physiology",
@@ -1101,20 +1059,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-13. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-12",
-"country": "United Kingdom",
-"institution": "Maynooth University, National University of Ireland Maynooth",
-"title": "Assistant Professor / Lecturer in Sport and Exercise Biomechanics",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Department of Sport Science and Nutrition. Location: Maynooth",
-"url": "https://www.jobs.ac.uk/job/DTZ478/assistant-professor-lecturer-in-sport-and-exercise-biomechanics",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-16"
 },
 {
 "deadline": "2027-01-12",
@@ -1300,6 +1244,20 @@
 },
 {
 "deadline": "2027-01-18",
+"country": "Poland",
+"institution": "Gdańsk University of Technology",
+"title": "COMPETITION FOR THE POSITION OF ASSISTANT PROFESSOR (F/M) IN THE RESEARCH STAFF GROUP (Ref. No. 4033)",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "TASKS/ROLE * conducting research as part of the OPUS 25 project entitled “Dangerous Heritage: Harmful Contaminants and Their Identification in the Fabric of an Industrial Heritage Site, and a Model for Its…",
+"url": "https://euraxess.ec.europa.eu/jobs/488857",
+"source": "EURAXESS",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-19.",
+"feed": "EURAXESS",
+"seen": "2026-12-19"
+},
+{
+"deadline": "2027-01-18",
 "country": "Not stated",
 "institution": "Louisiana State University",
 "title": "Tenure-Track Assistant Professor (Construction Robotics)",
@@ -1311,20 +1269,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-19. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-16"
-},
-{
-"deadline": "2027-01-18",
-"country": "United States",
-"institution": "University of Michigan",
-"title": "Tenure-Track Assistant or Associate Rank Position in Environmental Health Sciences",
-"field": "Medicine & health",
-"type": "Tenure track",
-"detail": "Tenure-Track Assistant or Associate Rank Position in Environmental Health Sciences The School of Public Health at the University of Michigan, Ann ...",
-"url": "https://jobs.chronicle.com/job/38068239/tenure-track-assistant-or-associate-rank-position-in-environmental-health-sciences/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-18. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-19",
@@ -1889,6 +1833,20 @@
 {
 "deadline": "2027-01-31",
 "country": "United Kingdom",
+"institution": "Xi'an Jiaotong - Liverpool University",
+"title": "Faculty Position in Information Systems – Practice Track (Open Rank)",
+"field": "Computer science & AI",
+"type": "Not stated",
+"detail": "International Business School Suzhou (IBSS). Location: Suzhou",
+"url": "https://www.jobs.ac.uk/job/DUA516/faculty-position-in-information-systems-practice-track-open-rank",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-19"
+},
+{
+"deadline": "2027-01-31",
+"country": "United Kingdom",
 "institution": "University of Surrey",
 "title": "Lecturer (Assistant Professor) in Economics and Econometrics",
 "field": "Economics & business",
@@ -2151,6 +2109,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-06",
+"country": "United States",
+"institution": "Batten University",
+"title": "Assistant Professor of Hispanic Studies",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Assistant Professor of Hispanic Studies Batten University invites applications for a full-time, tenure-track position as Assistant Professor of His...",
+"url": "https://jobs.chronicle.com/job/38074368/assistant-professor-of-hispanic-studies/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-19"
 },
 {
 "deadline": "2027-02-06",
@@ -2433,6 +2405,20 @@
 "seen": "2026-12-11"
 },
 {
+"deadline": "2027-02-12",
+"country": "United Kingdom",
+"institution": "Imperial College London",
+"title": "Assistant Professor / Associate Professor/ Professor (Chair), Department of Earth Science and Engineering - preferred appointment at Associate Professor level",
+"field": "Engineering",
+"type": "Not stated",
+"detail": "Department of Earth Science & Engineering. Location: London, Hybrid",
+"url": "https://www.jobs.ac.uk/job/DUA083/assistant-professor-associate-professor-professor-chair-department-of-earth-science-and-engineering-preferred-appointment-at-associate-professor-level",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-19"
+},
+{
 "deadline": "2027-02-13",
 "country": "United States",
 "institution": "Miami University (Ohio)",
@@ -2459,6 +2445,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-16"
+},
+{
+"deadline": "2027-02-13",
+"country": "United States",
+"institution": "Miami University (Ohio)",
+"title": "Assistant Professor - Cognitive Neuroscience",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Assistant Professor - Cognitive Neuroscience Job Title Assistant Professor - Cognitive Neuroscience Department Psychology Department Worker",
+"url": "https://jobs.chronicle.com/job/38078809/assistant-professor-cognitive-neuroscience/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-19"
 },
 {
 "deadline": "2027-02-13",
@@ -2575,20 +2575,6 @@
 {
 "deadline": "2027-02-14",
 "country": "United States",
-"institution": "Wayne State University",
-"title": "Assistant Professor",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Assistant Professor Wayne State University is searching for an experienced Assistant Professor at its Detroit campus location. Wayne State is a",
-"url": "https://jobs.chronicle.com/job/38078593/assistant-professor/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-16"
-},
-{
-"deadline": "2027-02-14",
-"country": "United States",
 "institution": "University of Colorado System",
 "title": "Assistant Professor",
 "field": "Medicine & health",
@@ -2701,6 +2687,20 @@
 {
 "deadline": "2027-02-16",
 "country": "United States",
+"institution": "University of Wisconsin - Milwaukee",
+"title": "Assistant Professor",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor Milwaukee, WI JR10017632 Current Employees: If you are currently employed at any of the Universities of Wisconsin, log in",
+"url": "https://jobs.chronicle.com/job/38080775/assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-18. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-19"
+},
+{
+"deadline": "2027-02-16",
+"country": "United States",
 "institution": "New York University Arts and Science",
 "title": "Assistant Professor in Minds, Brains, and Machines",
 "field": "Other / not stated",
@@ -2711,6 +2711,48 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-17. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-18"
+},
+{
+"deadline": "2027-02-16",
+"country": "United Kingdom",
+"institution": "University of Macau",
+"title": "Associate/Assistant Professor in Business Intelligence",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Department of Financial Technology and Business Intelligence (FTB). Location: Macao, Hybrid",
+"url": "https://www.jobs.ac.uk/job/DUA442/associate-assistant-professor-in-business-intelligence",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-19"
+},
+{
+"deadline": "2027-02-16",
+"country": "United Kingdom",
+"institution": "University of Macau",
+"title": "Full/Associate/Assistant Professor in Financial Technology",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Department of Financial Technology and Business Intelligence (FTB). Location: Macao",
+"url": "https://www.jobs.ac.uk/job/DUA448/full-associate-assistant-professor-in-financial-technology",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-19"
+},
+{
+"deadline": "2027-02-16",
+"country": "United Kingdom",
+"institution": "University of Macau",
+"title": "Full/Associate/Assistant Professor in Quantitative Biology (Quantitative Pharmacology and Pharmacometrics)",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Department of Biological Sciences. Location: Macao",
+"url": "https://www.jobs.ac.uk/job/DUA434/full-associate-assistant-professor-in-quantitative-biology-quantitative-pharmacology-and-pharmacometrics",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-19"
 },
 {
 "deadline": "2027-02-16",
@@ -3134,20 +3176,6 @@
 },
 {
 "deadline": "See advert",
-"country": "Taiwan",
-"institution": "National Taiwan University-Department of Agronomy",
-"title": "A full-time faculty position in Depatment of Agronomy, National Taiwan University",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "NTU is hiring an open-rank faculty member in Crop Physiology and Cultivation. Apply by December 31, 2026.",
-"url": "https://jobs.sciencecareers.org/job/680799/a-full-time-faculty-position-in-depatment-of-agronomy-national-taiwan-university/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-20.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
 "country": "United States",
 "institution": "Department of Neurosciences, Case Western Reserve University School of Medicine",
 "title": "Assistant / Associate Professor, Neurosciences",
@@ -3367,20 +3395,6 @@
 "url": "https://jobs.sciencecareers.org/job/681543/assistant-professor-air-quality-and-climate-canada-impact-emerging-leaders-award-/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-08.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "University of South Florida",
-"title": "Assistant Professor - Computational Biology",
-"field": "Computer science & AI",
-"type": "Not stated",
-"detail": "The Department of Integrative Biology at the University of South Florida, Tampa invites applications for a Computational Biologist ...",
-"url": "https://jobs.sciencecareers.org/job/681315/assistant-professor-computational-biology/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-18.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -3765,20 +3779,6 @@
 {
 "deadline": "See advert",
 "country": "United States",
-"institution": "Washington University School of Medicine - Department of Molecular Microbiology",
-"title": "Assistant Professor, Molecular Microbiology, WUSM",
-"field": "Life sciences",
-"type": "Not stated",
-"detail": "Molecular Microbiology is recruiting faculty at the Assistant Professor level with research interests in microbial pathogenesis.",
-"url": "https://jobs.sciencecareers.org/job/681321/assistant-professor-molecular-microbiology-wusm/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-18.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
 "institution": "Xavier University of Louisiana",
 "title": "Assistant Professor, Pharmacology",
 "field": "Medicine & health",
@@ -3904,20 +3904,6 @@
 },
 {
 "deadline": "See advert",
-"country": "United States",
-"institution": "Purdue University - Department of Biological Sciences",
-"title": "Assistant or Associate Professor of Practice, Purdue Indianapolis, Biological Sciences",
-"field": "Life sciences",
-"type": "Tenure track",
-"detail": "Non-Tenure-Track Assistant/Associate Professor of Practice, Biological Sciences, Purdue University Indianapolis, for Fall 2027",
-"url": "https://jobs.sciencecareers.org/job/681318/assistant-or-associate-professor-of-practice-purdue-indianapolis-biological-sciences/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-18.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
 "country": "Not stated",
 "institution": "University of Miami Miller School of Medicine Department of Molecular & Cellular Pharmacology",
 "title": "Assistant or Associate Professor tenure track",
@@ -4016,6 +4002,34 @@
 },
 {
 "deadline": "See advert",
+"country": "Sweden",
+"institution": "Uppsala University",
+"title": "Biträdande universitetslektor i nordiska språk",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Institutionen för nordiska språk har ca 100 anställda som bedriver forskning och undervisning om framför allt det svenska språket utifrån skilda infallsvinklar men också om de nordiska grannspråken. Institutionen har…",
+"url": "https://uu.varbi.com/en/what:job/jobID:965314/",
+"source": "University vacancy feed",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-18.",
+"feed": "Swedish university vacancy feeds",
+"seen": "2026-12-19"
+},
+{
+"deadline": "See advert",
+"country": "Sweden",
+"institution": "Uppsala University",
+"title": "Biträdande universitetslektor i svenska språket",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Institutionen för nordiska språk har ca 100 anställda som bedriver forskning och undervisning om framför allt det svenska språket utifrån skilda infallsvinklar men också om de nordiska grannspråken. Institutionen har…",
+"url": "https://uu.varbi.com/en/what:job/jobID:972251/",
+"source": "University vacancy feed",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-18.",
+"feed": "Swedish university vacancy feeds",
+"seen": "2026-12-19"
+},
+{
+"deadline": "See advert",
 "country": "United States",
 "institution": "Cincinnati Children's",
 "title": "Cancer and Blood Diseases Institute - Brain Tumor Research - Faculty - JR225336",
@@ -4081,20 +4095,6 @@
 "url": "https://jobs.sciencecareers.org/job/681443/faculty-position-in-experimental-quantum-materials/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-01.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "University of Miami, Physics",
-"title": "Faculty Position in Quantum Information Science (Open Rank)",
-"field": "Physics & astronomy",
-"type": "Not stated",
-"detail": "Open-rank faculty position in quantum information science (theory or experiment).",
-"url": "https://jobs.sciencecareers.org/job/681322/faculty-position-in-quantum-information-science-open-rank-/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-18.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -4437,6 +4437,20 @@
 {
 "deadline": "See advert",
 "country": "United States",
+"institution": "University of Massachusetts Lowell",
+"title": "Open Rank Tenure Track Faculty Member - Precision Nutrition",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "The Department of Biomedical and Nutritional Sciences (BNS) in the Zuckerberg College of Health Sciences at the University of Massachusetts Lowell ...",
+"url": "https://jobs.sciencecareers.org/job/681669/open-rank-tenure-track-faculty-member-precision-nutrition/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-18.",
+"feed": "Science Careers",
+"seen": "2026-12-19"
+},
+{
+"deadline": "See advert",
+"country": "United States",
 "institution": "Case University Department of Physiology & Biophysics",
 "title": "Open Rank Tenure Track Faculty Position - Case Western Reserve University School of Medicine",
 "field": "Medicine & health",
@@ -4763,7 +4777,7 @@
 "title": "Tenure Track Open Rank Faculty Position in Big Data/AI/Bioinformatics",
 "field": "Computer science & AI",
 "type": "Tenure track",
-"detail": "Florida International University invites qualified candidates for a Open Rank (Assistant, Associate, or Full Professor) in Big Data/AI/Bioinformatics",
+"detail": "Invites qualified candidates to apply for a tenure-track or tenured, 9-month Open Rank (Assistant, Associate, or Full Professor) position.",
 "url": "https://jobs.sciencecareers.org/job/681637/tenure-track-open-rank-faculty-position-in-big-data-ai-bioinformatics/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-16.",
@@ -8243,6 +8257,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Vinnova",
+"title": "Impact Innovation SustainGov: Preparatory project for a reformed public sector in 2027 (1)",
+"deadline": "2027-03-10",
+"type": "Swedish innovation funding",
+"fit": "Not rated",
+"why": "These offers come from SustainGov, a programme within Impact Innovation which is a joint effort by the Swedish Energy Agency, Formas and Vinnova. SustainGov creates the conditions for a reformed public sector that…",
+"url": "https://www.vinnova.se/sok-finansiering/hitta-finansiering/",
+"source": "Vinnova open data",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-14. Diary no. 2026-04229.",
+"feed": "Vinnova",
+"seen": "2026-12-19"
 },
 {
 "funder": "EU – ERC",
@@ -12639,6 +12667,20 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Vinnova",
+"title": "FFI ASP - Accelerated Startup Partnership: increased innovation collaboration between startups and need owner - 2027",
+"deadline": "2027-11-11",
+"type": "Swedish innovation funding",
+"fit": "Not rated",
+"why": "FFI ASP - Accelerated Startup Partnership: increased innovation collaboration between startups and need owner",
+"url": "https://www.vinnova.se/sok-finansiering/hitta-finansiering/",
+"source": "Vinnova open data",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2026-12-22. Diary no. 2026-04407.",
+"feed": "Vinnova",
+"seen": "2026-12-19"
 },
 {
 "funder": "US – National Institutes of Health",
