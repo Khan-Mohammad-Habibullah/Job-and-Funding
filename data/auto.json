@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T10:06:53Z",
+"updated": "2026-12-20T10:12:27Z",
 "sources": [
 {
 "name": "EURAXESS",
@@ -12,7 +12,7 @@
 "name": "jobs.ac.uk",
 "kind": "jobs",
 "ok": true,
-"count": 21,
+"count": 22,
 "error": ""
 },
 {
@@ -33,28 +33,28 @@
 "name": "EconJobMarket",
 "kind": "jobs",
 "ok": true,
-"count": 58,
+"count": 59,
 "error": ""
 },
 {
 "name": "Science Careers",
 "kind": "jobs",
 "ok": true,
-"count": 140,
+"count": 138,
 "error": ""
 },
 {
 "name": "Chronicle of Higher Education",
 "kind": "jobs",
 "ok": true,
-"count": 149,
+"count": 146,
 "error": ""
 },
 {
 "name": "EU Funding & Tenders Portal",
 "kind": "funding",
 "ok": true,
-"count": 461,
+"count": 462,
 "error": ""
 },
 {
@@ -67,9 +67,9 @@
 {
 "name": "Forte",
 "kind": "funding",
-"ok": true,
+"ok": false,
 "count": 6,
-"error": ""
+"error": "RuntimeError: robots.txt does not allow this page"
 },
 {
 "name": "Grants.gov (US)",
@@ -80,104 +80,6 @@
 }
 ],
 "jobs": [
-{
-"deadline": "2026-12-20",
-"country": "Finland",
-"institution": "Aalto University",
-"title": "Assistant Professor (tenure track) in Finance",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "Department of Finance",
-"url": "https://econjobmarket.org/positions/13050",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-21.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-20",
-"country": "United States",
-"institution": "College of Charleston",
-"title": "Assistant Professor of Anthropology",
-"field": "Social sciences",
-"type": "Tenure track",
-"detail": "The Department of Sociology and Anthropology invites applications for a tenure-track position at the Assistant Professor level beginning in August ...",
-"url": "https://jobs.chronicle.com/job/38053964/assistant-professor-of-anthropology/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-20. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-20",
-"country": "United States",
-"institution": "University of New Mexico Art",
-"title": "Assistant Professor of History of Photography",
-"field": "Arts & humanities",
-"type": "Fixed term",
-"detail": "A photography historian with a strong research and publication agenda, expertise in contemporary art historical methods.",
-"url": "https://jobs.chronicle.com/job/38054265/assistant-professor-of-history-of-photography/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-20. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-20",
-"country": "United States",
-"institution": "Southeastern Louisiana University",
-"title": "Assistant Professor of Mathematics",
-"field": "Mathematics & statistics",
-"type": "Not stated",
-"detail": "Assistant Professor of Mathematics",
-"url": "https://jobs.chronicle.com/job/38054168/assistant-professor-of-mathematics/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-20. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-20",
-"country": "United States",
-"institution": "Texas A&M University",
-"title": "Assistant Professor of Mathematics",
-"field": "Mathematics & statistics",
-"type": "Not stated",
-"detail": "Assistant Professor of Mathematics Job Title Assistant Professor of Mathematics Agency Texas A&M International University Department Dept,",
-"url": "https://jobs.chronicle.com/job/38054767/assistant-professor-of-mathematics/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-21. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-20",
-"country": "United States",
-"institution": "College of Charleston",
-"title": "Assistant Professor of Sociology",
-"field": "Social sciences",
-"type": "Tenure track",
-"detail": "The College of Charleston Department of Sociology and Anthropology invites applications for a tenure-track position at the Assistant Professor leve...",
-"url": "https://jobs.chronicle.com/job/38053988/assistant-professor-of-sociology/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-20. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-20",
-"country": "United States",
-"institution": "Texas A&M University",
-"title": "Instructional Assistant Professor of Chemistry",
-"field": "Chemistry",
-"type": "Not stated",
-"detail": "Instructional Assistant Professor of Chemistry Job Title Instructional Assistant Professor of Chemistry Agency Texas A&M International",
-"url": "https://jobs.chronicle.com/job/38054765/instructional-assistant-professor-of-chemistry/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-21. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
 {
 "deadline": "2026-12-22",
 "country": "United States",
@@ -697,32 +599,18 @@
 "seen": "2026-12-10"
 },
 {
-"deadline": "2027-01-03",
+"deadline": "2027-01-02",
 "country": "United States",
-"institution": "University of North Carolina at Pembroke",
-"title": "Assistant Professor - 2874",
-"field": "Life sciences",
+"institution": "California State University, Fullerton",
+"title": "Assistant Professor of Journalism",
+"field": "Social sciences",
 "type": "Not stated",
-"detail": "Assistant Professor - 2874 Division: Academic Affairs Department: Biology Working Title: Assistant Professor in Biology Vacancy Type: Tenure",
-"url": "https://jobs.chronicle.com/job/38060555/assistant-professor-2874/",
+"detail": "Assistant Professor of Journalism Department of Communications College of Communications Assistant Professor of Journalism Fall 2027 The",
+"url": "https://jobs.chronicle.com/job/38060043/assistant-professor-of-journalism/",
 "source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-03",
-"country": "United States",
-"institution": "University of North Carolina at Pembroke",
-"title": "Assistant Professor - 3443",
-"field": "Medicine & health",
-"type": "Not stated",
-"detail": "Assistant Professor - 3443 Division: Academic Affairs Department: McKenzie-Elliott School of Nursing Working Title: Assistant Professor in",
-"url": "https://jobs.chronicle.com/job/38060560/assistant-professor-3443/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
+"seen": "2026-12-20"
 },
 {
 "deadline": "2027-01-03",
@@ -1049,20 +937,6 @@
 {
 "deadline": "2027-01-12",
 "country": "United States",
-"institution": "University of North Carolina at Pembroke",
-"title": "Assistant Professor - 686",
-"field": "Arts & humanities",
-"type": "Not stated",
-"detail": "Assistant Professor - 686 Division: Academic Affairs Department: English, Theatre & Languages (Office) Working Title: Assistant Professor /",
-"url": "https://jobs.chronicle.com/job/38065850/assistant-professor-686/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-13. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-12",
-"country": "United States",
 "institution": "UNC Charlotte",
 "title": "Assistant Professor of Education & AI Integration (MDSK) Position #004884",
 "field": "Computer science & AI",
@@ -1104,20 +978,6 @@
 },
 {
 "deadline": "2027-01-15",
-"country": "United States",
-"institution": "University of North Carolina at Pembroke",
-"title": "Assistant Professor - 2853",
-"field": "Social sciences",
-"type": "Not stated",
-"detail": "Assistant Professor - 2853 Division: Academic Affairs Department: Educational Leadership Working Title: Assistant Professor of Educational",
-"url": "https://jobs.chronicle.com/job/38066715/assistant-professor-2853/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-15",
 "country": "Norway",
 "institution": "Universitetet i Sørøst-Norge",
 "title": "Assistant Professor in Systems Engineering",
@@ -1132,6 +992,34 @@
 },
 {
 "deadline": "2027-01-15",
+"country": "United States",
+"institution": "California State University, Fullerton",
+"title": "Assistant Professor of Counseling",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor of Counseling Department of Counseling College of Health and Human Development Assistant Professor Fall 2027 The Department",
+"url": "https://jobs.chronicle.com/job/38066869/assistant-professor-of-counseling/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-20"
+},
+{
+"deadline": "2027-01-15",
+"country": "United States",
+"institution": "California State University, Fullerton",
+"title": "Assistant Professor of Economics",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Assistant Professor of Economics Department of Economics College of Business and Economics Assistant Professor Fall 2027 The Department of",
+"url": "https://jobs.chronicle.com/job/38066946/assistant-professor-of-economics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-20"
+},
+{
+"deadline": "2027-01-15",
 "country": "United Kingdom",
 "institution": "Frankfurt School of Finance & Management",
 "title": "Assistant Professor of Philosophy",
@@ -1143,6 +1031,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-15",
+"country": "United Kingdom",
+"institution": "Xi'an Jiaotong - Liverpool University",
+"title": "Faculty Position in Finance – Research Track (Open Rank)",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Department of Finance. Location: Suzhou",
+"url": "https://www.jobs.ac.uk/job/DUA605/faculty-position-in-finance-research-track-open-rank",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-20"
 },
 {
 "deadline": "2027-01-15",
@@ -1258,6 +1160,20 @@
 },
 {
 "deadline": "2027-01-18",
+"country": "United Kingdom",
+"institution": "University of St Andrews",
+"title": "Lecturer in Economics",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "University of St Andrews Business School",
+"url": "https://econjobmarket.org/positions/13131",
+"source": "EconJobMarket",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-19.",
+"feed": "EconJobMarket",
+"seen": "2026-12-20"
+},
+{
+"deadline": "2027-01-18",
 "country": "Not stated",
 "institution": "Louisiana State University",
 "title": "Tenure-Track Assistant Professor (Construction Robotics)",
@@ -1311,6 +1227,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-21",
+"country": "United Kingdom",
+"institution": "University of St Andrews",
+"title": "Lecturer / Senior Lecturer in Economics",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "University of St Andrews Business School",
+"url": "https://econjobmarket.org/positions/13132",
+"source": "EconJobMarket",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-19.",
+"feed": "EconJobMarket",
+"seen": "2026-12-20"
 },
 {
 "deadline": "2027-01-22",
@@ -1661,6 +1591,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-28. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-28",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Assistant Professor (Clinical)",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor (Clinical) Details Faculty Position Description: Clinical Instructor/Assistant Professor, Clinical track Position",
+"url": "https://jobs.chronicle.com/job/38071630/assistant-professor-clinical-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-20"
 },
 {
 "deadline": "2027-01-29",
@@ -2211,6 +2155,20 @@
 {
 "deadline": "2027-02-08",
 "country": "United States",
+"institution": "Wayne State University",
+"title": "Assistant Professor - Biological Sciences",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Assistant Professor - Biological Sciences Wayne State University is searching for an experienced Assistant Professor - Biological Sciences at its",
+"url": "https://jobs.chronicle.com/job/38067336/assistant-professor-biological-sciences/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-13. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-20"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
 "institution": "Georgia State University",
 "title": "Assistant Professor - Textiles",
 "field": "Other / not stated",
@@ -2324,6 +2282,20 @@
 "deadline": "2027-02-08",
 "country": "United States",
 "institution": "Florida Gulf Coast University",
+"title": "Assistant Professor, Criminal Justice",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor, Criminal Justice Florida Gulf Coast University Job Summary As Assistant Professor of Criminal Justice, the successful",
+"url": "https://jobs.chronicle.com/job/38076621/assistant-professor-criminal-justice/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-20"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Florida Gulf Coast University",
 "title": "Assistant Professor, Physics",
 "field": "Physics & astronomy",
 "type": "Not stated",
@@ -2333,6 +2305,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-11"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Auburn University",
+"title": "Assistant Professor, Speech-Language Pathology",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Job Description Overview Assistant Professor, Speech-Language Pathology Assistant Professor of Speech-Language Pathology (SLP) on a 9-month",
+"url": "https://jobs.chronicle.com/job/38049792/assistant-professor-speech-language-pathology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-08. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-20"
 },
 {
 "deadline": "2027-02-08",
@@ -3456,20 +3442,6 @@
 },
 {
 "deadline": "See advert",
-"country": "United States",
-"institution": "Chicago Medical School, Rosalind Franklin University of Medicine and Sciences",
-"title": "Assistant Professor Tenure-track",
-"field": "Medicine & health",
-"type": "Tenure track",
-"detail": "Tenure-track 12-month Assistant Professor position in Chicago Medical School RFUMS in North Chicago",
-"url": "https://jobs.sciencecareers.org/job/681320/assistant-professor-tenure-track/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-19.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
 "country": "Not stated",
 "institution": "Department of Molecular & Cellular Biology",
 "title": "Assistant Professor in Artificial Intelligence and Molecular Biosciences",
@@ -3709,20 +3681,6 @@
 {
 "deadline": "See advert",
 "country": "United States",
-"institution": "CBMG Department - University of Maryland",
-"title": "Assistant Professor – Immunology/Cell Biology",
-"field": "Life sciences",
-"type": "Not stated",
-"detail": "Those who investigate fundamental cellular mechanisms in immunology using innovative imaging, molecular, genetic, and/or multiomics-based approaches.",
-"url": "https://jobs.sciencecareers.org/job/680843/assistant-professor-immunology-cell-biology-/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-20.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
 "institution": "Florida State University, Department of Earth, Ocean and Atmospheric Science",
 "title": "Assistant Professor, 9 Month Salaried (Chemical Oceanography/Aquatic Chemistry)",
 "field": "Chemistry",
@@ -3957,6 +3915,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-02.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
+},
+{
+"deadline": "See advert",
+"country": "Singapore",
+"institution": "Lee Kong Chian School of Medicine",
+"title": "Associate/Assistant Professor of Microbiome",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "A full-time position at the Lee Kong Chian School of Medicine is open for a tenure-track Associate/Assistant Professor of Microbiome.",
+"url": "https://jobs.sciencecareers.org/job/681660/associate-assistant-professor-of-microbiome/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-19.",
+"feed": "Science Careers",
+"seen": "2026-12-20"
 },
 {
 "deadline": "See advert",
@@ -4447,20 +4419,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-18.",
 "feed": "Science Careers",
 "seen": "2026-12-19"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "Case University Department of Physiology & Biophysics",
-"title": "Open Rank Tenure Track Faculty Position - Case Western Reserve University School of Medicine",
-"field": "Medicine & health",
-"type": "Tenure track",
-"detail": "The annual starting base salary range for this position is from $110,000 to $160,000: Case University Department of Physiology & Biophysics: We invite outstanding individuals that have demonstrated the ability to pursue…",
-"url": "https://jobs.sciencecareers.org/job/680847/open-rank-tenure-track-faculty-position-case-western-reserve-university-school-of-medicine/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-20.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
 },
 {
 "deadline": "See advert",
@@ -9447,6 +9405,20 @@
 "note": "Collected automatically, not checked by hand. Opens 2027-01-14.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-18"
+},
+{
+"funder": "EU – HORIZON",
+"title": "SNS Operational CSA",
+"deadline": "2027-04-15",
+"type": "HORIZON JU Coordination and Support Actions",
+"fit": "Not rated",
+"why": "HORIZON-JU-SNS-2027-STREAM-CSA-01. HORIZON-JU-SNS-2027",
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-01",
+"source": "EU Funding & Tenders Portal",
+"region": "eu",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-14.",
+"feed": "EU Funding & Tenders Portal",
+"seen": "2026-12-20"
 },
 {
 "funder": "EU – HORIZON",
