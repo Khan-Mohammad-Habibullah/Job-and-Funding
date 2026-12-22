@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T11:55:24Z",
+"updated": "2026-12-22T11:41:55Z",
 "sources": [
 {
 "name": "EURAXESS",
@@ -12,7 +12,7 @@
 "name": "jobs.ac.uk",
 "kind": "jobs",
 "ok": true,
-"count": 23,
+"count": 22,
 "error": ""
 },
 {
@@ -40,7 +40,7 @@
 "name": "Science Careers",
 "kind": "jobs",
 "ok": true,
-"count": 130,
+"count": 132,
 "error": ""
 },
 {
@@ -54,14 +54,14 @@
 "name": "EU Funding & Tenders Portal",
 "kind": "funding",
 "ok": true,
-"count": 461,
+"count": 460,
 "error": ""
 },
 {
 "name": "Vinnova",
 "kind": "funding",
 "ok": true,
-"count": 21,
+"count": 23,
 "error": ""
 },
 {
@@ -80,20 +80,6 @@
 }
 ],
 "jobs": [
-{
-"deadline": "2026-12-22",
-"country": "United States",
-"institution": "Eastern Kentucky University",
-"title": "Assistant Professor, Construction Management",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Assistant Professor, Construction Management Eastern Kentucky University Title: Assistant Professor, Construction Management Position Type:",
-"url": "https://jobs.chronicle.com/job/38055765/assistant-professor-construction-management/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-23. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
 {
 "deadline": "2026-12-22",
 "country": "Norway",
@@ -767,6 +753,20 @@
 "seen": "2026-12-10"
 },
 {
+"deadline": "2027-01-08",
+"country": "United Kingdom",
+"institution": "Durham University",
+"title": "Assistant Professor",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": ". Location: Durham",
+"url": "https://www.jobs.ac.uk/job/DUB272/assistant-professor",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-22"
+},
+{
 "deadline": "2027-01-09",
 "country": "United States",
 "institution": "University of North Carolina at Charlotte",
@@ -838,6 +838,20 @@
 },
 {
 "deadline": "2027-01-10",
+"country": "United Kingdom",
+"institution": "Richmond American University London",
+"title": "Assistant Professor In Artificial Intelligence",
+"field": "Computer science & AI",
+"type": "Not stated",
+"detail": ". Location: London",
+"url": "https://www.jobs.ac.uk/job/DUA935/assistant-professor-in-artificial-intelligence",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-22"
+},
+{
+"deadline": "2027-01-10",
 "country": "Norway",
 "institution": "Norges Handelshøyskole (NHH)",
 "title": "Assistant Professor in Natural Language Processing and Communication",
@@ -905,20 +919,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-21.",
 "feed": "Swedish university vacancy feeds",
 "seen": "2026-12-21"
-},
-{
-"deadline": "2027-01-11",
-"country": "United Kingdom",
-"institution": "City University of London",
-"title": "Lecturer in Economics",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Department of Economics",
-"url": "https://econjobmarket.org/positions/13113",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-15.",
-"feed": "EconJobMarket",
-"seen": "2026-12-16"
 },
 {
 "deadline": "2027-01-12",
@@ -1031,20 +1031,6 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
 "seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-15",
-"country": "United Kingdom",
-"institution": "Xi'an Jiaotong - Liverpool University",
-"title": "Faculty Position in Finance – Research Track (Open Rank)",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Department of Finance. Location: Suzhou",
-"url": "https://www.jobs.ac.uk/job/DUA605/faculty-position-in-finance-research-track-open-rank",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-20"
 },
 {
 "deadline": "2027-01-15",
@@ -1241,6 +1227,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-20",
+"country": "United Kingdom",
+"institution": "City University of London",
+"title": "Lecturer in Economics",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Department of Economics",
+"url": "https://econjobmarket.org/positions/13113",
+"source": "EconJobMarket",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15.",
+"feed": "EconJobMarket",
+"seen": "2026-12-16"
 },
 {
 "deadline": "2027-01-21",
@@ -1636,6 +1636,20 @@
 },
 {
 "deadline": "2027-01-29",
+"country": "United Kingdom",
+"institution": "University of Cambridge",
+"title": "Assistant Professor in Classics (Ancient History)",
+"field": "Arts & humanities",
+"type": "Not stated",
+"detail": "Faculty of Classics. Location: Cambridge",
+"url": "https://www.jobs.ac.uk/job/DUB000/assistant-professor-in-classics-ancient-history",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-22"
+},
+{
+"deadline": "2027-01-29",
 "country": "Not stated",
 "institution": "University of California Riverside",
 "title": "Assistant Professor in Soil Science",
@@ -1661,6 +1675,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-30. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-29",
+"country": "United Kingdom",
+"institution": "University of Cambridge",
+"title": "University Assistant Professor/Associate Professor",
+"field": "Physics & astronomy",
+"type": "Not stated",
+"detail": "Institute of Astronomy. Location: Cambridge",
+"url": "https://www.jobs.ac.uk/job/DUB020/university-assistant-professor-associate-professor",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-22"
 },
 {
 "deadline": "2027-01-30",
@@ -1801,20 +1829,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-04.",
 "feed": "EconJobMarket",
 "seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-31",
-"country": "United Kingdom",
-"institution": "Xi'an Jiaotong - Liverpool University",
-"title": "Faculty Position in Information Systems – Practice Track (Open Rank)",
-"field": "Computer science & AI",
-"type": "Not stated",
-"detail": "International Business School Suzhou (IBSS). Location: Suzhou",
-"url": "https://www.jobs.ac.uk/job/DUA516/faculty-position-in-information-systems-practice-track-open-rank",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-19"
 },
 {
 "deadline": "2027-01-31",
@@ -2728,48 +2742,6 @@
 },
 {
 "deadline": "2027-02-16",
-"country": "United Kingdom",
-"institution": "University of Macau",
-"title": "Associate/Assistant Professor in Business Intelligence",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Department of Financial Technology and Business Intelligence (FTB). Location: Macao, Hybrid",
-"url": "https://www.jobs.ac.uk/job/DUA442/associate-assistant-professor-in-business-intelligence",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-19"
-},
-{
-"deadline": "2027-02-16",
-"country": "United Kingdom",
-"institution": "University of Macau",
-"title": "Full/Associate/Assistant Professor in Financial Technology",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Department of Financial Technology and Business Intelligence (FTB). Location: Macao",
-"url": "https://www.jobs.ac.uk/job/DUA448/full-associate-assistant-professor-in-financial-technology",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-19"
-},
-{
-"deadline": "2027-02-16",
-"country": "United Kingdom",
-"institution": "University of Macau",
-"title": "Full/Associate/Assistant Professor in Quantitative Biology (Quantitative Pharmacology and Pharmacometrics)",
-"field": "Life sciences",
-"type": "Not stated",
-"detail": "Department of Biological Sciences. Location: Macao",
-"url": "https://www.jobs.ac.uk/job/DUA434/full-associate-assistant-professor-in-quantitative-biology-quantitative-pharmacology-and-pharmacometrics",
-"source": "jobs.ac.uk",
-"note": "Collected automatically, not checked by hand.",
-"feed": "jobs.ac.uk",
-"seen": "2026-12-19"
-},
-{
-"deadline": "2027-02-16",
 "country": "United States",
 "institution": "New York University Arts and Science",
 "title": "Visiting Assistant Professor in International History",
@@ -2795,6 +2767,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
 "seen": "2026-12-21"
+},
+{
+"deadline": "2027-02-19",
+"country": "Not stated",
+"institution": "James Madison University",
+"title": "Assistant Professor of Dance",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor of DanceAssistant Professor of Dance",
+"url": "https://jobs.chronicle.com/job/38081685/assistant-professor-of-dance/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-21. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-22"
 },
 {
 "deadline": "2027-02-19",
@@ -2851,6 +2837,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
 "seen": "2026-12-21"
+},
+{
+"deadline": "2027-02-20",
+"country": "United States",
+"institution": "Georgia State University",
+"title": "Assistant Professor of Dental Hygiene",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Position Details Position Information Posting Number F00589P Classification Title Assistant Professor Position Title Assistant Professor of",
+"url": "https://jobs.chronicle.com/job/38076119/assistant-professor-of-dental-hygiene/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-09-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-22"
 },
 {
 "deadline": "2027-02-28",
@@ -3639,6 +3639,20 @@
 {
 "deadline": "See advert",
 "country": "United States",
+"institution": "Columbia University Irving Medical Center - Dept. of Medicine",
+"title": "Assistant Professor of Medicine at the CUMC – Pulmonary/Allergy/Critical Care",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "New York-Presbyterian Westchester seeks a fellowship-trained, BC/BE Attending Physician in Critical Care Medicine ...",
+"url": "https://jobs.sciencecareers.org/job/681687/assistant-professor-of-medicine-at-the-cumc-pulmonary-allergy-critical-care-/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-21.",
+"feed": "Science Careers",
+"seen": "2026-12-22"
+},
+{
+"deadline": "See advert",
+"country": "United States",
 "institution": "SDSU",
 "title": "Assistant Professor of Organic or Inorganic Chemistry",
 "field": "Chemistry",
@@ -3708,20 +3722,6 @@
 },
 {
 "deadline": "See advert",
-"country": "Not stated",
-"institution": "Duke University",
-"title": "Assistant Professor position in Cellular and Molecular Systems",
-"field": "Life sciences",
-"type": "Not stated",
-"detail": "Assistant Professor position in Cellular and Molecular Systems The Department of Biology at Duke University in Durham, NC, invites applications for",
-"url": "https://jobs.sciencecareers.org/job/680895/assistant-professor-position-in-cellular-and-molecular-systems/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-23.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
 "country": "United States",
 "institution": "ETSU - Health Sciences",
 "title": "Assistant Professor – Anatomy and Physiology – 206260",
@@ -3751,6 +3751,20 @@
 {
 "deadline": "See advert",
 "country": "United States",
+"institution": "UC Berkeley School of Optometry",
+"title": "Assistant Professor – Visual Neuroscience and Neural Mechanisms",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Assistant Professor in Vision Research with strong interests in any area that pertains to visual neuroscience and neural mechanisms.",
+"url": "https://jobs.sciencecareers.org/job/681674/assistant-professor-visual-neuroscience-and-neural-mechanisms/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-18.",
+"feed": "Science Careers",
+"seen": "2026-12-22"
+},
+{
+"deadline": "See advert",
+"country": "United States",
 "institution": "Florida State University, Department of Earth, Ocean and Atmospheric Science",
 "title": "Assistant Professor, 9 Month Salaried (Chemical Oceanography/Aquatic Chemistry)",
 "field": "Chemistry",
@@ -3759,20 +3773,6 @@
 "url": "https://jobs.sciencecareers.org/job/680384/assistant-professor-9-month-salaried-chemical-oceanography-aquatic-chemistry-/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-09-25.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "University of Maryland College Park",
-"title": "Assistant Professor, Associate Professor in Computational Neuroscience",
-"field": "Computer science & AI",
-"type": "Not stated",
-"detail": "The Department of Biology at the University of Maryland, College Park (UMD), invites applications from individuals using computational approaches t...",
-"url": "https://jobs.sciencecareers.org/job/680878/assistant-professor-associate-professor-in-computational-neuroscience-/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-22.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -4058,6 +4058,20 @@
 },
 {
 "deadline": "See advert",
+"country": "United States",
+"institution": "Cincinnati Children's",
+"title": "Cancer and Blood Diseases Institute - Brain Tumor Research - Faculty - JR225336",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "The Cancer & Blood Diseases Institute, Cincinnati Children’s, invites applications for a faculty position in Brain Tumor research or CNS malignancies.",
+"url": "https://jobs.sciencecareers.org/job/681684/cancer-and-blood-diseases-institute-brain-tumor-research-faculty-jr225336/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-21.",
+"feed": "Science Careers",
+"seen": "2026-12-22"
+},
+{
+"deadline": "See advert",
 "country": "Hong Kong",
 "institution": "City University of Hong Kong",
 "title": "Chair Professor/Professor/Associate Professor/Assistant Professor",
@@ -4240,6 +4254,20 @@
 },
 {
 "deadline": "See advert",
+"country": "United States",
+"institution": "Cincinnati Children's",
+"title": "Faculty Positions in the Advanced Leukemia Therapies and Research Center - JR152492",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Cincinnati Children's invites applications for tenure-track faculty positions within the Cancer and Blood Diseases Institute.",
+"url": "https://jobs.sciencecareers.org/job/681686/faculty-positions-in-the-advanced-leukemia-therapies-and-research-center-jr152492/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-21.",
+"feed": "Science Careers",
+"seen": "2026-12-22"
+},
+{
+"deadline": "See advert",
 "country": "China",
 "institution": "ShanghaiTech University",
 "title": "Faculty Positions(Life Science and Technology) in ShanghaiTech University",
@@ -4405,6 +4433,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-17.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
+},
+{
+"deadline": "See advert",
+"country": "United States",
+"institution": "Cincinnati Children's",
+"title": "Oncology, Cancer & Blood Diseases Institute - Cell & Immune Therapy – Physician-Scientist - JR214185",
+"field": "Physics & astronomy",
+"type": "Not stated",
+"detail": "The Cancer & Blood Diseases Institute at Cincinnati Children’s invites applications for a faculty position in Cellular & Immune Therapy.",
+"url": "https://jobs.sciencecareers.org/job/681685/oncology-cancer-and-blood-diseases-institute-cell-and-immune-therapy-physician-scientist-jr214185/",
+"source": "Science Careers",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-21.",
+"feed": "Science Careers",
+"seen": "2026-12-22"
 },
 {
 "deadline": "See advert",
@@ -4759,20 +4801,6 @@
 {
 "deadline": "See advert",
 "country": "United States",
-"institution": "Carnegie Mellon University",
-"title": "Tenure Track Position - Department of Biological Sciences",
-"field": "Life sciences",
-"type": "Tenure track",
-"detail": "The Carnegie Mellon University Department of Biological Sciences is recruiting an tenure-track faculty member with an expected start date of Fall 2027",
-"url": "https://jobs.sciencecareers.org/job/680893/tenure-track-position-department-of-biological-sciences/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-22.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
 "institution": "Rutgers New Jersey Medical School",
 "title": "Tenure and Tenure-Track Faculty Positions – Basic and Translational Infectious Disease Research",
 "field": "Other / not stated",
@@ -4859,9 +4887,9 @@
 "country": "United States",
 "institution": "Georgia State University",
 "title": "Tenure-Track Faculty Position in Biomedical Sciences",
-"field": "Other / not stated",
+"field": "Earth & environment",
 "type": "Tenure track",
-"detail": "Invites applications for tenure-track faculty position at the Professor levels to begin in August 2025.",
+"detail": "The Institute for Biomedical Sciences at Georgia State University invites applications for tenure-track faculty position at the Professor level.",
 "url": "https://jobs.sciencecareers.org/job/681325/tenure-track-faculty-position-in-biomedical-sciences/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-19.",
@@ -5066,20 +5094,6 @@
 }
 ],
 "funding": [
-{
-"funder": "EU – LIFE",
-"title": "European City Facility",
-"deadline": "2026-12-21",
-"type": "Cascade funding",
-"fit": "Not rated",
-"why": "LIFE-2025-CET-EUCF. European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
-"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48256791",
-"source": "EU Funding & Tenders Portal",
-"region": "eu",
-"note": "Collected automatically, not checked by hand.",
-"feed": "EU Funding & Tenders Portal",
-"seen": "2026-12-10"
-},
 {
 "funder": "EU – EURATOM",
 "title": "Euratom-Adhoc-2021-2027",
@@ -5373,6 +5387,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "EU – HORIZON",
+"title": "Financial Support under the EIC Booster Grant Scheme",
+"deadline": "2027-01-11",
+"type": "Cascade funding",
+"fit": "Not rated",
+"why": "HORIZON-EIC-2024-BOOSTER. BOOST Call for Proposals",
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46664623",
+"source": "EU Funding & Tenders Portal",
+"region": "eu",
+"note": "Collected automatically, not checked by hand. Later deadlines: 2027-02-03.",
+"feed": "EU Funding & Tenders Portal",
+"seen": "2026-12-22"
 },
 {
 "funder": "EU – ERC",
@@ -9226,20 +9254,6 @@
 },
 {
 "funder": "EU – HORIZON",
-"title": "End-to-end AI-native Smart Networks and Services",
-"deadline": "2027-04-15",
-"type": "HORIZON JU Research and Innovation Actions",
-"fit": "Not rated",
-"why": "HORIZON-JU-SNS-2027-STREAM-B-08. HORIZON-JU-SNS-2027",
-"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-08",
-"source": "EU Funding & Tenders Portal",
-"region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2027-01-14.",
-"feed": "EU Funding & Tenders Portal",
-"seen": "2026-12-18"
-},
-{
-"funder": "EU – HORIZON",
 "title": "Front End Module (FEM) for 6G – Phase 3",
 "deadline": "2027-04-15",
 "type": "HORIZON JU Innovation Actions",
@@ -11871,6 +11885,34 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Vinnova",
+"title": "Accelera FFI preparatory project - spring 2027",
+"deadline": "2027-09-28",
+"type": "Swedish innovation funding",
+"fit": "Not rated",
+"why": "Accelerate - FFI",
+"url": "https://www.vinnova.se/sok-finansiering/hitta-finansiering/",
+"source": "Vinnova open data",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-20. Diary no. 2026-04395.",
+"feed": "Vinnova",
+"seen": "2026-12-22"
+},
+{
+"funder": "Vinnova",
+"title": "Accelerera FFI system demonstrators - spring 2027",
+"deadline": "2027-09-28",
+"type": "Swedish innovation funding",
+"fit": "Not rated",
+"why": "Accelerate - FFI",
+"url": "https://www.vinnova.se/sok-finansiering/hitta-finansiering/",
+"source": "Vinnova open data",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-20. Diary no. 2026-04394.",
+"feed": "Vinnova",
+"seen": "2026-12-22"
+},
+{
 "funder": "US – National Institutes of Health",
 "title": "BRAIN Initiative Connectivity across Scales (BRAIN CONNECTS): Specialized Projects for Scalable Technologies (U01 Clinical Trial Not Allowed)",
 "deadline": "2027-10-04",
@@ -12622,7 +12664,7 @@
 "url": "https://www.vinnova.se/sok-finansiering/hitta-finansiering/",
 "source": "Vinnova open data",
 "region": "se",
-"note": "Collected automatically, not checked by hand. Opens 2026-12-22. Diary no. 2026-04407.",
+"note": "Collected automatically, not checked by hand. Diary no. 2026-04407.",
 "feed": "Vinnova",
 "seen": "2026-12-19"
 },
