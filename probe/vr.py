@@ -1,27 +1,18 @@
-import importlib.util, re, html, urllib.parse as up, collections
+import importlib.util, re, gzip, urllib.request, time
 spec = importlib.util.spec_from_file_location("c", "scripts/collect.py"); c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
-def get(u):
-    try:
-        t = c.get_page(u); print("OK", u, len(t)); return t
-    except Exception as e:
-        print("ERR", u, type(e).__name__, str(e)[:100]); return ""
+raw = urllib.request.urlopen(urllib.request.Request("https://formas.se/sitemap1.xml.gz", headers={"User-Agent": c.UA}), timeout=60).read()
+t = (gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw).decode("utf-8", "replace")
+u = re.findall(r"<loc>([^<]+)</loc>", t); print(len(u))
+calls = [x for x in u if re.search(r"/calls/20\d\d-", x)]; print(len(calls)); print("\n".join(sorted(calls, key=lambda x: re.search(r"/calls/(20\S{8})", x).group(1))[-25:]))
 sq = lambda s: re.sub(r"\s+", " ", s)
-x = get("https://www.vr.se/4.4f3e672a18df2c1c2d21dbef/12.4f3e672a18df2c1c2d21dbff.portlet?state=rss&sv.contenttype=text/xml;charset=UTF-8")
-items = re.findall(r"<item>.*?</item>", x, re.S)
-print(sq(items[0])[-900:])
-f = lambda it, t: c.clean((re.search(rf"<{t}>(.*?)</{t}>", it, re.S) or [0, ""])[1], 110)
-tags = collections.Counter(re.findall(r"<([a-zA-Z]+)>", x)); print(tags)
-for it in items: print("|".join([f(it, "status"), f(it, "title"), f(it, "link")[-60:]] + [f"{t}={f(it, t)}" for t in tags if re.search("date|period|open|clos|time", t, re.I) and t != "pubDate"]))
-for u, key in [("https://www.nordforsk.org/calls", "/calls/"), ("https://www.stint.se/en/our-programmes/", "Last day"), ("https://www.stint.se/en/", "Last day"),
-               ("https://kaw.wallenberg.org/en/funding-guide/calls", "/calls/"), ("https://strategiska.se/en/call-for-proposals/", "Last date"),
-               ("https://www.nordforsk.org/calls/towards-health-equality-transdisciplinary-research-womens-health", "eadline"),
-               ("https://www.nordicinnovation.org/funding-opportunities", "eadline")]:
-    t = get(u); pos = [m.start() for m in re.finditer(key, t)]
-    print("   hits", len(pos))
-    for i in pos[2:5] if key == "/calls/" else pos[:3]: print("   ...", sq(t[max(0, i-500):i+400]))
-for u in ["https://formas.se/robots.txt", "https://formas.se/sitemapindex.xml", "https://formas.se/sitemap.xml", "https://formas.se/sitemap1.xml.gz"]:
-    t = get(u); print(t[:500])
-t = get("https://formas.se/en/start-page/apply-for-funding/all-calls/calls/2026-12-04-career-grant-for-early-career-researchers.html")
-for m in list(re.finditer(r"(?i)open(s|ing)|clos(es|ing)|deadline", t))[:12]: print("   F", sq(c.clean(t[max(0, m.start()-150):m.start()+250])))
-t = get("https://formas.se/en/start-page/apply-for-funding/all-calls.html")
-for m in re.findall(r'(https?://[^"\' ]*(?:rss|portlet|webapp|appresource|rest-api)[^"\' ]*|/(?:rest-api|appresource|webapp-files)[^"\' ]*)', t)[:15]: print("   A", m[:180])
+for x in ["https://formas.se/en/start-page/apply-for-funding/all-calls/calls/2026-12-04-career-grant-for-early-career-researchers.html"] + sorted([y for y in calls if "/en/" in y], key=lambda x: re.search(r"/calls/(20\S{8})", x).group(1))[-2:]:
+    p = c.get_page(x); m = re.search(r"<main.*?</main>", p, re.S) or re.search(r"<body.*", p, re.S)
+    print("==", x); print(c.clean(re.sub(r"<(script|style).*?</\1>", " ", m.group(0), flags=re.S))[:1800])
+for x in ["https://www.vr.se/english/applying-for-funding/calls/2026-11-11-starting-grant-within-natural-and-engineering-sciences.html",
+          "https://www.vr.se/english/applying-for-funding/calls/2026-10-19-project-grant-for-international-research-collaboration-within-antimicrobial-resistance-eup-ohamr.html",
+          "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-research-project-grant-within-humanities-and-social-sciences.html"]:
+    p = c.get_page(x); i = p.find("<h1"); print("==", x); print(sq(p[i-1200:i+900])); time.sleep(1)
+for x in ["https://kaw.wallenberg.org/en/funding-guide/calls"]:
+    p = c.get_page(x)
+    print(sq(c.clean(re.search(r"<main.*?</main>", p, re.S).group(0)))[:3000])
+    i = p.find("pretty-date__day"); print(sq(p[i-2600:i+900]))
