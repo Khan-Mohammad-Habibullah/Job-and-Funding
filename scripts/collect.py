@@ -45,7 +45,7 @@ def allowed(url):
     u = urllib.parse.urlsplit(url)
     if u.netloc not in ROBOTS:
         try:
-            text = fetch(f"{u.scheme}://{u.netloc}/robots.txt", tries=4)
+            text = fetch(f"{u.scheme}://{u.netloc}/robots.txt", tries=3, timeout=20)
         except urllib.error.HTTPError as e:
             text = "" if 400 <= e.code < 500 else None
         except Exception:
@@ -558,7 +558,7 @@ def vr():
 def formas():
     """Call pages are listed in the Formas sitemap; only those published in the last 14 months are read."""
     if not allowed("https://formas.se/sitemap1.xml.gz"):
-        raise RuntimeError("robots.txt could not be read or does not allow this page")
+        raise RuntimeError("site did not answer when asked for its robots.txt, or it does not allow this page")
     with urllib.request.urlopen(urllib.request.Request("https://formas.se/sitemap1.xml.gz", headers={"User-Agent": UA}), timeout=60) as r:
         raw = r.read()
     index = (gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw).decode("utf-8", "replace")

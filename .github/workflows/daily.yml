@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest saved results, even when runs queue up
       - name: Collect calls
         run: python3 scripts/collect.py
       - name: Save results
