@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T11:36:31Z",
+"updated": "2026-12-25T14:01:08Z",
 "sources": [
 {
 "name": "EURAXESS",
@@ -47,7 +47,7 @@
 "name": "Chronicle of Higher Education",
 "kind": "jobs",
 "ok": true,
-"count": 289,
+"count": 419,
 "error": ""
 },
 {
@@ -67,9 +67,58 @@
 {
 "name": "Forte",
 "kind": "funding",
-"ok": false,
+"ok": true,
 "count": 6,
-"error": "RuntimeError: robots.txt does not allow this page"
+"error": ""
+},
+{
+"name": "Swedish Research Council",
+"kind": "funding",
+"ok": true,
+"count": 49,
+"error": ""
+},
+{
+"name": "Formas",
+"kind": "funding",
+"ok": true,
+"count": 2,
+"error": ""
+},
+{
+"name": "NordForsk",
+"kind": "funding",
+"ok": true,
+"count": 2,
+"error": ""
+},
+{
+"name": "Nordic Innovation",
+"kind": "funding",
+"ok": true,
+"count": 4,
+"error": ""
+},
+{
+"name": "STINT",
+"kind": "funding",
+"ok": true,
+"count": 2,
+"error": ""
+},
+{
+"name": "Swedish Foundation for Strategic Research",
+"kind": "funding",
+"ok": true,
+"count": 2,
+"error": ""
+},
+{
+"name": "Knut and Alice Wallenberg Foundation",
+"kind": "funding",
+"ok": true,
+"count": 11,
+"error": ""
 },
 {
 "name": "Grants.gov (US)",
@@ -80,6 +129,20 @@
 }
 ],
 "jobs": [
+{
+"deadline": "2026-12-25",
+"country": "United States",
+"institution": "University of San Diego",
+"title": "Assistant Professor of Marital and Family Therapy",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor of Marital and Family TherapyAssistant Professor of Marital and Family Therapy",
+"url": "https://jobs.chronicle.com/job/38056307/assistant-professor-of-marital-and-family-therapy/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-26. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
 {
 "deadline": "2026-12-26",
 "country": "United States",
@@ -97,6 +160,20 @@
 {
 "deadline": "2026-12-26",
 "country": "United States",
+"institution": "Eastern Connecticut State University",
+"title": "Assistant Professor of Cell Biology (Tenure Track)",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "The ability to teach Biological Chemistry and/or Histology",
+"url": "https://jobs.chronicle.com/job/38055964/assistant-professor-of-cell-biology-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-26. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2026-12-26",
+"country": "United States",
 "institution": "Seton Hall University",
 "title": "Assistant Professor- Tenure Track - Immunology and Microbiology",
 "field": "Life sciences",
@@ -106,7 +183,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-27. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2026-12-26",
@@ -120,7 +197,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-27. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2026-12-26",
@@ -148,7 +225,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-27. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2026-12-26",
@@ -162,7 +239,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-26. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2026-12-27",
+"country": "United States",
+"institution": "The George Washington University, Department of Biological Sciences",
+"title": "Assistant Professor in Neurobiology (Tenure Track)",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "The Department of Biological Sciences at The George Washington University (GWU) invites applicants for a tenure-track faculty position in Neurobiol...",
+"url": "https://jobs.chronicle.com/job/38056817/assistant-professor-in-neurobiology-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-27. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2026-12-27",
@@ -204,7 +295,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-28. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2026-12-27",
@@ -232,7 +323,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-28. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2026-12-27",
@@ -246,7 +337,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-27. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2026-12-28",
+"country": "United States",
+"institution": "DePaul University",
+"title": "Assistant Professor (Tenure Track) - History (27-28)",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "DePaul University invites applications for an assistant professor specializing in Modern Chinese history with an expertise in International",
+"url": "https://jobs.chronicle.com/job/38057495/assistant-professor-tenure-track-history-27-28-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2026-12-28",
@@ -260,7 +365,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-29. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2026-12-28",
@@ -275,6 +380,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-10-29. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2026-12-28",
+"country": "Not stated",
+"institution": "Lebanon Valley College",
+"title": "Assistant Professor of Composition and Music Theory",
+"field": "Arts & humanities",
+"type": "Not stated",
+"detail": "Assistant Professor of Composition and Music TheoryAssistant Professor of Composition and Music Theory",
+"url": "https://jobs.chronicle.com/job/38057692/assistant-professor-of-composition-and-music-theory/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2026-12-28",
@@ -302,7 +421,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-29. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2026-12-28",
@@ -333,6 +452,20 @@
 "seen": "2026-12-10"
 },
 {
+"deadline": "2026-12-28",
+"country": "United States",
+"institution": "California State University, Sacramento",
+"title": "Tenured/Tenure Track Faculty - Ed.D Director",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Tenured/Tenure Track Faculty - Ed.D DirectorTenured/Tenure Track Faculty - Ed.D Director",
+"url": "https://jobs.chronicle.com/job/38057672/tenured-tenure-track-faculty-ed-d-director/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
 "deadline": "2026-12-29",
 "country": "Not stated",
 "institution": "East Carolina University",
@@ -358,7 +491,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-29. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2026-12-29",
@@ -372,7 +505,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-16"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2026-12-29",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Pediatric Surgeon - Assistant Professor",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Pediatric Surgeon - Assistant Professor Details Pediatric Surgeon – Assistant Professor The Division of Pediatric Surgery at the University",
+"url": "https://jobs.chronicle.com/job/38058673/pediatric-surgeon-assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2026-12-29",
@@ -386,7 +533,49 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2026-12-30",
+"country": "United States",
+"institution": "Lewis & Clark College",
+"title": "Assistant Professor of Art Therapy (tenure track",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Lewis & Clark Graduate School of Education and Counseling At Lewis & Clark Graduate School of Education and Counseling, our mission-driven programs...",
+"url": "https://jobs.chronicle.com/job/38058414/assistant-professor-of-art-therapy-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2026-12-30",
+"country": "United States",
+"institution": "University of Montevallo",
+"title": "Assistant Professor of History - Tenure Track",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "The Dept. of Behavioral and Social Sciences at the University of Montevallo invites applications for a full-time tenure-track Asst Professor, History.",
+"url": "https://jobs.chronicle.com/job/38058656/assistant-professor-of-history-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-31. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2026-12-30",
+"country": "United States",
+"institution": "University of Montevallo",
+"title": "Assistant Professor of Psychology - Tenure Track",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "The University of Montevallo invites applications for a full-time tenure-track Assistant Professor of Psychology, beginning Fall 2027.",
+"url": "https://jobs.chronicle.com/job/38058657/assistant-professor-of-psychology-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-31. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2026-12-30",
@@ -400,7 +589,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2026-12-30",
@@ -600,6 +789,34 @@
 },
 {
 "deadline": "2027-01-01",
+"country": "United States",
+"institution": "Suffolk University",
+"title": "Assistant Professor (Tenure Track), Undergraduate Law",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "Location: Boston, MA | Boston, MA Position Type: Full time | Full time The Department of Political Science & Legal Studies in the College of Arts",
+"url": "https://jobs.chronicle.com/job/38058801/assistant-professor-tenure-track-undergraduate-law/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-01",
+"country": "United States",
+"institution": "University of Hawaii",
+"title": "Assistant Professor in AI Computing",
+"field": "Computer science & AI",
+"type": "Not stated",
+"detail": "Assistant Professor in AI Computing Information and Computer Sciences Department, University of Hawaii Manoa The position is a permanent,",
+"url": "https://jobs.chronicle.com/job/38059251/assistant-professor-in-ai-computing/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-01",
 "country": "Not stated",
 "institution": "Mercer University",
 "title": "Assistant Professor of Physics",
@@ -652,7 +869,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-02",
+"country": "United States",
+"institution": "Kenyon College",
+"title": "Assistant Professor in Photography, tenure track",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Kenyon welcomes applications for a full-time tenure-track Assistant Professor of Photography in the Studio Art Department beginning July 2027.",
+"url": "https://jobs.chronicle.com/job/38058924/assistant-professor-in-photography-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-02",
@@ -666,7 +897,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-02",
@@ -694,7 +925,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-20"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-02",
+"country": "United States",
+"institution": "California State University, Fullerton",
+"title": "Assistant Professor of Public Relations",
+"field": "Social sciences",
+"type": "Not stated",
+"detail": "Assistant Professor of Public Relations Department of Communications College of Communications Assistant Professor of Public RelationsFall 2027",
+"url": "https://jobs.chronicle.com/job/38060041/assistant-professor-of-public-relations/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-02",
@@ -708,7 +953,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-02",
@@ -722,7 +967,35 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-03",
+"country": "United States",
+"institution": "Montana State University Billings",
+"title": "Assistant Professor of Communication",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "The Tenure-Track Assistant Professor of Communication is a full-time position responsible for teaching undergraduate and master’s...",
+"url": "https://jobs.chronicle.com/job/38059878/assistant-professor-of-communication/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-03",
+"country": "United States",
+"institution": "Eastern Kentucky University",
+"title": "Assistant Professor of Finance and Economics",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Assistant Professor of Finance and Economics Eastern Kentucky University Title: Assistant Professor of Finance and Economics Position Type:",
+"url": "https://jobs.chronicle.com/job/38060517/assistant-professor-of-finance-and-economics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-03",
@@ -764,7 +1037,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-04",
@@ -782,6 +1055,20 @@
 },
 {
 "deadline": "2027-01-04",
+"country": "United States",
+"institution": "Arcadia University",
+"title": "Assistant Professor in Psychology, Tenure Track, Fall 2027",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "Job Description: The Psychology Department at Arcadia University is inviting applications for a full-time, tenure-track Assistant Professor to begi...",
+"url": "https://jobs.chronicle.com/job/38060489/assistant-professor-in-psychology-tenure-track-fall-2027/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-04",
 "country": "Sweden",
 "institution": "Karolinska Institutet",
 "title": "Biträdande lektor i barn- och ungdomspsykologi med inriktning mot funktionsforskning vid autism och adhd",
@@ -793,6 +1080,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-14.",
 "feed": "Swedish university vacancy feeds",
 "seen": "2026-12-14"
+},
+{
+"deadline": "2027-01-04",
+"country": "United States",
+"institution": "University of Illinois Chicago (UIC)",
+"title": "Open Rank Tenure Track Faculty (Assistant/Associate/Full Professor)",
+"field": "Earth & environment",
+"type": "Tenure track",
+"detail": "The University of Illinois Chicago is a vibrant and leading public R1 institution in the heart of Chicago. The Division of Environmental and Occupa...",
+"url": "https://jobs.chronicle.com/job/38060551/open-rank-tenure-track-faculty-assistant-associate-full-professor-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-05",
@@ -807,6 +1108,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-05. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-05",
+"country": "United States",
+"institution": "University of New Mexico",
+"title": "Assistant Professor of Jazz Studies, Full-time, Tenure-track",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "The University of New Mexico is seeking a tenure track Assistant Professor of Jazz Studies.",
+"url": "https://jobs.chronicle.com/job/38061097/assistant-professor-of-jazz-studies-full-time-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-05. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-05",
@@ -876,7 +1191,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-06. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-06",
@@ -918,7 +1233,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-09. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-09",
@@ -965,6 +1280,20 @@
 {
 "deadline": "2027-01-09",
 "country": "United States",
+"institution": "University of Texas at Austin",
+"title": "Assistant Professor, tenure-track",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "Assistant Professor, tenure-track College/School/Unit: College of Natural Sciences Department: Department of Molecular Biosciences Posted: Sep",
+"url": "https://jobs.chronicle.com/job/38064317/assistant-professor-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-09",
+"country": "United States",
 "institution": "Grossmont/Cuyamaca Community College District",
 "title": "Counselor - Retention, Tenure Track",
 "field": "Other / not stated",
@@ -974,7 +1303,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-09",
@@ -988,7 +1317,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-10",
@@ -1062,6 +1391,20 @@
 },
 {
 "deadline": "2027-01-11",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Assistant Professor (Clinical), Associate Professor (Clinical), Professor (Clinical) - Pediatric",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor (Clinical), Associate Professor (Clinical), Professor (Clinical) - Pediatric Rehabilitation Physician - DOQ Details The",
+"url": "https://jobs.chronicle.com/job/38065122/assistant-professor-clinical-associate-professor-clinical-professor-clinical-pediatric/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-12. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-11",
 "country": "Not stated",
 "institution": "Lamar University",
 "title": "Assistant Professor, Physiology",
@@ -1087,6 +1430,34 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-21.",
 "feed": "Swedish university vacancy feeds",
 "seen": "2026-12-21"
+},
+{
+"deadline": "2027-01-11",
+"country": "Lebanon",
+"institution": "Lebanese American University",
+"title": "​Full-Time Faculty Position in Architecture (Tenure Track)",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Lebanese American University School of Architecture & Design Department of Architecture & Interior Design Beirut & Byblos Campuses The School of ...",
+"url": "https://jobs.chronicle.com/job/38064558/-full-time-faculty-position-in-architecture-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-11. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-12",
+"country": "United States",
+"institution": "University of West Florida",
+"title": "AI Assistant Professor - 129550",
+"field": "Computer science & AI",
+"type": "Not stated",
+"detail": "Assistant Professor, Department of Intelligent Systems and Robotics AI Assistant Professor - 129550 The University of West Florida, located in Pens...",
+"url": "https://jobs.chronicle.com/job/38065337/ai-assistant-professor-129550/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-12. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-12",
@@ -1131,6 +1502,34 @@
 "seen": "2026-12-10"
 },
 {
+"deadline": "2027-01-12",
+"country": "United States",
+"institution": "Adelphi University",
+"title": "Assistant Professor or Clinical Assistant Professor (Psych Mental Health NP)",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Assistant Professor (Tenure Track) or Clinical Assistant Professor (Psych Mental Health NP) Department of Graduate Studies in Nursing",
+"url": "https://jobs.chronicle.com/job/38065844/assistant-professor-or-clinical-assistant-professor-psych-mental-health-np-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-13. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-13",
+"country": "United States",
+"institution": "Oregon Health & Science University",
+"title": "Assistant Professor - Tenure Track - Behavioral Neuroscience",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "The Department of Behavioral Neuroscience at Oregon Health & Science University invites applications for a tenure-track Assistant Professor position.",
+"url": "https://jobs.chronicle.com/job/38065928/assistant-professor-tenure-track-behavioral-neuroscience/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-13. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
 "deadline": "2027-01-13",
 "country": "Sweden",
 "institution": "Lund University",
@@ -1143,6 +1542,34 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-18.",
 "feed": "Swedish university vacancy feeds",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-13",
+"country": "United States",
+"institution": "Harvard Business School",
+"title": "Tenure Track Faculty Position at Harvard Business School - NOM Unit (Economics)",
+"field": "Economics & business",
+"type": "Tenure track",
+"detail": "The Negotiation, Organizations & Markets (NOM) Unit at Harvard Business School invites applications for a tenure-track faculty position",
+"url": "https://jobs.chronicle.com/job/38065778/tenure-track-faculty-position-at-harvard-business-school-nom-unit-economics-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-13. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-15",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Assistant Professor (Clinical)/ Associate Professor (Clinical)- PM",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor (Clinical)/ Associate Professor (Clinical)- PM&R Consult/Generalist Physician Details The Department of Physical Medicine",
+"url": "https://jobs.chronicle.com/job/38066182/assistant-professor-clinical-associate-professor-clinical-pm/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-15",
@@ -1170,7 +1597,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-20"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-15",
@@ -1184,7 +1611,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-20"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-15",
@@ -1212,7 +1639,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-15",
@@ -1226,7 +1653,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-15",
@@ -1240,7 +1667,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-15. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-15",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Instructor, Assistant Professor, Associate Professor or Professor (DOQ)",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Instructor, Assistant Professor, Associate Professor or Professor (DOQ) Details The Department of Dermatology at the University of Utah",
+"url": "https://jobs.chronicle.com/job/38066269/instructor-assistant-professor-associate-professor-or-professor-doq-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-15",
@@ -1254,7 +1695,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-15",
@@ -1268,7 +1709,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-15",
@@ -1282,7 +1723,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-15",
@@ -1329,6 +1770,20 @@
 {
 "deadline": "2027-01-16",
 "country": "United States",
+"institution": "University of Texas - Rio Grande Valley",
+"title": "Academic Biochemist (Assistant Professor)",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Academic Biochemist (Assistant Professor) Job Class Code: 10005 FLSA: Exempt Posting Number: FRGV1982 Location: Edinburg, Texas",
+"url": "https://jobs.chronicle.com/job/38067789/academic-biochemist-assistant-professor-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-16",
+"country": "United States",
 "institution": "University of Pennsylvania",
 "title": "Assistant Professor - Tenure Track, Neonatology",
 "field": "Other / not stated",
@@ -1338,7 +1793,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-17. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-16",
@@ -1371,6 +1826,20 @@
 {
 "deadline": "2027-01-16",
 "country": "United States",
+"institution": "California State University, Chico",
+"title": "Assistant Professor of Management",
+"field": "Economics & business",
+"type": "Tenure track",
+"detail": "Tenure-Track Assistant Professor of Management in the College of Business starting Fall 2027",
+"url": "https://jobs.chronicle.com/job/38066650/assistant-professor-of-management/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-16",
+"country": "United States",
 "institution": "University of Pennsylvania",
 "title": "Assistant Professor, CE or Tenure Track, Division of GI, Hepatology and Nutrition",
 "field": "Other / not stated",
@@ -1380,7 +1849,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-17. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-16",
@@ -1394,7 +1863,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-17. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-16",
@@ -1408,7 +1877,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-17. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-16",
@@ -1422,7 +1891,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-17. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-16",
@@ -1436,7 +1905,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-17. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-16",
@@ -1464,7 +1933,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-18. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-18",
@@ -1511,6 +1980,20 @@
 {
 "deadline": "2027-01-18",
 "country": "United States",
+"institution": "University of Massachusetts Lowell",
+"title": "Tenure Track Assistant or Associate Professor - Radiochemistry",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "The Kennedy College of Sciences at the University of Massachusetts Lowell invites applications for a tenure-track faculty position in radiochemistr...",
+"url": "https://jobs.chronicle.com/job/38067986/tenure-track-assistant-or-associate-professor-radiochemistry/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-18. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-18",
+"country": "United States",
 "institution": "Cal Poly Humboldt",
 "title": "Tenure Track Faculty - Department of Art Film (Ceramics and Sculpture)",
 "field": "Arts & humanities",
@@ -1520,7 +2003,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-19. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-18",
@@ -1534,7 +2017,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-19. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-16"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-18",
@@ -1548,7 +2031,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-19. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-11"
 },
 {
 "deadline": "2027-01-19",
@@ -1590,7 +2073,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-20. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-19",
@@ -1604,7 +2087,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-20. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-20",
@@ -1665,6 +2148,20 @@
 {
 "deadline": "2027-01-22",
 "country": "United States",
+"institution": "University at Buffalo",
+"title": "Assistant Professor in Pediatric Speech Production",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor in Pediatric Speech Production Position Information Position Title: Assistant Professor in Pediatric Speech Production",
+"url": "https://jobs.chronicle.com/job/38070349/assistant-professor-in-pediatric-speech-production/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-22",
+"country": "United States",
 "institution": "University of Alaska Southeast",
 "title": "Assistant Professor of Biology",
 "field": "Life sciences",
@@ -1702,7 +2199,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-22",
@@ -1748,6 +2245,20 @@
 },
 {
 "deadline": "2027-01-22",
+"country": "United States",
+"institution": "University at Buffalo",
+"title": "Assistant Teaching Professor, Economics (Non-Tenure-Track)",
+"field": "Economics & business",
+"type": "Tenure track",
+"detail": "Assistant Teaching Professor, Economics (Non-Tenure-Track) Position Information Position Title: Assistant Teaching Professor, Economics",
+"url": "https://jobs.chronicle.com/job/38070282/assistant-teaching-professor-economics-non-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-22",
 "country": "Poland",
 "institution": "Opole University of Technology",
 "title": "Assistant professor (WB47)",
@@ -1763,6 +2274,20 @@
 {
 "deadline": "2027-01-22",
 "country": "United States",
+"institution": "University at Buffalo",
+"title": "Clinical Assistant Professor; Pediatric Surgery",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Clinical Assistant Professor; Pediatric Surgery Position Information Position Title: Clinical Assistant Professor; Pediatric Surgery",
+"url": "https://jobs.chronicle.com/job/38070304/clinical-assistant-professor-pediatric-surgery/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-22",
+"country": "United States",
 "institution": "University of Pennsylvania",
 "title": "Informatics - Associate Professor, Tenure Track",
 "field": "Computer science & AI",
@@ -1772,7 +2297,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-22",
@@ -1786,7 +2311,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-22",
@@ -1814,7 +2339,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-22",
@@ -1828,7 +2353,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-22",
@@ -1842,7 +2367,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-23",
@@ -1856,7 +2381,35 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-23",
+"country": "United States",
+"institution": "Rutgers School of Engineering",
+"title": "Assistant Professor Tenure Track AY-Chemical and Biochemical Engineering",
+"field": "Engineering",
+"type": "Tenure track",
+"detail": "Tenured-track/tenured faculty positions at all ranks.",
+"url": "https://jobs.chronicle.com/job/38070132/assistant-professor-tenure-track-ay-chemical-and-biochemical-engineering/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-23",
+"country": "United States",
+"institution": "Rutgers School of Engineering",
+"title": "Assistant Professor Tenure Track AY-Industrial and Systems Engineering",
+"field": "Engineering",
+"type": "Tenure track",
+"detail": "The Department of Industrial and Systems Engineering invites applications for a tenure-track position at the level of Assistant Professor. However,...",
+"url": "https://jobs.chronicle.com/job/38069888/assistant-professor-tenure-track-ay-industrial-and-systems-engineering/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-23",
@@ -1884,7 +2437,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-24. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-16"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-23",
@@ -1901,6 +2454,34 @@
 "seen": "2026-12-10"
 },
 {
+"deadline": "2027-01-23",
+"country": "United States",
+"institution": "Peabody College of Education and Human Development",
+"title": "Open Rank Positions (tenure and tenure track) spanning Quantitative Methods & Data Analytics",
+"field": "Computer science & AI",
+"type": "Tenure track",
+"detail": "Seeking applicants for 2 open rank (tenure or tenure-track) joint appointment faculty positions in Generative AI (GenAI) Psychometrics.",
+"url": "https://jobs.chronicle.com/job/38070007/open-rank-positions-tenure-and-tenure-track-spanning-quantitative-methods-and-data-analytics-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-24"
+},
+{
+"deadline": "2027-01-23",
+"country": "United States",
+"institution": "UCR Sociology Department",
+"title": "Tenure Track Assistant or Associate Professor of Sociology",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "Dept of Sociology at UCR invites applications for two tenure-track positions: Assistant Professor and Assistant Professor or early Associate Professor",
+"url": "https://jobs.chronicle.com/job/38068803/tenure-track-assistant-or-associate-professor-of-sociology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
 "deadline": "2027-01-24",
 "country": "United States",
 "institution": "Savannah State University",
@@ -1912,7 +2493,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-25. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-24",
@@ -1931,6 +2512,34 @@
 {
 "deadline": "2027-01-24",
 "country": "United States",
+"institution": "University of California Davis",
+"title": "Assistant Professor of Soil-Plant-Water Interactions",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor of Soil-Plant-Water InteractionsAssistant Professor of Soil-Plant-Water Interactions",
+"url": "https://jobs.chronicle.com/job/38071162/assistant-professor-of-soil-plant-water-interactions/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-25. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-24",
+"country": "United States",
+"institution": "University of Rhode Island",
+"title": "Assistant Professor, Nursing",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor, Nursing Job Description Summary, Duties and Responsibilities, Required Qualifications and Preferred Qualifications The",
+"url": "https://jobs.chronicle.com/job/38070929/assistant-professor-nursing/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-25. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-24",
+"country": "United States",
 "institution": "University of Pennsylvania",
 "title": "Assistant Professor, Tenure Track, Pediatric Nephrology",
 "field": "Medicine & health",
@@ -1940,7 +2549,35 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-25. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-24",
+"country": "United States",
+"institution": "University of Massachusetts Lowell",
+"title": "Open Rank Tenure Track Faculty Position - Nuclear Engineering",
+"field": "Engineering",
+"type": "Tenure track",
+"detail": "The University of Massachusetts Lowell (UMass Lowell) invites applications for a full-time, open-rank, tenure-track/tenured faculty position in Nuc...",
+"url": "https://jobs.chronicle.com/job/38070600/open-rank-tenure-track-faculty-position-nuclear-engineering/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-24. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-24",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Orthopaedic Musculoskeletal Oncology Surgeon - Tenure track/Rank dependent on qualifications",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Orthopaedic Musculoskeletal Oncology Surgeon - Tenure track/Rank dependent on qualifications Details The University of Utah School of Medicine",
+"url": "https://jobs.chronicle.com/job/38070925/orthopaedic-musculoskeletal-oncology-surgeon-tenure-track-rank-dependent-on-qualifications/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-25. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-25",
@@ -2010,7 +2647,35 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-29. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-20"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-28",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Chief of Pediatric Orthopaedics and Orthopaedic Surgeon - Tenure track/Rank dependent on",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Chief of Pediatric Orthopaedics and Orthopaedic Surgeon - Tenure track/Rank dependent on qualifications Details The Department of Orthopaedics",
+"url": "https://jobs.chronicle.com/job/38071644/chief-of-pediatric-orthopaedics-and-orthopaedic-surgeon-tenure-track-rank-dependent-on/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-29",
+"country": "United States",
+"institution": "The Citadel",
+"title": "Assistant Professor - Civil Engineering",
+"field": "Engineering",
+"type": "Tenure track",
+"detail": "Assistant Professor - Civil Engineering Tenure-Track Assistant Professor Position in Civil and Construction Engineering The Citadel, The",
+"url": "https://jobs.chronicle.com/job/38071827/assistant-professor-civil-engineering/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-30. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-29",
@@ -2038,7 +2703,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-30. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-29",
+"country": "United States",
+"institution": "Texas A&M University",
+"title": "Assistant Professor of Criminal Justice",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor of Criminal Justice Job Title Assistant Professor of Criminal Justice Agency Texas A&M International University",
+"url": "https://jobs.chronicle.com/job/38071788/assistant-professor-of-criminal-justice/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-30. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-29",
@@ -2055,6 +2734,34 @@
 "seen": "2026-12-10"
 },
 {
+"deadline": "2027-01-29",
+"country": "United States",
+"institution": "University at Buffalo",
+"title": "Assistant Teaching Professor, Classics (non-tenure-track)",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Assistant Teaching Professor, Classics (non-tenure-track) Position Information Position Title: Assistant Teaching Professor, Classics",
+"url": "https://jobs.chronicle.com/job/38071922/assistant-teaching-professor-classics-non-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-30. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-29",
+"country": "Not stated",
+"institution": "Lebanon Valley College",
+"title": "Clinical Assistant Professor of Clinical Mental Health Counseling",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Clinical Assistant Professor of Clinical Mental Health CounselingClinical Assistant Professor of Clinical Mental Health Counseling",
+"url": "https://jobs.chronicle.com/job/38071687/clinical-assistant-professor-of-clinical-mental-health-counseling/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-30. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
 "deadline": "2027-01-30",
 "country": "United States",
 "institution": "University of Utah",
@@ -2066,7 +2773,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-01. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-16"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-30",
@@ -2108,7 +2815,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-01. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-30",
@@ -2122,7 +2829,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-01. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-31",
@@ -2248,7 +2955,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-02. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-31",
@@ -2276,7 +2983,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-02. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-01-31",
@@ -2346,7 +3053,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-03. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-01",
@@ -2379,6 +3086,20 @@
 {
 "deadline": "2027-02-01",
 "country": "United States",
+"institution": "University of Memphis",
+"title": "Assistant Professor of Costume Design",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Tenure-track Assistant Professor of Costume Design beginning Fall 2027.",
+"url": "https://jobs.chronicle.com/job/38075050/assistant-professor-of-costume-design/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-08. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-01",
+"country": "United States",
 "institution": "Drexel University",
 "title": "Assistant Professor of Fashion Design – Advanced Apparel Design (Tenure Track Faculty)",
 "field": "Arts & humanities",
@@ -2388,7 +3109,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-02. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-01",
@@ -2406,6 +3127,34 @@
 },
 {
 "deadline": "2027-02-01",
+"country": "Not stated",
+"institution": "Rochester Institute of Technology",
+"title": "Assistant Professor, Statistics and Machine Learning",
+"field": "Computer science & AI",
+"type": "Not stated",
+"detail": "Assistant Professor, Statistics and Machine LearningAssistant Professor, Statistics and Machine Learning",
+"url": "https://jobs.chronicle.com/job/38073130/assistant-professor-statistics-and-machine-learning/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-03. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-01",
+"country": "United States",
+"institution": "University at Buffalo",
+"title": "Clinical Assistant Professor, Periodontics and Endodontics",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Clinical Assistant Professor, Periodontics and Endodontics Position Information Position Title: Clinical Assistant Professor, Periodontics and",
+"url": "https://jobs.chronicle.com/job/38073389/clinical-assistant-professor-periodontics-and-endodontics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-03. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-01",
 "country": "United States",
 "institution": "Texas A&M University",
 "title": "Instructional Assistant Professor of Geology",
@@ -2417,6 +3166,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-03. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-02",
+"country": "United States",
+"institution": "Eastern Kentucky University",
+"title": "Assistant Professor, Air Traffic Management",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Assistant Professor, Air Traffic Management Eastern Kentucky University Title: Assistant Professor, Air Traffic Management Position Type:",
+"url": "https://jobs.chronicle.com/job/38073870/assistant-professor-air-traffic-management/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-04. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-02",
@@ -2528,7 +3291,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-04. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-02",
@@ -2542,7 +3305,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-04. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-02",
@@ -2571,6 +3334,34 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-05",
+"country": "United States",
+"institution": "California State University, Fullerton",
+"title": "Assistant Professor of Illustration",
+"field": "Arts & humanities",
+"type": "Not stated",
+"detail": "Assistant Professor of Illustration Department of Visual Arts College of the Arts Assistant Professor Fall 2027 The Department of Visual Arts at",
+"url": "https://jobs.chronicle.com/job/38074799/assistant-professor-of-illustration/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-05",
+"country": "United States",
+"institution": "California State University, Fullerton",
+"title": "Assistant Professor of Musicology",
+"field": "Arts & humanities",
+"type": "Not stated",
+"detail": "Assistant Professor of Musicology School of Music College of the Arts Assistant Professor Fall 2027 The School of Music at California State",
+"url": "https://jobs.chronicle.com/job/38074487/assistant-professor-of-musicology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-05",
@@ -2626,7 +3417,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-06",
+"country": "United States",
+"institution": "School of Education - Educational Leadership & Cultural Foundations Dept.",
+"title": "Assistant Professor and Assistant/Associate Professor in Higher Education (Tenure Track or Tenured)",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "UNC Greensboro's School of Education's Higher Education program is seeking two tenure-track Assistant and Assistant/Associate Professors.",
+"url": "https://jobs.chronicle.com/job/38074379/assistant-professor-and-assistant-associate-professor-in-higher-education-tenure-track-or-tenured-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-06",
@@ -2640,7 +3445,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-19"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-06",
@@ -2654,7 +3459,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-08. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-06",
@@ -2668,7 +3473,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-08. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-13"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-06",
@@ -2682,7 +3487,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-08. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-06",
+"country": "United States",
+"institution": "Highland Community College",
+"title": "Psychology Instructor (Full-Time, Tenure Track)",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "Seeking Psychology Instructor for a full-time, tenure-track position beginning in the Fall 2027 semester.",
+"url": "https://jobs.chronicle.com/job/38074536/psychology-instructor-full-time-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-07",
@@ -2710,7 +3529,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-08. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-07",
@@ -2724,7 +3543,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-09. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-07",
@@ -2752,20 +3571,6 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-09. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
-},
-{
-"deadline": "2027-02-08",
-"country": "United States",
-"institution": "Mississippi State University",
-"title": "Assistant Professor",
-"field": "Other / not stated",
-"type": "Tenure track",
-"detail": "Position Function: Tenure track, 9-month Assistant or Associate Professor position in the College of Professional and Continuing Studies. The",
-"url": "https://jobs.chronicle.com/job/38063517/assistant-professor/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-06. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
 },
 {
@@ -2780,7 +3585,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-17"
+"seen": "2026-12-11"
 },
 {
 "deadline": "2027-02-08",
@@ -2822,7 +3627,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-14. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -2836,7 +3641,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-14. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -2850,7 +3655,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-13. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-20"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Southern Connecticut State University",
+"title": "Assistant Professor - Nursing",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Southern Connecticut State University seeks applicants for an Assistant Professor in the School of Nursing.",
+"url": "https://jobs.chronicle.com/job/38075539/assistant-professor-nursing/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-09. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-08",
@@ -2934,7 +3753,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-05. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-21"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -2948,7 +3767,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-18. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "University of Colorado Boulder",
+"title": "Assistant Professor of Rhetorics of Science and Technology (Tenure Track)",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Job Summary The Program for Writing and Rhetoric (PWR) at the University of Colorado Boulder seeks a tenure-track Assistant Professor of",
+"url": "https://jobs.chronicle.com/job/38068090/assistant-professor-of-rhetorics-of-science-and-technology-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-18. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -2976,7 +3809,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-24. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -2991,6 +3824,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-10-12. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Florida Gulf Coast University",
+"title": "Assistant Professor, Biology",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Assistant Professor, Biology Florida Gulf Coast University Job Summary Florida Gulf Coast University (FGCU) seeks an exceptional Assistant",
+"url": "https://jobs.chronicle.com/job/38076592/assistant-professor-biology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-08",
@@ -3018,7 +3865,35 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-20"
+"seen": "2026-12-13"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Florida Gulf Coast University",
+"title": "Assistant Professor, Genetics",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Assistant Professor, Genetics Florida Gulf Coast University Job Summary Florida Gulf Coast University (FGCU) seeks an exceptional Assistant",
+"url": "https://jobs.chronicle.com/job/38076607/assistant-professor-genetics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Florida Gulf Coast University",
+"title": "Assistant Professor, Legal Studies",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor, Legal Studies Florida Gulf Coast University Job Summary As Assistant Professor of Legal Studies, you will teach at both",
+"url": "https://jobs.chronicle.com/job/38076656/assistant-professor-legal-studies/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-08",
@@ -3046,7 +3921,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-08. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-20"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3065,6 +3940,20 @@
 {
 "deadline": "2027-02-08",
 "country": "United States",
+"institution": "Florida Gulf Coast University",
+"title": "Assistant Professor, Zoology",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Assistant Professor, Zoology Florida Gulf Coast University Job Summary Florida Gulf Coast University (FGCU) seeks an exceptional Assistant",
+"url": "https://jobs.chronicle.com/job/38076624/assistant-professor-zoology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
 "institution": "Auburn University",
 "title": "Assistant, Associate, Full Professor (Tenure Track)",
 "field": "Medicine & health",
@@ -3074,7 +3963,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-05. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3088,7 +3977,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-01. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3102,7 +3991,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-05. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3116,7 +4005,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-17. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Texas A&M University",
+"title": "Clinical Assistant Professor of Nursing",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Clinical Assistant Professor of Nursing Job Title Clinical Assistant Professor of Nursing Agency Texas A&M International University",
+"url": "https://jobs.chronicle.com/job/38076251/clinical-assistant-professor-of-nursing/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-08",
@@ -3130,7 +4033,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3144,7 +4047,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3158,7 +4061,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-03. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3172,7 +4075,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-14. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3186,7 +4089,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-09-28. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3200,7 +4103,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-07. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3214,7 +4117,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-09-29. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Indiana University of Pennsylvania",
+"title": "Pathology Tenure Track Faculty - College of Osteopathic Medicine",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Nestled in the scenic foothills of western Pennsylvania, Indiana University of Pennsylvania (IUP) offers more than a place to work—it offers a",
+"url": "https://jobs.chronicle.com/job/38075546/pathology-tenure-track-faculty-college-of-osteopathic-medicine/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-08. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3228,7 +4145,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-14. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3242,7 +4159,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-09-30. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3256,7 +4173,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-28. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3270,7 +4187,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-20. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3284,7 +4201,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-20. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3298,7 +4215,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-28. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3312,7 +4229,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-11"
 },
 {
 "deadline": "2027-02-08",
@@ -3326,7 +4243,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-09-29. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3340,7 +4257,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-11"
 },
 {
 "deadline": "2027-02-08",
@@ -3354,7 +4271,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-11"
 },
 {
 "deadline": "2027-02-08",
@@ -3368,7 +4285,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-09-29. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-08",
@@ -3382,7 +4299,35 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-11"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Tenure-Track Assistant/Associate Professor of Digital Art",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Tenure-Track Assistant/Associate Professor of Digital Art Appointment Status Tenure Track Department IU",
+"url": "https://jobs.chronicle.com/job/38075473/tenure-track-assistant-associate-professor-of-digital-art/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-09. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Tenure-Track, Assistant Professor Position in Economics",
+"field": "Economics & business",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Tenure-Track, Assistant Professor Position in Economics Appointment Status Tenure Track Department IU",
+"url": "https://jobs.chronicle.com/job/38053330/tenure-track-assistant-professor-position-in-economics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-19. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-10"
 },
 {
 "deadline": "2027-02-09",
@@ -3410,7 +4355,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-11"
 },
 {
 "deadline": "2027-02-09",
@@ -3424,7 +4369,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-12"
 },
 {
 "deadline": "2027-02-09",
@@ -3452,7 +4397,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-12"
 },
 {
 "deadline": "2027-02-09",
@@ -3466,7 +4411,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-12"
 },
 {
 "deadline": "2027-02-09",
@@ -3480,7 +4425,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-12"
 },
 {
 "deadline": "2027-02-09",
@@ -3494,7 +4439,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-12"
+},
+{
+"deadline": "2027-02-09",
+"country": "United States",
+"institution": "University of Pennsylvania",
+"title": "Professor (Tenure Track)-Department of Ophthalmology",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Professor (Tenure Track)-Department of Ophthalmology Location: Philadelphia, PA Open Date: Sep 08, 2026 Deadline: Sep 08, 2028 at 11:59 PM",
+"url": "https://jobs.chronicle.com/job/38077533/professor-tenure-track-department-of-ophthalmology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-09",
@@ -3508,7 +4467,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-11"
 },
 {
 "deadline": "2027-02-09",
@@ -3522,7 +4481,63 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-11"
+},
+{
+"deadline": "2027-02-10",
+"country": "United States",
+"institution": "Clarkson University",
+"title": "Assistant Professor in Mechanical Engineering- Tenure Track",
+"field": "Engineering",
+"type": "Tenure track",
+"detail": "Clarkson University invites applications for two tenure-track faculty positions at the Assistant Professor rank in the Department of Mechanical an...",
+"url": "https://jobs.chronicle.com/job/38076821/assistant-professor-in-mechanical-engineering-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-10",
+"country": "United States",
+"institution": "University of Southern Indiana",
+"title": "Assistant Professor of Dental Hygiene/Dental Assisting",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "10 month, tenure track Assistant Professor of Dental Hygiene/Dental Assisting",
+"url": "https://jobs.chronicle.com/job/38076945/assistant-professor-of-dental-hygiene-dental-assisting-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-11"
+},
+{
+"deadline": "2027-02-10",
+"country": "United States",
+"institution": "University of Southern Indiana",
+"title": "Assistant Professor of Occupational Therapy",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "12 month, Tenure track Assistant Professor of Occupational Therapy",
+"url": "https://jobs.chronicle.com/job/38076905/assistant-professor-of-occupational-therapy/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-10",
+"country": "United States",
+"institution": "University of South Alabama",
+"title": "Assistant Professor or Assistant Professor of Instruction in the Department of Occupational Therapy",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "The University of South Alabama (USA) invites nominations and applications for an Assistant Professor or Assistant Professor of Instruction in the ...",
+"url": "https://jobs.chronicle.com/job/38076943/assistant-professor-or-assistant-professor-of-instruction-in-the-department-of-occupational-therapy/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-10",
@@ -3536,7 +4551,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-12. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-12"
 },
 {
 "deadline": "2027-02-10",
@@ -3550,7 +4565,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-12. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-12"
+},
+{
+"deadline": "2027-02-10",
+"country": "United States",
+"institution": "University of Illinois",
+"title": "Open Rank Tenure Track Faculty Position in Poultry Nutrition and Management - Animal Sciences",
+"field": "Economics & business",
+"type": "Tenure track",
+"detail": "Open rank (Assistant, Associate, or Full Professor) Full-Time Tenure-Track Faculty Position in Poultry Nutrition and Management",
+"url": "https://jobs.chronicle.com/job/38077038/open-rank-tenure-track-faculty-position-in-poultry-nutrition-and-management-animal-sciences/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-11. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-10",
@@ -3578,7 +4607,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-12. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-12"
 },
 {
 "deadline": "2027-02-10",
@@ -3592,7 +4621,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-12. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-12"
 },
 {
 "deadline": "2027-02-10",
@@ -3610,6 +4639,20 @@
 },
 {
 "deadline": "2027-02-12",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Assistant Professor (Lecturer)",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor (Lecturer) Details University of Utah College of Health Department of Occupational and Recreational Therapies Assistant",
+"url": "https://jobs.chronicle.com/job/38078064/assistant-professor-lecturer-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-12",
 "country": "United Kingdom",
 "institution": "Imperial College London",
 "title": "Assistant Professor / Associate Professor/ Professor (Chair), Department of Earth Science and Engineering - preferred appointment at Associate Professor level",
@@ -3621,6 +4664,34 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
 "seen": "2026-12-19"
+},
+{
+"deadline": "2027-02-12",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Assistant Professor in the Department of City",
+"field": "Economics & business",
+"type": "Tenure track",
+"detail": "Assistant Professor in the Department of City & Metropolitan Planning Details Tenure Track Assistant Professor in Housing and/or Economic",
+"url": "https://jobs.chronicle.com/job/38078202/assistant-professor-in-the-department-of-city/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-12",
+"country": "United States",
+"institution": "University of Utah",
+"title": "Shoulder and Elbow Orthopaedic Surgeon - Tenure track/Rank dependent on qualifications",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Shoulder and Elbow Orthopaedic Surgeon - Tenure track/Rank dependent on qualifications Details The Department of Orthopaedics at the",
+"url": "https://jobs.chronicle.com/job/38078193/shoulder-and-elbow-orthopaedic-surgeon-tenure-track-rank-dependent-on-qualifications/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-13",
@@ -3648,7 +4719,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-19"
+"seen": "2026-12-16"
 },
 {
 "deadline": "2027-02-13",
@@ -3691,6 +4762,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-14"
+},
+{
+"deadline": "2027-02-13",
+"country": "United States",
+"institution": "Trine University",
+"title": "Assistant Professor of Psychology",
+"field": "Social sciences",
+"type": "Not stated",
+"detail": "The Department of Psychology invites applications for a full-time assistant professor position on campus in Angola, Indiana, starting Spring 2027.",
+"url": "https://jobs.chronicle.com/job/38077891/assistant-professor-of-psychology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-13",
@@ -3821,6 +4906,20 @@
 {
 "deadline": "2027-02-14",
 "country": "United States",
+"institution": "California State University, Fullerton",
+"title": "Assistant Professor of Computer Science",
+"field": "Computer science & AI",
+"type": "Not stated",
+"detail": "Assistant Professor of Computer Science Department of Computer Science College of Engineering and Computer Science Assistant Professor Fall 2027",
+"url": "https://jobs.chronicle.com/job/38079801/assistant-professor-of-computer-science/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-14",
+"country": "United States",
 "institution": "University of Pennsylvania",
 "title": "Assistant Professor of Neurology and Pediatrics, Tenure Track at CHOP",
 "field": "Life sciences",
@@ -3859,6 +4958,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-24"
+},
+{
+"deadline": "2027-02-14",
+"country": "United States",
+"institution": "University of South Dakota",
+"title": "Assistant Professor of Practice - Business Law",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Assistant Professor of Practice - Business LawAssistant Professor of Practice - Business Law",
+"url": "https://jobs.chronicle.com/job/38079212/assistant-professor-of-practice-business-law/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-14",
@@ -4015,6 +5128,20 @@
 "seen": "2026-12-25"
 },
 {
+"deadline": "2027-02-14",
+"country": "United States",
+"institution": "The George Washington University, Department of Computer Science",
+"title": "Tenure-Track Assistant or Associate Professor of Computer Science",
+"field": "Computer science & AI",
+"type": "Tenure track",
+"detail": "Tenure Track Assistant or Associate Professor of Computer Science position at The George Washington University in Washington DC",
+"url": "https://jobs.chronicle.com/job/38078517/tenure-track-assistant-or-associate-professor-of-computer-science/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
 "deadline": "2027-02-15",
 "country": "United States",
 "institution": "University of North Florida",
@@ -4157,6 +5284,20 @@
 {
 "deadline": "2027-02-16",
 "country": "United States",
+"institution": "Western Connecticut State University",
+"title": "Art - Assistant Professor - Tenure Track",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Western Connecticut State University is pleased to announce that applications are being accepted for an Assistant Professor in the Department of Art.",
+"url": "https://jobs.chronicle.com/job/38080052/art-assistant-professor-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-16",
+"country": "United States",
 "institution": "University of Wisconsin - Milwaukee",
 "title": "Assistant Professor",
 "field": "Other / not stated",
@@ -4185,6 +5326,20 @@
 {
 "deadline": "2027-02-16",
 "country": "United States",
+"institution": "Springfield College",
+"title": "Assistant Professor of Counseling",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor of Counseling with expertise in Clinical Mental Health Counseling (CMHC).",
+"url": "https://jobs.chronicle.com/job/38080146/assistant-professor-of-counseling/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-16",
+"country": "United States",
 "institution": "Vassar College",
 "title": "Assistant Professor of French and Francophone Studies, Tenure Track",
 "field": "Other / not stated",
@@ -4209,6 +5364,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-18. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-24"
+},
+{
+"deadline": "2027-02-16",
+"country": "United States",
+"institution": "Springfield College",
+"title": "Assistant Professor of Psychology",
+"field": "Social sciences",
+"type": "Not stated",
+"detail": "Assistant Professor of Psychology, with specialization in counseling or clinical psychology",
+"url": "https://jobs.chronicle.com/job/38080043/assistant-professor-of-psychology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-16",
@@ -4334,7 +5503,21 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-24. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-21"
+},
+{
+"deadline": "2027-02-19",
+"country": "United States",
+"institution": "California State University, Fullerton",
+"title": "Assistant Professor of Nursing",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Assistant Professor of Nursing School of NursingCollege of Health and Human DevelopmentAssistant Professor Fall 2027 The School of Nursing at",
+"url": "https://jobs.chronicle.com/job/38081708/assistant-professor-of-nursing/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-21. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-19",
@@ -4348,7 +5531,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-09. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-21"
 },
 {
 "deadline": "2027-02-19",
@@ -4362,7 +5545,7 @@
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-10. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
-"seen": "2026-12-24"
+"seen": "2026-12-21"
 },
 {
 "deadline": "2027-02-19",
@@ -4409,6 +5592,20 @@
 {
 "deadline": "2027-02-20",
 "country": "United States",
+"institution": "California State University, Fullerton",
+"title": "Assistant Professor, Entertainment Art/Animation",
+"field": "Arts & humanities",
+"type": "Not stated",
+"detail": "Assistant Professor, Entertainment Art/Animation Department of Visual Arts College of the Arts Assistant Professor Fall 2027 The Department of",
+"url": "https://jobs.chronicle.com/job/38082268/assistant-professor-entertainment-art-animation/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-22. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-20",
+"country": "United States",
 "institution": "Texas A&M University",
 "title": "Instructional Assistant Professor of Chemistry",
 "field": "Chemistry",
@@ -4437,6 +5634,34 @@
 {
 "deadline": "2027-02-21",
 "country": "United States",
+"institution": "Rogers State University",
+"title": "Assistant Professor of Economics",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Rogers State University is currently accepting applications for an Assistant Professor of Economics beginning August 2027.",
+"url": "https://jobs.chronicle.com/job/38082078/assistant-professor-of-economics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-22. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-21",
+"country": "United States",
+"institution": "Rogers State University",
+"title": "Assistant Professor of Management",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Rogers State University is currently accepting applications for an Assistant Professor of Management beginning August 2027.",
+"url": "https://jobs.chronicle.com/job/38082088/assistant-professor-of-management/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-22. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-21",
+"country": "United States",
 "institution": "Stockton University",
 "title": "Assistant Professor of Marketing, Tenure Track, Starting September 1, 2027",
 "field": "Economics & business",
@@ -4461,6 +5686,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-23. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-24"
+},
+{
+"deadline": "2027-02-21",
+"country": "Not stated",
+"institution": "SUNY Oswego",
+"title": "Assistant Professor of Practice in Health Informatics",
+"field": "Computer science & AI",
+"type": "Not stated",
+"detail": "Assistant Professor of Practice in Health InformaticsAssistant Professor of Practice in Health Informatics",
+"url": "https://jobs.chronicle.com/job/38082668/assistant-professor-of-practice-in-health-informatics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-21",
@@ -4517,6 +5756,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-23. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-24"
+},
+{
+"deadline": "2027-02-21",
+"country": "United States",
+"institution": "IU School of Education",
+"title": "Tenure Track Assistant/Associate Professor of Special Education",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "Shape the future of special education through teaching, research, and Indianapolis school partnerships.",
+"url": "https://jobs.chronicle.com/job/38082286/tenure-track-assistant-associate-professor-of-special-education/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-22. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-22",
@@ -4660,6 +5913,202 @@
 },
 {
 "deadline": "2027-02-23",
+"country": "United States",
+"institution": "Washburn University",
+"title": "Assistant Professor (Art, Photography)",
+"field": "Arts & humanities",
+"type": "Not stated",
+"detail": "Position Title: Assistant Professor (Art, Photography) Department: Art Campus Location: Washburn University Application Review: Application",
+"url": "https://jobs.chronicle.com/job/38074319/assistant-professor-art-photography-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-04. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "University of Central Missouri",
+"title": "Assistant Professor - Biology - Tenure Track",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "Description The University of Central Missouri’s Biology Program is seeking applicants for a tenure-track position of Assistant Professor of",
+"url": "https://jobs.chronicle.com/job/38051424/assistant-professor-biology-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-13. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "Wayne State University",
+"title": "Assistant Professor - Law School",
+"field": "Social sciences",
+"type": "Not stated",
+"detail": "Assistant Professor - Law School Wayne State University is searching for an experienced Assistant Professor - Law School at its Detroit campus",
+"url": "https://jobs.chronicle.com/job/38059791/assistant-professor-law-school/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "University of Colorado System",
+"title": "Assistant Professor in Roman Art and Archaeology (Tenure Track)",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Job Summary The Department of Classics at the University of Colorado Boulder invites applications for a position at the level of tenure-track",
+"url": "https://jobs.chronicle.com/job/38060415/assistant-professor-in-roman-art-and-archaeology-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "University of Colorado Boulder",
+"title": "Assistant Professor in Roman Art and Archaeology (Tenure Track)",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Job Summary The Department of Classics at the University of Colorado Boulder invites applications for a position at the level of tenure-track",
+"url": "https://jobs.chronicle.com/job/38060335/assistant-professor-in-roman-art-and-archaeology-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "Trinity College",
+"title": "Assistant Professor of Computer Science",
+"field": "Computer science & AI",
+"type": "Tenure track",
+"detail": "Title Assistant Professor of Computer Science Tenure Track or Non Tenure Track Tenure Track Faculty Rank Assistant Professor Open Date",
+"url": "https://jobs.chronicle.com/job/38069108/assistant-professor-of-computer-science/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "Shenandoah University",
+"title": "Assistant Professor of Cybersecurity",
+"field": "Computer science & AI",
+"type": "Not stated",
+"detail": "Shenandoah University’s School of Engineering and Technology is accepting applications for an Assistant Professor of Cybersecurity. This is a",
+"url": "https://jobs.chronicle.com/job/38080535/assistant-professor-of-cybersecurity/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "Old Dominion University",
+"title": "Assistant Professor of Speech-Language Pathology (Tenure Track,F0002A)",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Posting Details Posting Details Job Title Assistant Professor of Speech-Language Pathology (Tenure Track,F0002A) Department COMMUNICATON",
+"url": "https://jobs.chronicle.com/job/38080720/assistant-professor-of-speech-language-pathology-tenure-track-f0002a-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-18. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "Xavier University",
+"title": "Clinical Assistant Professor, Psychology",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "Current Xavier University employees must apply to the internal career site by logging into Workday Clinical Assistant Professor, Psychology ‌",
+"url": "https://jobs.chronicle.com/job/38048245/clinical-assistant-professor-psychology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-05. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "University of Colorado System",
+"title": "Curator of Culture and Ecological Knowledge (Tenure Track)",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "Job Summary The Museum of Natural History, an interdisciplinary research institute within the University of Colorado Boulder, invites",
+"url": "https://jobs.chronicle.com/job/38075748/curator-of-culture-and-ecological-knowledge-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-09. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "University of Colorado Boulder",
+"title": "Curator of Culture and Ecological Knowledge (Tenure Track)",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "Job Summary The Museum of Natural History, an interdisciplinary research institute within the University of Colorado Boulder, invites",
+"url": "https://jobs.chronicle.com/job/38075652/curator-of-culture-and-ecological-knowledge-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-09. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "City Colleges of Chicago",
+"title": "Full-Time Tenure Track Faculty - Automotive Technology",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "HARRY S TRUMAN COLLEGE AUTOMOTIVE TECHNOLOGY FULL-TIME, TENURE-TRACK FACULTY Harry S Truman College, one of the City Colleges of Chicago, is",
+"url": "https://jobs.chronicle.com/job/38057799/full-time-tenure-track-faculty-automotive-technology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "El Camino College",
+"title": "Full-Time, Tenure Track Instructor - History (US/African American)",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "El Camino College is seeking a full-time, tenure-track faculty member to teach U.S. and African American history courses. A full-time teaching",
+"url": "https://jobs.chronicle.com/job/38081324/full-time-tenure-track-instructor-history-us-african-american-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-21. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "El Camino College",
+"title": "Full-Time, Tenure Track Instructor - Psychology",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "El Camino College is seeking a full-time, tenure-track faculty member to teach Research Methods in the Behavioral Sciences as well as other",
+"url": "https://jobs.chronicle.com/job/38081325/full-time-tenure-track-instructor-psychology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-21. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
 "country": "Not stated",
 "institution": "Rabdan Academy",
 "title": "Lecturer/Assistant professor/Associate professor in Operations Research (OR)",
@@ -4669,6 +6118,48 @@
 "url": "https://jobs.chronicle.com/job/38082733/lecturer-assistant-professor-associate-professor-in-operations-research-or-/",
 "source": "Chronicle of Higher Education",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-24. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "University of Colorado System",
+"title": "Open Rank (Assistant Professor, Associate Professor, Professor)",
+"field": "Medicine & health",
+"type": "Not stated",
+"detail": "University of Colorado Anschutz Department: Department of Medicine, Division of Transplant Medicine Job Title: Open Rank (Assistant Professor,",
+"url": "https://jobs.chronicle.com/job/38082068/open-rank-assistant-professor-associate-professor-professor-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-22. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "University of Colorado System",
+"title": "Open Rank- Assistant Professor, Associate Professor, Professor | Brain Tumor",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "University of Colorado Anschutz Department: Neurosurgery Job Title: Open Rank- Assistant Professor, Associate Professor, Professor | Brain Tumor",
+"url": "https://jobs.chronicle.com/job/38080209/open-rank-assistant-professor-associate-professor-professor-brain-tumor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "University of Cincinnati",
+"title": "Tenure Track Faculty Position in Cancer Epidemiology",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Current UC employees must apply internally via SuccessFactors Faculty rank and compensation will be based on experience and academic credentials.",
+"url": "https://jobs.chronicle.com/job/38059237/tenure-track-faculty-position-in-cancer-epidemiology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-25"
 },
@@ -4687,6 +6178,104 @@
 "seen": "2026-12-25"
 },
 {
+"deadline": "2027-02-23",
+"country": "United States",
+"institution": "University of Minnesota",
+"title": "Visiting Assistant Professor",
+"field": "Social sciences",
+"type": "Fixed term",
+"detail": "About the Job University of Minnesota Law School Visiting Assistant Professorship Program Visiting Assistant Professor, 9403V Visiting",
+"url": "https://jobs.chronicle.com/job/38046611/visiting-assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-01. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Mississippi State University",
+"title": "Assistant Professor",
+"field": "Engineering",
+"type": "Not stated",
+"detail": "Position Function: The Assistant Professor of Industrial & Systems Engineering is under the administrative supervision of the Department Head of",
+"url": "https://jobs.chronicle.com/job/38065158/assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-11. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Assistant or Associate Professor of Musical Theatre Voice (Tenure-track)",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Assistant or Associate Professor of Musical Theatre Voice (Tenure-track) Appointment Status Tenure Track",
+"url": "https://jobs.chronicle.com/job/38080402/assistant-or-associate-professor-of-musical-theatre-voice-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-18. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Dartmouth College",
+"title": "Assistant or Associate Professor: Tenure Track",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "Description The Department of Epidemiology at the Geisel School of Medicine at Dartmouth and the Molecular Epidemiology Center for Biomedical",
+"url": "https://jobs.chronicle.com/job/38063614/assistant-or-associate-professor-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-06. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Mississippi State University",
+"title": "Assistant, Associate, or Full Professor",
+"field": "Computer science & AI",
+"type": "Not stated",
+"detail": "Position Function: The Assistant Professor, Associate Professor, or Professor in Computer Science and Engineering is under the administrative",
+"url": "https://jobs.chronicle.com/job/38060153/assistant-associate-or-full-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Assistant, Associate, or Full Professor of Music (Bassoon); Tenure or Tenure-track position",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Assistant, Associate, or Full Professor of Music (Bassoon); Tenure or Tenure-track position (faculty)",
+"url": "https://jobs.chronicle.com/job/38068945/assistant-associate-or-full-professor-of-music-bassoon-tenure-or-tenure-track-position/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-20. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Clinical Assistant Professor",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Clinical Assistant Professor Appointment Status Non-Tenure Track Department IU Bloomington",
+"url": "https://jobs.chronicle.com/job/38057134/clinical-assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-28. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
 "deadline": "2027-02-24",
 "country": "United Kingdom",
 "institution": "Xi'an Jiaotong - Liverpool University",
@@ -4698,6 +6287,216 @@
 "source": "jobs.ac.uk",
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Slippery Rock University",
+"title": "Occupational Therapy Faculty | Tenure Track Fall 2027 | I02593",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Posting Number I02593 Classification Title Assistant or Associate Professor | Occupational Therapy Tenure",
+"url": "https://jobs.chronicle.com/job/38069837/occupational-therapy-faculty-tenure-track-fall-2027-i02593/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-23. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Open Rank, Tenured/Tenure-Track Faculty Position in Cybersecurity",
+"field": "Computer science & AI",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Open Rank, Tenured/Tenure-Track Faculty Position in Cybersecurity Appointment Status Tenure Department",
+"url": "https://jobs.chronicle.com/job/38072001/open-rank-tenured-tenure-track-faculty-position-in-cybersecurity/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-01. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Open Rank, Tenured/Tenure-Track Faculty Position in Robotics",
+"field": "Computer science & AI",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Open Rank, Tenured/Tenure-Track Faculty Position in Robotics Appointment Status Tenure Department IU",
+"url": "https://jobs.chronicle.com/job/38079884/open-rank-tenured-tenure-track-faculty-position-in-robotics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Open-Rank, Tenured/Tenure-Track Faculty Position in Aging and Technology",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Open-Rank, Tenured/Tenure-Track Faculty Position in Aging and Technology Appointment Status Tenure",
+"url": "https://jobs.chronicle.com/job/38082752/open-rank-tenured-tenure-track-faculty-position-in-aging-and-technology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-24. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Washington & Jefferson College",
+"title": "Tenure Track Assistant Professor in Communication Arts",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "Summary The department of Communication Arts at Washington & Jefferson College, a historic liberal arts college in Washington PA, seeks to fill a",
+"url": "https://jobs.chronicle.com/job/38045562/tenure-track-assistant-professor-in-communication-arts/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-09-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "University of Wisconsin-Madison",
+"title": "Tenure Track Faculty - Oncology",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Salary: Current Employees: If you are currently employed at any of the Universities of Wisconsin, log in to Workday to apply through the internal",
+"url": "https://jobs.chronicle.com/job/38065613/tenure-track-faculty-oncology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-12. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "Hong Kong",
+"institution": "University of Hong Kong",
+"title": "Tenure-Track Assistant Professor",
+"field": "Computer science & AI",
+"type": "Tenure track",
+"detail": "Tenure-Track Assistant Professor in the Department of Electrical and Computer Engineering (ECE) (Ref.: 537490) The University of Hong Kong has a",
+"url": "https://jobs.chronicle.com/job/38048607/tenure-track-assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-07. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Tenure-Track Assistant Professor Faculty Position in Clinical Psychology",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Tenure-Track Assistant Professor Faculty Position in Clinical Psychology Appointment Status Tenure Track",
+"url": "https://jobs.chronicle.com/job/38082754/tenure-track-assistant-professor-faculty-position-in-clinical-psychology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-24. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Tenure-Track Assistant Professor Faculty Position in RNA Biology",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Tenure-Track Assistant Professor Faculty Position in RNA Biology Appointment Status Tenure Track",
+"url": "https://jobs.chronicle.com/job/38045652/tenure-track-assistant-professor-faculty-position-in-rna-biology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-09-30. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Tenure-Track Faculty Position in Quantum Sensing at Indiana University",
+"field": "Physics & astronomy",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Tenure-Track Faculty Position in Quantum Sensing at Indiana University Appointment Status Tenure Track",
+"url": "https://jobs.chronicle.com/job/38079091/tenure-track-faculty-position-in-quantum-sensing-at-indiana-university/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Rowan University",
+"title": "Tenure-Track Faculty Position, Art Education",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "The Department of Art at Rowan University is seeking to hire a 10 month Tenure Track Faculty Member in Art Education starting September 1, 2027.",
+"url": "https://jobs.chronicle.com/job/38068395/tenure-track-faculty-position-art-education/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-18. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Tenured/Tenure-Track Associate or Full Professor Faculty Position in Nursing",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Tenured/Tenure-Track Associate or Full Professor Faculty Position in Nursing Appointment Status Tenure",
+"url": "https://jobs.chronicle.com/job/38075967/tenured-tenure-track-associate-or-full-professor-faculty-position-in-nursing/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Tenured/Tenure-Track Professor in Law and Emerging Technologies",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Tenured/Tenure-Track Professor in Law and Emerging Technologies Appointment Status Tenure Department IU",
+"url": "https://jobs.chronicle.com/job/38074900/tenured-tenure-track-professor-in-law-and-emerging-technologies/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-08. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Tenured/Tenure-track Faculty Position in Mathematical Artificial Intelligence",
+"field": "Computer science & AI",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Tenured/Tenure-track Faculty Position in Mathematical Artificial Intelligence Appointment Status Tenure",
+"url": "https://jobs.chronicle.com/job/38074071/tenured-tenure-track-faculty-position-in-mathematical-artificial-intelligence/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-07. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
+},
+{
+"deadline": "2027-02-24",
+"country": "United States",
+"institution": "Indiana University Bloomington",
+"title": "Visiting Assistant Professor",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Posting Details Position Details Title Visiting Assistant Professor Appointment Status Non-Tenure Track Department IU Bloomington Classical",
+"url": "https://jobs.chronicle.com/job/38067942/visiting-assistant-professor/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-18. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
 "seen": "2026-12-25"
 },
 {
@@ -7013,6 +8812,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "STINT",
+"title": "JSPS Summer Program",
+"deadline": "2027-01-03",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "International cooperation in research and higher education.",
+"url": "https://www.stint.se/en/funding/external-programmes/jsps-summer-program/",
+"source": "STINT website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "STINT",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – HORIZON",
 "title": "Open Internet Stack: development of technological commons/open-source 3C building blocks (RIA)",
 "deadline": "2027-01-03",
@@ -7629,6 +9442,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for international research collaboration within Resilient Cultural Heritage (RCH)",
+"deadline": "2027-01-18",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support international collaboration in Resilient Cultural Heritage (RCH), which aims to strengthen the means of preserving Europe’s cultural heritage and to contribute to climate…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-10-15-project-grant-for-international-research-collaboration-within-resilient-cultural-heritage-rch.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – HORIZON",
 "title": "'Innovate to transform' support for SME's sustainability transition (CSA)",
 "deadline": "2027-01-19",
@@ -7697,6 +9524,20 @@
 "note": "Collected automatically, not checked by hand. Diary no. 2026-01892.",
 "feed": "Vinnova",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Grant for Frontiers of Science collaboration with Japan",
+"deadline": "2027-01-19",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of this grant is to enable Swedish higher education institutions (HEIs) to coordinate and organise Swedish participation in the first Japanese–Swedish Frontiers of Science Symposium, to be held in Tokyo in…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-10-21-grant-for-frontiers-of-science-collaboration-with-japan.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "Vinnova",
@@ -7795,6 +9636,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "Forte",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for international collaboration within health research (ERA4HEALTH)",
+"deadline": "2027-01-21",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support international collaboration within Fostering a European Research Area for Health Research (ERA4HEALTH), with the aim of funding transnational research collaborations in the…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-10-19-project-grant-for-international-collaboration-within-health-research-era4health.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – HORIZON",
@@ -7963,6 +9818,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for international collaboration within personalised medicine (EP PerMed)",
+"deadline": "2027-01-27",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support international collaboration in the European Partnership for Personalised Medicine (EP PerMed), with the aim of promoting the development and implementation of personalised…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-10-19-project-grant-for-international-collaboration-within-personalised-medicine-ep-permed.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – HORIZON",
@@ -8553,6 +10422,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "Proof of Concept grants in Life Science",
+"deadline": "2027-02-05",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/proof-concept-grants-life-science",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – DIGITAL",
 "title": "Specialised education programmes or modules in key capacity areas",
 "deadline": "2027-02-05",
@@ -8593,6 +10476,34 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for international collaboration within rare diseases (ERDERA)",
+"deadline": "2027-02-08",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support international collaborations within the European Rare Diseases Research Alliance (ERDERA) within rare diseases. Sweden, through the Swedish Research Council, is one of the…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-10-project-grant-for-international-collaboration-within-rare-diseases-erdera.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for international research collaboration within antimicrobial resistance (EUP OHAMR)",
+"deadline": "2027-02-08",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support international collaboration in One-Health Antimicrobial Resistance (OHAMR) which investigates intervention strategies to prevent the development and transmission of infections…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-10-19-project-grant-for-international-research-collaboration-within-antimicrobial-resistance-eup-ohamr.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – ERASMUS",
@@ -8763,6 +10674,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Grant for clinical study within therapy research",
+"deadline": "2027-02-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to provide support for clinical therapy studies that are justified by the needs of Swedish health care and are expected to lead to patient and societal benefit in Sweden within a relatively…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-grant-for-clinical-study-within-therapy-research.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-05.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "Vinnova",
 "title": "Innovative solutions of the future in life science",
 "deadline": "2027-02-09",
@@ -8789,6 +10714,34 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for planning or pilot study for a future clinical study in therapy research",
+"deadline": "2027-02-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to facilitate collaboration among a network of researchers from academia and the health care sector, together with other relevant stakeholders, in preparation for a future grant application…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-project-grant-for-planning-or-pilot-study-for-a-future-clinical-study-in-therapy-research.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-05.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Research project grant within humanities and social sciences",
+"deadline": "2027-02-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the project grant is to give researchers the freedom to formulate their own project concept, method and implementation, and to solve a specific research task within a limited period.",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-research-project-grant-within-humanities-and-social-sciences.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-05.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "US – National Institutes of Health",
@@ -8887,6 +10840,20 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "Proof of Concept Grants in AI, Quantum technologies or ICT",
+"deadline": "2027-02-12",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/proof-concept-grants-ai-quantum-technologies-or-ict",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – HORIZON",
@@ -9043,6 +11010,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Grant for research infrastructure of national interest",
+"deadline": "2027-02-16",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support research infrastructure of national interest. This might refer to national research infrastructure, or Swedish participation in international research infrastructure. Only the…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2025-11-11-grant-for-research-infrastructure-of-national-interest.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – EDF",
 "title": "Ground and naval platforms and systems",
 "deadline": "2027-02-16",
@@ -9055,6 +11036,62 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "International post doc within medicine and health (spring call)",
+"deadline": "2027-02-16",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the grant is to give newly qualified researchers with a doctoral degree from a Swedish higher education institution (HEI) the opportunity to expand their networks and their competences by working abroad…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-international-post-doc-within-medicine-and-health-spring-call.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-13.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "International postdoc within humanities and social sciences, including educational sciences (spring call)",
+"deadline": "2027-02-16",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the grant is to give newly qualified researchers with a doctoral degree from a Swedish higher education institution (HEI) the opportunity to expand their networks and their competences by working abroad…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-international-postdoc-within-humanities-and-social-sciences-including-educational-sciences-spring-call.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-13.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "International postdoc within natural and engineering sciences (spring call)",
+"deadline": "2027-02-16",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the grant is to give newly qualified researchers with a doctoral degree from a Swedish higher education institution (HEI) the opportunity to expand their networks and their competences by working abroad…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-international-postdoc-within-natural-and-engineering-sciences-spring-call.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-13.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Kerstin Hesselgren visiting professorship",
+"deadline": "2027-02-16",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the Swedish Research Council’s grant for visiting professors is to give higher education institutions the opportunity to develop a subject area by recruiting an internationally prominent professor during…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-kerstin-hesselgren-visiting-professorship.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-13.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – EDF",
@@ -9099,6 +11136,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Olof Palme visiting professorship",
+"deadline": "2027-02-16",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the Swedish Research Council’s grant for visiting professors is to give higher education institutions the opportunity to develop a subject area by recruiting an internationally prominent professor during…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-olof-palme-visiting-professorship.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-13.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – EDF",
 "title": "Platforms and end-products",
 "deadline": "2027-02-16",
@@ -9111,6 +11162,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Strategic Recruitment of Associate Senior Lecturers",
+"deadline": "2027-02-16",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the grant is to give the most promising junior researchers the opportunity to develop independence and to develop scientific and teaching merits for employment as a senior lecturer. After evaluation,…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-strategic-recruitment-of-associate-senior-lecturers.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-13.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – EDF",
@@ -9139,6 +11204,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Tage Erlander visiting professorship",
+"deadline": "2027-02-16",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the Swedish Research Council’s grant for visiting professors is to give higher education institutions the opportunity to develop a subject area by recruiting an internationally prominent professor during…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-tage-erlander-visiting-professorship.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-13.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – EDF",
@@ -9603,6 +11682,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Foundation for Strategic Research (SSF)",
+"title": "Apply for support for writing an EU application for 2027!",
+"deadline": "2027-03-02",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The Foundation for Strategic Research (SSF) continues to support Swedish researchers in their work with applying …",
+"url": "https://strategiska.se/en/call-for-proposal/apply-for-support-for-writing-an-eu-application-for-2027/",
+"source": "Swedish Foundation for Strategic Research (SSF) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Swedish Foundation for Strategic Research",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – ERASMUS",
 "title": "Capacity Building in the field of Youth in Neighborhood East",
 "deadline": "2027-03-02",
@@ -9699,6 +11792,20 @@
 "note": "Collected automatically, not checked by hand. Opens 2027-01-07.",
 "feed": "Forte",
 "seen": "2026-12-10"
+},
+{
+"funder": "NordForsk",
+"title": "Towards health equality: Transdisciplinary research on women’s health",
+"deadline": "2027-03-02",
+"type": "Nordic research grant",
+"fit": "Not rated",
+"why": "An open call for proposals on women’s health research is launched. Each project can apply for up to 15 million Norwegian kroner, with additional funding for Estonian and Lithuanian project participants. NordForsk…",
+"url": "https://www.nordforsk.org/calls/towards-health-equality-transdisciplinary-research-womens-health",
+"source": "NordForsk website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "NordForsk",
+"seen": "2026-12-25"
 },
 {
 "funder": "Forte",
@@ -9964,7 +12071,7 @@
 "region": "se",
 "note": "Collected automatically, not checked by hand. Diary no. 2026-04266.",
 "feed": "Vinnova",
-"seen": "2026-12-17"
+"seen": "2026-12-10"
 },
 {
 "funder": "US – National Institutes of Health",
@@ -10048,7 +12155,7 @@
 "region": "se",
 "note": "Collected automatically, not checked by hand. Diary no. 2026-04252.",
 "feed": "Vinnova",
-"seen": "2026-12-14"
+"seen": "2026-12-10"
 },
 {
 "funder": "Vinnova",
@@ -10062,7 +12169,49 @@
 "region": "se",
 "note": "Collected automatically, not checked by hand. Diary no. 2026-04251.",
 "feed": "Vinnova",
-"seen": "2026-12-14"
+"seen": "2026-12-10"
+},
+{
+"funder": "Swedish Foundation for Strategic Research (SSF)",
+"title": "70 million for research center for fiber-optic marine measurement technology",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The call for proposals, “Fibre-optic Sensing Enabling Marine Science” is part of the Swedish Foundation for …",
+"url": "https://strategiska.se/en/call-for-proposal/70-million-for-research-center-for-fiber-optic-marine-measurement-technology/",
+"source": "Swedish Foundation for Strategic Research (SSF) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Swedish Foundation for Strategic Research",
+"seen": "2026-12-25"
+},
+{
+"funder": "Formas",
+"title": "Career Grant for Early-career Researchers",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "Research projects where you formulate your own question within Formas’ areas of responsibility: Environment, Agricultural Sciences and Spatial Planning. The call includes requirements for national and/or international…",
+"url": "https://formas.se/en/start-page/apply-for-funding/all-calls/calls/2026-12-04-career-grant-for-early-career-researchers.html",
+"source": "Formas website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-26. Dates are preliminary.",
+"feed": "Formas",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Consolidator grant within precision medicine",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the grant is to give the most prominent junior researchers the opportunity to consolidate their research and broaden their activities as independent researchers in the area of precision medicine. Within…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-consolidator-grant-within-precision-medicine.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – ERASMUS",
@@ -10093,6 +12242,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Grant for research time in a clinical environment",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to give clinically active persons the opportunity to carry out research on a part-time basis in parallel with developing their clinical competence. The aim is to reinforce and renew medical…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-grant-for-research-time-in-a-clinical-environment.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "US – National Institutes of Health",
 "title": "HIV/AIDS Clinical Trials Network Clinical Trials Units (UM1 Clinical Trial Required)",
 "deadline": "2027-03-09",
@@ -10105,6 +12268,34 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "International post doc within artistic research",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the grant is to give newly qualified researchers with a doctoral degree from a Swedish university the opportunity to expand their networks and their competences by working abroad under secure employment…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-international-post-doc-within-artistic-research.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Network grant for collaboration with North America in cancer research",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the network grant is to support internationalisation and mobility between research teams in Sweden and North America through the development of new or ongoing research collaborations in medical cancer…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-network-grant-for-collaboration-with-north-america-in-cancer-research.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – ERASMUS",
@@ -10135,6 +12326,48 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant within artistic research",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the Swedish Research Council’s grant for visiting professors is to give higher education institutions the opportunity to develop a subject area by recruiting an internationally prominent professor during…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-project-grant-within-artistic-research.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Research project grant for development of methods to replace, reduce and refine animal experiments (3R)",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the project grant is to give researchers the freedom to formulate their own research idea, method and implementation, and to solve a specific research task within a limited period. This is a project grant…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-research-project-grant-for-development-of-methods-to-replace-reduce-and-refine-animal-experiments-3r.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Research project grant within medicine and health",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the project grant is to give you as a researcher the freedom to formulate the research concept, method and implementation yourself, as well as to solve a specific research task within a limited period.",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-research-project-grant-within-medicine-and-health.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – ERASMUS",
 "title": "Small-scale Partnerships",
 "deadline": "2027-03-09",
@@ -10149,6 +12382,34 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Starting grant within medicine and health",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the grant is to give junior researchers the opportunity to establish themselves as independent researchers in Sweden.",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-starting-grant-within-medicine-and-health.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Transformative grant within groundbreaking research",
+"deadline": "2027-03-09",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to stimulate groundbreaking research through scientific risk-taking and research breakthroughs at the highest international level. The transformative grant is intended to provide long-term…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-transformative-grant-within-groundbreaking-research.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "Vinnova",
 "title": "Impact Innovation SustainGov: Preparatory project for a reformed public sector in 2027 (1)",
 "deadline": "2027-03-10",
@@ -10160,7 +12421,7 @@
 "region": "se",
 "note": "Collected automatically, not checked by hand. Opens 2027-01-14. Diary no. 2026-04229.",
 "feed": "Vinnova",
-"seen": "2026-12-19"
+"seen": "2026-12-10"
 },
 {
 "funder": "EU – ERC",
@@ -10345,6 +12606,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for international collaboration within brain health (BrainHealth)",
+"deadline": "2027-03-16",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support international collaborations within the European Partnership for BrainHealth in the field of brain health. Through the Swedish Research Council, Sweden is one of the countries…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-12-08-project-grant-for-international-collaboration-within-brain-health-brainhealth.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-07.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – HORIZON",
 "title": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)",
 "deadline": "2027-03-18",
@@ -10527,6 +12802,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for international collaboration within pandemic preparedness (BE READY)",
+"deadline": "2027-03-22",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support international collaborations within the European Partnership for Pandemic Preparedness (BE READY), which aims to help Europe better anticipate and respond to new threats from…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-12-15-project-grant-for-international-collaboration-within-pandemic-preparedness-be-ready.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-01-11.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – HORIZON",
 "title": "Advancements in Direct Air Capture",
 "deadline": "2027-03-31",
@@ -10539,6 +12828,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Nordic Innovation",
+"title": "Call for proposals: Arctic Growth in Transition",
+"deadline": "2027-03-31",
+"type": "Nordic research grant",
+"fit": "Not rated",
+"why": "Nordic Innovation is calling for Nordic innovation projects that address concrete needs and business opportunities in the Nordic Arctic and contribute to the green transition.",
+"url": "https://www.nordicinnovation.org/programs/call-proposals-arctic-growth-transition",
+"source": "Nordic Innovation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Nordic Innovation",
+"seen": "2026-12-25"
 },
 {
 "funder": "Vinnova",
@@ -10709,6 +13012,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "STINT",
+"title": "Strategic Grants for Internationalisation",
+"deadline": "2027-04-02",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "International cooperation in research and higher education.",
+"url": "https://www.stint.se/en/funding/strategic-grants-for-internationalisation/",
+"source": "STINT website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "STINT",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – HORIZON",
 "title": "Development of the Artificial Intelligence Factories software stack",
 "deadline": "2027-04-06",
@@ -10763,6 +13080,34 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Research project grant within natural and engineering sciences",
+"deadline": "2027-04-06",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the project grant is to give you as a researcher the freedom to formulate the research concept, method and implementation yourself, as well as to solve a specific research task within a limited period.",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-research-project-grant-within-natural-and-engineering-sciences.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-03-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Starting grant within natural and engineering sciences",
+"deadline": "2027-04-06",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the project grant is to give you as a researcher the freedom to formulate the research concept, method and implementation yourself, as well as to solve a specific research task within a limited period.",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-starting-grant-within-natural-and-engineering-sciences.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-03-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – HORIZON",
@@ -11451,6 +13796,76 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Exploratory grant within groundbreaking research 2027",
+"deadline": "2027-04-20",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to stimulate groundbreaking research through scientific risk-taking and research breakthroughs at the highest international level. The exploratory grant intends to give researchers the…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-exploratory-grant-within-groundbreaking-research-2027.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-03-17.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for research into cyber and information security",
+"deadline": "2027-04-20",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the project grant is to give you as a researcher the freedom to formulate the research concept, method and implementation yourself, as well as to solve a specific research task within a limited period.…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-project-grant-for-research-into-cyber-and-information-security.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-03-17.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for research into segregation",
+"deadline": "2027-04-20",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the project grant is to give you as a researcher the freedom to formulate the research concept, method and implementation yourself, as well as to solve a specific research task within a limited period.…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-project-grant-for-research-into-segregation.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-03-17.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for research into societal preparedness and security",
+"deadline": "2027-04-20",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the project grant is to give you as a researcher the freedom to formulate the research concept, method and implementation yourself, as well as to solve a specific research task within a limited period.…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-project-grant-for-research-into-societal-preparedness-and-security.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-03-17.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for research on organised crime or economic crime",
+"deadline": "2027-04-20",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the project grant is to give you as a researcher the freedom to formulate the research concept, method and implementation yourself, as well as to solve a specific research task within a limited period.…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-project-grant-for-research-on-organised-crime-or-economic-crime.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-03-17.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "Vinnova",
 "title": "EUREKA CELTIC-NEXT - Information and Communication Technology - Spring 2027",
 "deadline": "2027-04-23",
@@ -11521,6 +13936,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Nordic Innovation",
+"title": "Call for Proposals: Nordic Tech in Action",
+"deadline": "2027-05-05",
+"type": "Nordic research grant",
+"fit": "Not rated",
+"why": "Nordic Innovation is calling for innovation projects that use technology to solve societal challenges in the Nordic region. The call has a continuous deadline.",
+"url": "https://www.nordicinnovation.org/programs/call-proposals-nordic-tech-action",
+"source": "Nordic Innovation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Nordic Innovation",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – HORIZON",
 "title": "Support for R&I policy making in the EU enlargement countries",
 "deadline": "2027-05-05",
@@ -11577,6 +14006,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Consolidator grant within viruses and pandemics",
+"deadline": "2027-05-11",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the grant is to give the most prominent junior researchers the opportunity to consolidate their research and broaden their activities as independent researchers in the area of viruses and virus-caused…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-consolidator-grant-within-viruses-and-pandemics.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-04-07.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – HORIZON",
 "title": "Fostering generational renewal in agriculture via EU advisory network",
 "deadline": "2027-05-11",
@@ -11589,6 +14032,34 @@
 "note": "Collected automatically, not checked by hand. Opens 2027-02-04.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Grant for Distinguished institutes",
+"deadline": "2027-05-11",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support the continued development of long-term, sustainable research environments of the highest international calibre that strengthen national research capacity. The initiative forms part…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-grant-for-distinguished-institutes.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-03-17.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Grant for research time in a clinical environment within viruses and pandemics",
+"deadline": "2027-05-11",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to give clinically active persons the opportunity to carry out research within viruses and virus-caused pandemics on a part-time basis in parallel with developing their clinical competence.…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-grant-for-research-time-in-a-clinical-environment-within-viruses-and-pandemics.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-04-07.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – HORIZON",
@@ -11633,6 +14104,62 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Network grant for collaboration in the area of viruses and pandemics",
+"deadline": "2027-05-11",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the network grant is to create an opportunity for a broad group of researchers, clinicians, innovators and experts to create a national network for the coordination of a research question, sharing of…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-network-grant-for-collaboration-in-the-area-of-viruses-and-pandemics.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-04-07.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Formas",
+"title": "Novelty-driven research for future food systems",
+"deadline": "2027-05-11",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "Novelty-driven research projects of the highest scientific quality and with societal relevance, based on a systems perspective and an interdisciplinary foundation.",
+"url": "https://formas.se/en/start-page/apply-for-funding/all-calls/calls/2026-12-18-novelty-driven-research-for-future-food-systems.html",
+"source": "Formas website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-25. Dates are preliminary.",
+"feed": "Formas",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Project grant for research into knowledge gaps in viruses and pandemics",
+"deadline": "2027-05-11",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the project grant is to give you as a researcher the freedom to formulate the research concept, method and implementation yourself, as well as to solve a specific research task within a limited period.…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-project-grant-for-research-into-knowledge-gaps-in-viruses-and-pandemics.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-04-07.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Starting grant within viruses and pandemics",
+"deadline": "2027-05-11",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the starting grant is to give junior researchers the opportunity to establish themselves as independent researchers in Sweden in the area of viruses and virus-caused pandemics.",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-starting-grant-within-viruses-and-pandemics.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-04-07.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "EU – HORIZON",
 "title": "Strengthening strategic advice and synergies between EU and national Research and Innovation agendas and investments",
 "deadline": "2027-05-11",
@@ -11659,6 +14186,20 @@
 "note": "Collected automatically, not checked by hand. Opens 2027-02-04.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Visiting researcher grant within basic nuclear technology research",
+"deadline": "2027-05-11",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to give higher education institutions (HEIs) the opportunity to develop and strengthen their research in a subject area where the HEI is already active by recruiting an internationally…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-visiting-researcher-grant-within-basic-nuclear-technology-research.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-04-07.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – ERASMUS",
@@ -12179,6 +14720,34 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Swedish Research Council (VR)",
+"title": "Doctoral programme grant for teachers within cognitive science",
+"deadline": "2027-08-17",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to arrange third cycle education aimed at strengthening the research in teacher training and contribute to improving teacher students’ capacity to plan and deliver teaching that supports…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-doctoral-programme-grant-for-teachers-within-cognitive-science.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-05-12.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Doctoral programme grant for teachers within health care education",
+"deadline": "2027-08-17",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to arrange third cycle education aimed at strengthening the connection to research and achieve higher quality within healthcare and medical education, as well as to ensure the future supply…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-doctoral-programme-grant-for-teachers-within-health-care-education.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-05-12.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
 "funder": "US – National Institutes of Health",
 "title": "Blueprint Neurotherapeutics Network (BPN): Biologic-based Drug Discovery and Development for Disorders of the Nervous System (UG3/UH3 Clinical Trial Optional)",
 "deadline": "2027-08-18",
@@ -12191,6 +14760,20 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Nordic Innovation",
+"title": "Call for preparatory projects to the EU co-funded Raw Materials Partnership (RAMP)",
+"deadline": "2027-08-25",
+"type": "Nordic research grant",
+"fit": "Not rated",
+"why": "The aim is to fund about 24 Nordic projects supporting consortium-building and proposal preparation for the Raw Materials Partnership for the Green and Digital Transition (RAMP), other similar calls under Horizon…",
+"url": "https://www.nordicinnovation.org/programs/call-preparatory-projects-eu-co-funded-raw-materials-partnership-ramp",
+"source": "Nordic Innovation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Nordic Innovation",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – HORIZON",
@@ -12401,6 +14984,62 @@
 "note": "Collected automatically, not checked by hand. Opens 2027-04-06.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Exploratory worskshops within artistic research",
+"deadline": "2027-09-14",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to support research into possible innovative research areas and creative research ideas in artistic research. The grant may be used for research collaboration to test new research questions,…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-exploratory-worskshops-within-artistic-research.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-08-18.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Grant for research communication within migration and integration",
+"deadline": "2027-09-14",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to enable holders of earlier and/or ongoing research grants from the Swedish Research Council to plan, implement and evaluate communication activities that entail dialogue or co-creation with…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-grant-for--research---communication-within-migration-and-integration.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-08-18.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Grant for research communication within segregation",
+"deadline": "2027-09-14",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to enable holders of earlier and/or ongoing research grants from the Swedish Research Council to plan, implement and evaluate communication activities that entail dialogue or co-creation with…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-grant-for--research---communication-within-segregation.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-08-18.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "International post doc within medicine and health (autumn call)",
+"deadline": "2027-09-14",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "The purpose of the grant is to give newly qualified researchers with a doctoral degree from a Swedish university the opportunity to expand their networks and their competences by working abroad under secure employment…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-international-post-doc-within-medicine-and-health-autumn-call.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-08-18.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – HORIZON",
@@ -13828,7 +16467,7 @@
 "region": "se",
 "note": "Collected automatically, not checked by hand. Opens 2027-01-20. Diary no. 2026-04395.",
 "feed": "Vinnova",
-"seen": "2026-12-22"
+"seen": "2026-12-10"
 },
 {
 "funder": "Vinnova",
@@ -13842,7 +16481,7 @@
 "region": "se",
 "note": "Collected automatically, not checked by hand. Opens 2027-01-20. Diary no. 2026-04394.",
 "feed": "Vinnova",
-"seen": "2026-12-22"
+"seen": "2026-12-10"
 },
 {
 "funder": "US – National Institutes of Health",
@@ -13857,6 +16496,20 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "2027: Program for Mathematics",
+"deadline": "2027-10-05",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/2027-program-mathematics",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
 },
 {
 "funder": "EU – HORIZON",
@@ -14181,6 +16834,20 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "Proof of Concept in Materials Science",
+"deadline": "2027-10-15",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/proof-concept-materials-science",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
+},
+{
 "funder": "US – National Institutes of Health",
 "title": "NEI Research Grant for Vision-Related Secondary Data Analysis (R21 Clinical Trial Not Allowed)",
 "deadline": "2027-10-16",
@@ -14263,6 +16930,20 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Swedish Research Council (VR)",
+"title": "Grant for recruiting international visiting researchers to Sweden 2027",
+"deadline": "2027-10-26",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "The purpose of the grant is to give higher education institutions and other research organisations the opportunity to develop and strengthen a research field by recruiting, in the near future, a prominent researcher…",
+"url": "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-grant-for-recruiting-international-visiting-researchers-to-sweden-2027.html",
+"source": "Swedish Research Council (VR) website",
+"region": "se",
+"note": "Collected automatically, not checked by hand. Opens 2027-02-03.",
+"feed": "Swedish Research Council",
+"seen": "2026-12-25"
 },
 {
 "funder": "US – National Institutes of Health",
@@ -14570,7 +17251,49 @@
 "region": "se",
 "note": "Collected automatically, not checked by hand. Diary no. 2026-04407.",
 "feed": "Vinnova",
-"seen": "2026-12-19"
+"seen": "2026-12-10"
+},
+{
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "The Wallenberg Foundation Postdoctoral Fellowships at Nanyang Technological University Singapore",
+"deadline": "2027-11-15",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/wallenberg-foundation-postdoctoral-fellowships-nanyang-technological-university-singapore",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
+},
+{
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "The Wallenberg Foundation Scholarship Program for Postdoctoral studies at Massachusetts Institute of Technology and Broad Institute",
+"deadline": "2027-11-15",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/wallenberg-foundation-scholarship-program-postdoctoral-studies-massachusetts-institute",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
+},
+{
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "The Wallenberg – Bienenstock Postdoctoral Fellowship Program at Stanford, USA",
+"deadline": "2027-11-15",
+"type": "Swedish research grant",
+"fit": "High",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/wallenberg-bienenstock-postdoctoral-fellowship-program-stanford-usa",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
 },
 {
 "funder": "US – National Institutes of Health",
@@ -15455,6 +18178,34 @@
 "seen": "2026-12-10"
 },
 {
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "2028: Research projects with high scientific potential",
+"deadline": "2028-02-04",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/2028-research-projects-high-scientific-potential",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
+},
+{
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "2028: Wallenberg Academy Fellows 2023 prolongation grant",
+"deadline": "2028-02-07",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/2028-wallenberg-academy-fellows-2023-prolongation-grant",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
+},
+{
 "funder": "US – Food and Drug Administration",
 "title": "Reissue of RFA-FD-22-001 - Efficient and Innovative Natural History Studies Addressing Unmet Needs in Rare Diseases (R01 Clinical Trials Optional)",
 "deadline": "2028-02-08",
@@ -15495,6 +18246,20 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Nordic Innovation",
+"title": "Call for proposals: Data Sharing for Circularity",
+"deadline": "2028-03-16",
+"type": "Nordic research grant",
+"fit": "Not rated",
+"why": "Nordic Innovation is calling for projects that increase circularity in value chains and ecosystems through effective data sharing.",
+"url": "https://www.nordicinnovation.org/programs/call-proposals-data-sharing-circularity",
+"source": "Nordic Innovation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Nordic Innovation",
+"seen": "2026-12-25"
 },
 {
 "funder": "US – National Institutes of Health",
@@ -15593,6 +18358,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "EU Funding & Tenders Portal",
 "seen": "2026-12-10"
+},
+{
+"funder": "NordForsk",
+"title": "Call for preparatory projects to the EU co-funded Raw Materials Partnership (RAMP)",
+"deadline": "2028-06-14",
+"type": "Nordic research grant",
+"fit": "Not rated",
+"why": "The aim is to fund about 24 Nordic projects supporting consortium-building and proposal preparation for the Raw Materials Partnership for the Green and Digital Transition (RAMP), other similar calls under Horizon…",
+"url": "https://www.nordforsk.org/calls/call-preparatory-projects-eu-co-funded-raw-materials-partnership-ramp",
+"source": "NordForsk website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "NordForsk",
+"seen": "2026-12-25"
 },
 {
 "funder": "Vinnova",
@@ -15705,6 +18484,20 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "2028: Nomination for the Wallenberg Academy Fellows program",
+"deadline": "2028-09-15",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/2028-nomination-wallenberg-academy-fellows-program",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
 },
 {
 "funder": "US – National Institutes of Health",
@@ -16223,6 +19016,20 @@
 "note": "Collected automatically, not checked by hand. The notice lists foreign organisations as eligible; confirm current rules.",
 "feed": "Grants.gov (US)",
 "seen": "2026-12-10"
+},
+{
+"funder": "Knut and Alice Wallenberg Foundation",
+"title": "2030: Nomination for Wallenberg Scholars",
+"deadline": "2030-02-14",
+"type": "Swedish research grant",
+"fit": "Not rated",
+"why": "See call page.",
+"url": "https://kaw.wallenberg.org/en/calls/2030-nomination-wallenberg-scholars",
+"source": "Knut and Alice Wallenberg Foundation website",
+"region": "se",
+"note": "Collected automatically, not checked by hand.",
+"feed": "Knut and Alice Wallenberg Foundation",
+"seen": "2026-12-25"
 },
 {
 "funder": "US – National Institutes of Health",
