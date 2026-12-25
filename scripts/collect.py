@@ -282,6 +282,30 @@ def euraxess():
     return rows
 
 
+COUNTRIES = "data/country_cache.json"
+try:
+    COUNTRY = json.load(open(COUNTRIES))
+except (OSError, ValueError):
+    COUNTRY = {}
+
+
+def advert_country(path, loc, org):
+    """The search list shows only a town; the country is on the advert page, which is read once."""
+    if path not in COUNTRY:
+        try:
+            t = get_page("https://www.jobs.ac.uk" + path, tries=1)
+            m = (re.search(r'"addressCountry"\s*:\s*"([^"]+)"', t) or
+                 re.search(r"Location:\s*</th>\s*<td>(.*?)</td>", t, re.S))
+            COUNTRY[path] = clean(m.group(1)) if m else ""
+            time.sleep(1)
+        except Exception:
+            pass
+    for text in (COUNTRY.get(path), loc, org):
+        if country_of(text) != "Not stated":
+            return country_of(text)
+    return "Not stated"
+
+
 def jobsacuk():
     rows, seen, total = [], set(), 0
     for kw in ("assistant professor", "tenure track"):
@@ -307,10 +331,10 @@ def jobsacuk():
                     deadline = deadline.replace(year=TODAY.year + 1)
             if deadline and deadline < TODAY:
                 continue
-            country = country_of(loc)
-            rows.append(job(deadline, "United Kingdom" if country == "Not stated" else country, org, title,
+            rows.append(job(deadline, advert_country(m.group(1), loc, org), org, title,
                             f"{dept}. Location: {loc}", "https://www.jobs.ac.uk" + m.group(1), "jobs.ac.uk"))
         time.sleep(2)
+    json.dump(COUNTRY, open(COUNTRIES, "w"), ensure_ascii=False, indent=0, sort_keys=True)
     if not total:
         raise RuntimeError("no listings found; page layout may have changed")
     return rows
