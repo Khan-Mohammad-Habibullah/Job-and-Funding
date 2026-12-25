@@ -1,45 +1,192 @@
-['Disallow: /index.php/search/', '# Disallow any search with parameter.', '# Optionally block PDFs if not important for search', 'Allow: /webinars/search', 'Allow: /extranet/centres/search', 'Allow: /jobs/hosting/search?page=', 'Allow: /jobs/search?page=', 'Allow: /funding/search?page=']
-URL https://euraxess.ec.europa.eu/jobs/search?page=1 allowed True n 10
-    /jobs/486473 PhD Transformation Studies Art x Science joint programme of the University of Ap
-    /jobs/486472 Architect-Researcher for the implementation of a European project
-    /jobs/486471 Development of a Lunar Inter-Asset Network (Diciembre Extra 7)
-    /jobs/486429 Postdoc – Satellite remote sensing of snow depth and glaciers (CO3D / Pléiades) 
-    /jobs/486430 Postdoctoral Researcher, Data-driven Protein Design and Analysis
-    /jobs/486431 Doctoral Researcher in Responsible AI in Craft
-    /jobs/486432 Professor, Energy strategy
-    /jobs/486433 Postdoctoral Researcher in Autonomous Superconducting Quantum Processors
-    /jobs/486434 Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum 
-    /jobs/486435 Assistant Professor, Marketing
-URL https://euraxess.ec.europa.eu/jobs/search?page=2 allowed True n 10
-    /jobs/486473 PhD Transformation Studies Art x Science joint programme of the University of Ap
-    /jobs/486472 Architect-Researcher for the implementation of a European project
-    /jobs/486471 Development of a Lunar Inter-Asset Network (Diciembre Extra 7)
-    /jobs/486429 Postdoc – Satellite remote sensing of snow depth and glaciers (CO3D / Pléiades) 
-    /jobs/486430 Postdoctoral Researcher, Data-driven Protein Design and Analysis
-    /jobs/486431 Doctoral Researcher in Responsible AI in Craft
-    /jobs/486432 Professor, Energy strategy
-    /jobs/486433 Postdoctoral Researcher in Autonomous Superconducting Quantum Processors
-    /jobs/486434 Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum 
-    /jobs/486435 Assistant Professor, Marketing
-URL https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=job_research_profile%3A447 allowed True n 10
-    /jobs/486473 PhD Transformation Studies Art x Science joint programme of the University of Ap
-    /jobs/486472 Architect-Researcher for the implementation of a European project
-    /jobs/486471 Development of a Lunar Inter-Asset Network (Diciembre Extra 7)
-    /jobs/486429 Postdoc – Satellite remote sensing of snow depth and glaciers (CO3D / Pléiades) 
-    /jobs/486430 Postdoctoral Researcher, Data-driven Protein Design and Analysis
-    /jobs/486431 Doctoral Researcher in Responsible AI in Craft
-    /jobs/486432 Professor, Energy strategy
-    /jobs/486433 Postdoctoral Researcher in Autonomous Superconducting Quantum Processors
-    /jobs/486434 Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum 
-    /jobs/486435 Assistant Professor, Marketing
-URL https://euraxess.ec.europa.eu/jobs/search?page=60 allowed True n 10
-    /jobs/486473 PhD Transformation Studies Art x Science joint programme of the University of Ap
-    /jobs/486472 Architect-Researcher for the implementation of a European project
-    /jobs/486471 Development of a Lunar Inter-Asset Network (Diciembre Extra 7)
-    /jobs/486429 Postdoc – Satellite remote sensing of snow depth and glaciers (CO3D / Pléiades) 
-    /jobs/486430 Postdoctoral Researcher, Data-driven Protein Design and Analysis
-    /jobs/486431 Doctoral Researcher in Responsible AI in Craft
-    /jobs/486432 Professor, Energy strategy
-    /jobs/486433 Postdoctoral Researcher in Autonomous Superconducting Quantum Processors
-    /jobs/486434 Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum 
-    /jobs/486435 Assistant Professor, Marketing
+200 https://www.hbes.com/tenure-track-assistant-professor-in-cognitive-science-toulouse-school-of-economics-iast-deadline-december-15-2026/ -> same | Tenure-track Assistant Professor in Cognitive Science – Toulouse School of Economics /…
+503 https://jobs.unige.ch/www/wd_portal.show_job?p_web_site_id=1&p_web_page_id=75916
+200 https://www.eurosciencejobs.com/jobs/academic -> same | Academic Research Jobs and Postdocs in Europe | EuroScienceJobs
+403 https://academicpositions.com/jobs/position/tenure-track
+403 https://jobbank.dk/en/job/3149331/kobenhavns-universitet/assistant-professor-fixed-term-in-experimental-nanophotonics-and-quantum-optics/
+200 https://econjobmarket.org/positions?iso2=SE&type=reg -> same | EJM - Econ Job Market
+200 https://liu.se/en/work-at-liu/vacancies -> same | Vacancies - Linköping University
+200 https://www.academictransfer.com/nl/jobs/366128/assistant-professor-in-humanitarian-studies/apply/ -> same | Assistant Professor in Humanitarian Studies — AcademicTransfer
+200 https://www.kth.se/lediga-jobb/969098?l=en -> same | KTH | Assistant Professor in Experimental Astrophysics
+200 https://kth.varbi.com/en/ -> same | Vacancies at KTH Royal Institute of Technology
+200 https://philjobs.org/job/show/33069 -> same | Assistant or Associate Professor (Swedish lektor), Linköping University, Sweden. -…
+200 https://www.jobs.ac.uk/job/DTS278/assistant-professorship-tenure-track-in-international-politics -> same | Assistant Professorship (tenure track) in International Politics at University of…
+403 https://academicpositions.com/jobs/country/sweden
+200 https://www.utu.fi/en/research/research-collegia/tcsm/call-for-applications -> same | Turku Collegium for Science, Medicine and Technology - Call for Applications 2027 |…
+200 https://www.academictransfer.com/en/jobs/366124/assistant-professor-in-economics-tenure-track/apply/ -> same | Assistant Professor in Economics (tenure track) — AcademicTransfer
+403 https://jobbank.dk/en/job/3153119/aarhus-universitet-au/open-rank-faculty-positions-in-computer-science-at-aarhus-university-denmark/
+200 https://www.academictransfer.com/nl/jobs/366121/assistant-associate-and-full-professors-in-artificial-intelligence/apply/ -> same | Assistant, Associate and Full Professors in Artificial Intelligence — AcademicTransfer
+200 https://www.vr.se/english/applying-for-funding/calls/2025-10-08-strategic-recruitment-of-associate-senior-lecturers.html -> same | Strategic Recruitment of Associate Senior Lecturers - Swedish Research Council
+200 https://www.econometricsociety.org/econjobmarket/Assistant-Professor-in-Labor-Economics-12719 -> same | Job Postings from EconJobMarket | The Econometric Society
+200 https://www.su.se/english/divisions/institute-for-international-economic-studies/about-the-institute/work-with-us -> same | Work with us
+200 https://www.lunduniversity.lu.se/lund-university-programme-global-excellence -> same | Lund University Programme for Global Excellence | Lund University
+403 https://careerconnect.amstat.org/job/323011/tenure-track-professor-associate-professor-assistant-professor-several-posts-/?TrackID=16
+200 https://www.nature.com/naturecareers/job/12865262/tenure-track-professor-associate-professor-assistant-professor/ -> same | Tenure-Track Professor/Associate Professor/Assistant Professor job with The University of…
+200 https://www.timeshighereducation.com/unijobs/listing/417268/tenure-track-professor-associate-professor-assistant-professor-in-the-school-of-innovation/ -> same | Tenure-Track Professor / Associate Professor / Assistant Professor in the School of…
+200 https://www.timeshighereducation.com/unijobs/listing/418126/prof-s-assoc-prof-s-assist-prof-s-department-of-computer-science-and-engineering -> same | Prof.(s)/ Assoc. Prof.(s)/ Assist. Prof.(s), Department of Computer Science and…
+200 https://freehire.me/jobs/tenure-track-assistant-associate-professor-in-the-school-of-future-media-several-posts-the-university-of-hong-kong-5petzjnl -> same | Tenure-track Assistant / Associate Professor in the School of Future Media (several…
+200 https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks -> same | Doctoral Networks - Marie Skłodowska-Curie Actions
+200 https://marie-sklodowska-curie-actions.ec.europa.eu/actions/staff-exchanges -> same | Staff Exchanges - Marie Skłodowska-Curie Actions
+200 https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships -> same | Postdoctoral Fellowships - Marie Skłodowska-Curie Actions
+200 https://marie-sklodowska-curie-actions.ec.europa.eu/actions/cofund -> same | COFUND - Marie Skłodowska-Curie Actions
+200 https://erc.europa.eu/apply-grant/starting-grant -> same | ERC Starting Grant - Funding Opportunities for Early-Career Researchers
+200 https://erc.europa.eu/apply-grant/consolidator-grant -> same | Consolidator Grant|ERC
+200 https://erc.europa.eu/apply-grant/proof-concept -> same | ERC Proof of Concept Grant: Bridging Research and Innovation
+200 https://erc.europa.eu/apply-grant/synergy-grant -> same | ERC Synergy Grant: Collaborative Research Funding Opportunities
+200 https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en -> same | EIC Pathfinder - European Innovation Council - European Commission
+200 https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en -> same | EIC Transition - European Innovation Council - European Commission
+200 https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en -> same | EIC Accelerator - European Innovation Council - European Commission
+200 https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/horizon -> same | EU Funding & Tenders Portal
+200 https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home -> same | EU Funding & Tenders Portal
+200 https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2 -> same | Key Action 2: Cooperation among organisations and institutions - Erasmus+
+200 https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/ -> same | Fellowships, grants and career support – Postdoctoral Fellowships – EMBO
+200 https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/ -> same | Fellowships, grants and career support – Scientific Exchange Grants – EMBO
+200 https://www.embo.org/funding/ -> same | EMBO – Funding
+404 https://www.nordforsk.org/funding
+404 https://www.vr.se/english/applying-for-funding/calls.html
+404 https://formas.se/en/start-page/applying-for-funding/calls-for-proposals.html
+404 https://forte.se/en/applying-for-grants/
+200 https://www.vinnova.se/en/apply-for-funding/ -> same | Apply for funding from Vinnova for your innovation project | Vinnova
+200 https://www.energimyndigheten.se/en/innovation/funding/ -> same | Energimyndigheten
+200 https://www.rj.se/en/funding/ -> same | Utlysningar RJ - Riksbankens Jubileumsfond
+200 https://strategiska.se/en/ -> same | Swedish Foundation for Strategic Research
+200 https://www.stint.se/en/ -> same | STINT - The Swedish Foundation for International Cooperation in Research and Higher…
+200 https://kaw.wallenberg.org/en/ -> https://kaw.wallenberg.org/en | Knut and Alice Wallenberg Foundation
+200 https://mmw.wallenberg.org/en -> same | Marianne and Marcus Wallenberg Foundation | Marianne and Marcus Wallenberg Foundation
+200 https://www.kva.se/en/ -> same | Welcome to the Royal Swedish Academy of Sciences
+200 https://www.swgc.org/ -> same | Wenner-Gren
+404 https://www.cancerfonden.se/en/research
+404 https://www.hjart-lungfonden.se/en/
+200 https://www.barncancerfonden.se/en/ -> same | Start
+200 https://www.hjarnfonden.se/en/ -> https://www.hjarnfonden.se/stod-oss/foretag/en-aktivitet-for-hjarnan/ | En aktivitet för hjärnan
+200 https://www.sls.se/english -> same | Sidan kunde inte hittas (404) - Svenska Läkaresällskapet
+200 https://www.letterstedtska.org/ -> same | Startsida - Letterstedtska föreningen
+200 https://www.carltryggersstiftelse.se/ -> same | Hem - Carl Tryggers Stiftelse
+200 https://www.uu.se/en/staff/gateway/research/current-calls -> same | Current calls – Research – Staff – Uppsala University
+200 https://www.cost.eu/funding/open-call/ -> https://www.cost.eu/open-call-2022-analysis/ | Open Call oc-2022-1 initial analysis - COST
+200 https://www.cost.eu/funding/stsm/ -> https://www.cost.eu/uploads/2020/10/STSM.png | 
+403 https://www.eurekanetwork.org/programmes-and-calls/eurostars/
+403 https://www.eurekanetwork.org/programmes-and-calls/
+403 https://interreg-baltic.eu/
+ERR https://interreg-nord.com/ URLError <urlopen error [Errno -2] Name or service not known>
+200 https://www.era4health.eu/ -> https://era4health.eu/ | ERA4Health Partnership
+200 https://www.biodiversa.eu/ -> same | Biodiversa +
+200 https://www.era-learn.eu/ -> same | Welcome to ERA-LEARN — ERA-LEARN
+200 https://www.chistera.eu/ -> same | CHIST-ERA | CHIST-ERA
+200 https://quantera.eu/ -> same | QuantERA
+404 https://www.hfsp.org/funding/hfsp-funding
+403 https://www.nordicinnovation.org/funding
+404 https://www.dfg.de/en/research-funding/funding-opportunities/programmes/international-collaboration-funding
+404 https://www.snf.ch/en/funding/international-cooperation
+200 https://www.ukri.org/apply-for-funding/ -> same | Apply for funding – UKRI
+200 https://eit.europa.eu/ -> https://www.eit.europa.eu/ | European Institute of Innovation & Technology (EIT) | EIT
+200 https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search -> same | EU Funding & Tenders Portal
+200 https://www.vr.se/english/applying-for-funding/calls/2026-11-11-grant-for-recruiting-international-visiting-researchers-to-sweden-2027.html -> same | Grant for recruiting international visiting researchers to Sweden 2027 - Swedish Research…
+200 https://www.vr.se/english/applying-for-funding/calls/2026-10-19-project-grant-for-international-research-collaboration-within-antimicrobial-resistance-eup-ohamr.html -> same | Project grant for international research collaboration within antimicrobial resistance…
+200 https://www.stint.se/en/funding/external-programmes/jsps-summer-program/ -> same | JSPS Summer Program - STINT
+200 https://www.fulbright.se/scholar-program/ -> same | Scholar Program
+200 https://www.fulbright.se/hildeman-fellowship/ -> same | Fulbright Hildeman Fellowship for Scandinavian Studies
+200 https://royalsociety.org/grants/newton-international/ -> same | Newton International Fellowships | Royal Society
+200 https://royalsociety.org/grants/application-dates/ -> same | Application dates | Royal Society
+200 https://www.hfsp.org/funding/hfsp-funding/research-grants -> same | Research Grants | Human Frontier Science Program
+200 https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships -> same | Postdoctoral Fellowships | Human Frontier Science Program
+410 https://casrai.org/guides/jsps-postdoctoral-fellowship
+200 https://www.jsps-sto.com/posdocshort-2-3-2-2/ -> same | Postdoctoral Fellowships Short-term Program – JSPS
+200 https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship -> same | Humboldt Research Fellowship
+200 https://www.alz.org/research/for_researchers/grants -> same | International Research Grant Program | Alzheimer's Association
+200 https://research.mit.edu/research-development/limited-submissions/schmidt-science-fellowship -> same | Schmidt Science Fellowship | MIT Office of the Vice President for Research
+200 https://www.templeton.org/grants/grant-calendar -> same | Grant Calendar
+200 https://gcgh.grandchallenges.org/grant-opportunities -> same | Grant Opportunities | Global Grand Challenges
+=== forte robots
+User-agent: *
+Disallow: /imagedescription.action2
+Disallow: /checkoutimages.action2
+Disallow: /mybookmarks/addbookmark.action2
+Disallow: /mybookmarks/removebookmark.action2
+Disallow: /*.html.printable
+Disallow: /*?contactPage=*
+Disallow: /*?contactUserId=*
+Disallow: /*?sv.state=*
+Disallow: /*?state=keepAlive
+Disallow: /*&state=keepAlive
+Disallow: /*?profiling=*
+Disallow: /*.pdf?properties=*
+Disallow: /*?addToCart=true
+Disallow: /*;jsessionid=*
+
+Sitemap: https://forte.se/sitemapindex.xml
+#
+# robots.txt
+#
+# This file is to prevent the crawling and indexing of certain parts
+# of your site by web crawlers and spiders run by sites like Yahoo!
+# and Google. By telling these "robots" where not to go on your site,
+# you save bandwidth and server resources.
+#
+# This file will be ignored unless it is at the root of your host:
+# Used:    http://example.com/robots.txt
+# Ignored: http://example.com/site/robots.txt
+#
+# For more information about the robots.txt standard, see:
+# http://www.robotstxt.org/robotstxt.html
+
+User-agent: *
+# CSS, JS, Images
+Allow: /core/*.css$
+Allow: /core/*.css?
+Allow: /core/*.js$
+Allow: /core/*.js?
+Allow: /core/*.gif
+Allow: /core/*.jpg
+Allow: /core/*.jpeg
+Allow: /core/*.png
+Allow: /core/*.svg
+Allow: /profiles/*.css$
+Allow: /profiles/*.css?
+Allow: /profiles/*.js$
+Allow: /profiles/*.js?
+Allow: /profiles/*.gif
+Allow: /profiles/*.jpg
+Allow: /profiles/*.jpeg
+Allow: /profiles/*.png
+Allow: /profiles/*.svg
+
+# Directories
+Disallow: /core/
+Disallow: /profiles/
+# Files
+Disallow: /README.txt
+Disallow: /web.config
+# Paths (clean URLs)
+Disallow: /admin/
+Disallow: /comment/reply/
+Disallow: /filter/tips
+Disallow: /node/add/
+Disallow: */delete
+Disallow: */edit
+Disallow: */revisions
+Disallow: */translations
+Disallow: */quick_clone
+Disallow: /user/*
+Disallow: /my/*
+Disallow: /extranet/*
+# Paths (no clean URLs)
+Disallow: /index.php/admin/
+Disallow: /index.php/comment/reply/
+Disallow: /index.php/filter/tips
+
+=== chronicle pages
+1 20 ['Fri, 25 Dec 2026 08:36:52 -0500'] ['Wed, 16 Dec 2026 05:00:00 -0500']
+2 20 ['Fri, 25 Dec 2026 08:36:52 -0500'] ['Tue, 22 Dec 2026 17:06:00 -0500']
+3 20 ['Fri, 25 Dec 2026 08:36:53 -0500'] ['Wed, 25 Nov 2026 19:47:18 -0500']
+4 20 ['Fri, 25 Dec 2026 08:36:53 -0500'] ['Tue, 10 Nov 2026 00:18:39 -0500']
+5 20 ['Fri, 25 Dec 2026 08:36:54 -0500'] ['Fri, 06 Nov 2026 05:00:00 -0500']
+6 20 ['Fri, 25 Dec 2026 08:36:54 -0500'] ['Fri, 06 Nov 2026 05:00:00 -0500']
+7 20 ['Fri, 25 Dec 2026 08:36:55 -0500'] ['Tue, 01 Dec 2026 05:00:00 -0500']
+8 20 ['Fri, 25 Dec 2026 08:36:55 -0500'] ['Thu, 05 Nov 2026 21:09:00 -0500']
+9 20 ['Fri, 25 Dec 2026 08:36:56 -0500'] ['Tue, 08 Dec 2026 05:00:00 -0500']
+10 20 ['Fri, 25 Dec 2026 08:36:57 -0500'] ['Tue, 24 Nov 2026 05:00:00 -0500']
+11 20 ['Fri, 25 Dec 2026 08:36:57 -0500'] ['Tue, 15 Dec 2026 05:00:00 -0500']
+12 20 ['Fri, 25 Dec 2026 08:36:58 -0500'] ['Tue, 02 Jan 2024 05:00:00 -0500']
+13 20 ['Fri, 25 Dec 2026 08:36:58 -0500'] ['Tue, 08 Dec 2026 16:15:00 -0500']
+14 20 ['Fri, 25 Dec 2026 08:36:59 -0500'] ['Fri, 04 Dec 2026 05:00:00 -0500']
+15 20 ['Fri, 25 Dec 2026 08:36:59 -0500'] ['Thu, 08 Oct 2026 04:00:00 -0500']
