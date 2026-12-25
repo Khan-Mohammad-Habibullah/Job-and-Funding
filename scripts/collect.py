@@ -6,6 +6,7 @@ Writes data/auto.json.
 """
 import datetime as dt
 import email.utils
+import gzip
 import html
 import json
 import os
@@ -21,6 +22,7 @@ UA = "Mozilla/5.0 (compatible; open-calls-tracker/1.0; +https://github.com/Khan-
 TODAY = dt.date.today()
 OUT = "data/auto.json"
 CACHE = "data/grantsgov_cache.json"
+FIRST = "data/first_seen.json"
 
 
 def fetch(url, data=None, headers=None, timeout=60, tries=2):
@@ -32,10 +34,10 @@ def fetch(url, data=None, headers=None, timeout=60, tries=2):
         except Exception:
             if attempt == tries - 1:
                 raise
-            time.sleep(5)
+            time.sleep(5 * 3 ** attempt)
 
 
-ROBOTS = {}
+ROBOTS, ROBOTS_DOWN = {}, set()
 
 
 def allowed(url):
@@ -43,10 +45,13 @@ def allowed(url):
     u = urllib.parse.urlsplit(url)
     if u.netloc not in ROBOTS:
         try:
-            text = fetch(f"{u.scheme}://{u.netloc}/robots.txt", tries=2)
+            text = fetch(f"{u.scheme}://{u.netloc}/robots.txt", tries=4)
         except urllib.error.HTTPError as e:
-            text = "" if 400 <= e.code < 500 else "User-agent: *\nDisallow: /"
+            text = "" if 400 <= e.code < 500 else None
         except Exception:
+            text = None
+        if text is None:
+            ROBOTS_DOWN.add(u.netloc)
             text = "User-agent: *\nDisallow: /"
         groups, agents, in_rules = {}, [], False
         for line in text.splitlines():
@@ -78,7 +83,8 @@ def allowed(url):
 
 def get_page(url, **kw):
     if not allowed(url):
-        raise RuntimeError("robots.txt does not allow this page")
+        down = urllib.parse.urlsplit(url).netloc in ROBOTS_DOWN
+        raise RuntimeError("site did not answer when asked for its robots.txt" if down else "robots.txt does not allow this page")
     return fetch(url, **kw)
 
 
@@ -204,7 +210,8 @@ def job(deadline, country, institution, title, detail, url, source, posted=None,
 def madgex(name, base):
     rows, seen = [], set()
     for kw in ("assistant professor", "tenure track"):
-        for page in range(1, 11):
+        stale = 0
+        for page in range(1, 16):
             url = f"{base}?{urllib.parse.urlencode({'keywords': kw, 'page': page})}"
             items = re.findall(r"<item[ >].*?</item>", get_page(url), re.S)
             new = 0
@@ -232,7 +239,8 @@ def madgex(name, base):
                     continue
                 rows.append(job(None, country_of(location), employer, title, body, link, name, posted))
             time.sleep(1)
-            if not new:
+            stale = 0 if new else stale + 1
+            if not items or stale == 2:
                 break
     return rows
 
@@ -407,7 +415,7 @@ def eu_portal():
         body = "".join(f'--{b}\r\nContent-Disposition: form-data; name="{n}"; filename="blob"\r\nContent-Type: application/json\r\n\r\n{json.dumps(v)}\r\n'
                        for n, v in (("query", query), ("languages", ["en"]), ("sort", {"field": "deadlineDate", "order": "DESC"})))
         d = json.loads(fetch(f"https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=100&pageNumber={page}",
-                             (body + f"--{b}--\r\n").encode(), {"Content-Type": f"multipart/form-data; boundary={b}"}))
+                             (body + f"--{b}--\r\n").encode(), {"Content-Type": f"multipart/form-data; boundary={b}"}, tries=4))
         total = d["totalResults"]
         for r in d["results"]:
             m = r.get("metadata", {})
@@ -486,6 +494,126 @@ def sitevision(funder, url, host):
 
 def forte():
     return sitevision("Forte", "https://forte.se/en/funding/funding-opportunities", "https://forte.se")
+
+
+def swedish(funder, title, deadline, opens, why, url, region="se", context="", status=""):
+    return call(funder, title, deadline, "Nordic research grant" if funder.startswith("Nord") else "Swedish research grant",
+                clean(why, 220) or "See call page.", url, f"{funder} website", region, status, opens, context)
+
+
+def day(text, year=None):
+    """'09 March 2027', or '03 February' with the year taken from elsewhere."""
+    return parse_date(text) or (parse_date(f"{text.strip()} {year}") if year else None)
+
+
+def vr():
+    """The Swedish Research Council's feed lists its calls; the dates are on each call's page."""
+    feed = get_page("https://www.vr.se/4.4f3e672a18df2c1c2d21dbef/12.4f3e672a18df2c1c2d21dbff.portlet?state=rss&sv.contenttype=text/xml;charset=UTF-8")
+    rows, items = [], re.findall(r"<item>.*?</item>", feed, re.S)
+    for it in items:
+        tag = lambda t: clean((re.search(rf"<{t}>(.*?)</{t}>", it, re.S) or [0, ""])[1])
+        if tag("status").lower().startswith("closed") or not tag("link"):
+            continue
+        t = get_page(tag("link"))
+        time.sleep(1)
+        span = clean((re.search(r'class="vignetteTag">(.*?)</p>', t, re.S) or [0, ""])[1])
+        first, _, last = span.partition(" - ")
+        closes = parse_date(last)
+        opens = day(first, closes.year) if closes else None
+        if opens and closes and opens > closes:
+            opens = opens.replace(year=closes.year - 1)
+        if closes and closes < TODAY:
+            continue
+        rows.append(swedish("Swedish Research Council (VR)", tag("title"), closes, opens, tag("description"), tag("link"),
+                            context=tag("searchedBy"), status="" if closes else "Dates not yet published."))
+    if not items:
+        raise RuntimeError("the feed is empty")
+    return rows
+
+
+def formas():
+    """Call pages are listed in the Formas sitemap; only those published in the last 14 months are read."""
+    if not allowed("https://formas.se/sitemap1.xml.gz"):
+        raise RuntimeError("robots.txt could not be read or does not allow this page")
+    with urllib.request.urlopen(urllib.request.Request("https://formas.se/sitemap1.xml.gz", headers={"User-Agent": UA}), timeout=60) as r:
+        raw = r.read()
+    index = (gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw).decode("utf-8", "replace")
+    pages = [(parse_date(d), u) for u, d in re.findall(r"<loc>(https://formas\.se/en/[^<]*/calls/(20\d\d-\d\d-\d\d)-[^/<]+\.html)</loc>", index)]
+    if not pages:
+        raise RuntimeError("no call pages in the sitemap")
+    rows = []
+    for published, url in pages:
+        if not published or (TODAY - published).days > 425:
+            continue
+        t = get_page(url)
+        time.sleep(1)
+        text = clean(re.sub(r"<(script|style)\b.*?</\1>", " ", t, flags=re.S))
+        closes = parse_date((re.search(r"Last day of application:\s*(\d{4}-\d\d-\d\d)", text) or [0, ""])[1])
+        if not closes or closes < TODAY:
+            continue
+        opens = parse_date((re.search(r"Open for applying:\s*(\d{4}-\d\d-\d\d)", text) or [0, ""])[1])
+        title = clean((re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S) or [0, ""])[1])
+        about = (re.search(r"WHAT CAN YOU APPLY FOR\?\s*(.*?)\s*WHO CAN APPLY", text, re.S | re.I) or [0, ""])[1]
+        who = (re.search(r"WHO CAN APPLY\?\s*(.*?)\s*HOW MUCH", text, re.S | re.I) or [0, ""])[1]
+        rows.append(swedish("Formas", title, closes, opens, about, url, context=who,
+                            status="Dates are preliminary." if re.search(r"dates for the call for proposals are (tentative|preliminary)", text) else ""))
+    return rows
+
+
+def nordic(funder, listing):
+    """NordForsk and Nordic Innovation use the same page layout: a 'Deadline dd.mm.yyyy' tag next to each title."""
+    t, rows, found = get_page(listing), [], 0
+    for m in re.finditer(r"Deadline\s+(\d{1,2}\.\d{1,2}\.\d{4})", t):
+        found += 1
+        closes = parse_date(m.group(1))
+        near = t[max(0, m.start() - 900):m.end() + 900]
+        links = [(abs(x.start() - min(900, m.start())), x) for x in re.finditer(r'<h4><a href="([^"]+)"[^>]*>(.*?)</a>', near, re.S)]
+        if not links or not closes or closes < TODAY:
+            continue
+        x = min(links, key=lambda v: v[0])[1]
+        teaser = re.search(r'<p class="(?:related|teaser)__te(?:aser|xt)">(.*?)</p>', t[m.end():m.end() + 2500], re.S)
+        url = urllib.parse.urljoin(listing, x.group(1))
+        if url not in {r["url"] for r in rows}:
+            rows.append(swedish(funder, x.group(2), closes, None, teaser.group(1) if teaser else "", url))
+    if not found:
+        raise RuntimeError("no deadlines found; page layout may have changed")
+    return rows
+
+
+def stint():
+    t = get_page("https://www.stint.se/en/")
+    found = re.findall(r'<li><a href="([^"]+)"[^>]*>([^<]+)<(?:(?!</li>).)*?Last day to apply:\s*(\d{4}-\d\d-\d\d)', t, re.S)
+    if "stint-scholarships-list" not in t:
+        raise RuntimeError("call list not found; page layout may have changed")
+    return [swedish("STINT", name, parse_date(d), None, "International cooperation in research and higher education.", url)
+            for url, name, d in dict((x[0], x) for x in found).values() if parse_date(d) >= TODAY]
+
+
+def ssf():
+    t = get_page("https://strategiska.se/en/call-for-proposals/")
+    items = re.findall(r'<a class="archive--link" href="([^"]+)">.*?<h2>(.*?)</h2>\s*(?:<p>(.*?)</p>)?.*?Last date for applications\s*([^<,]+)', t, re.S)
+    if "archive--link" not in t:
+        raise RuntimeError("call list not found; page layout may have changed")
+    return [swedish("Swedish Foundation for Strategic Research (SSF)", name, parse_date(d), None, about, url)
+            for url, name, about, d in items if parse_date(d) and parse_date(d) >= TODAY]
+
+
+def wallenberg():
+    t = get_page("https://kaw.wallenberg.org/en/funding-guide/calls")
+    rows, found = [], 0
+    for m in re.finditer(r'pretty-date__day">\s*(\d+)\s*</div>\s*<div class="pretty-date__month">\s*(\w+)\s*<span class="pretty-date__year">\s*(\d{4})', t):
+        found += 1
+        closes = parse_date(" ".join(m.groups()))
+        link = re.search(r'href="(/en/calls/([^"]+))"', t[m.end():m.end() + 900])
+        if not link or not closes or closes < TODAY:
+            continue
+        heads = re.findall(r"<h[2-4][^>]*>(.*?)</h[2-4]>", t[max(0, m.start() - 4000):m.start()], re.S)
+        title = clean(heads[-1]) if heads else ""
+        rows.append(swedish("Knut and Alice Wallenberg Foundation", title or link.group(2).replace("-", " ").capitalize(), closes, None, "",
+                            "https://kaw.wallenberg.org" + link.group(1)))
+    if not found:
+        raise RuntimeError("no deadlines found; page layout may have changed")
+    return rows
 
 
 FOREIGN = re.compile(r"non-domestic \(non-U\.?S\.?\) entities \(foreign (organizations|institutions)\)|foreign (organizations|institutions)[^.;]{0,40}\b(are|is) eligible", re.I)
@@ -578,6 +706,13 @@ FUNDING_SOURCES = {
     "EU Funding & Tenders Portal": eu_portal,
     "Vinnova": vinnova,
     "Forte": forte,
+    "Swedish Research Council": vr,
+    "Formas": formas,
+    "NordForsk": lambda: nordic("NordForsk", "https://www.nordforsk.org/calls"),
+    "Nordic Innovation": lambda: nordic("Nordic Innovation", "https://www.nordicinnovation.org/funding-opportunities"),
+    "STINT": stint,
+    "Swedish Foundation for Strategic Research": ssf,
+    "Knut and Alice Wallenberg Foundation": wallenberg,
     "Grants.gov (US)": grantsgov,
 }
 
@@ -588,6 +723,10 @@ def main():
         old = json.load(open(OUT))
     except (OSError, ValueError):
         old = {}
+    try:
+        first = json.load(open(FIRST))
+    except (OSError, ValueError):
+        first = {}
     result = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "sources": [], "jobs": [], "funding": []}
     for kind, sources in (("jobs", JOB_SOURCES), ("funding", FUNDING_SOURCES)):
         before = {(r["feed"], r["url"], r["title"]): r["seen"] for r in old.get(kind, [])}
@@ -597,7 +736,7 @@ def main():
                 rows, ok, error = fn(), True, ""
                 for r in rows:
                     r["feed"] = name
-                    r["seen"] = before.get((name, r["url"], r["title"]), iso(TODAY))
+                    r["seen"] = min(before.get((name, r["url"], r["title"]), iso(TODAY)), first.get(r["url"], iso(TODAY)))
             except Exception as e:
                 rows = [r for r in old.get(kind, []) if r["feed"] == name and (parse_date(r["deadline"]) or TODAY) >= TODAY]
                 ok, error = False, f"{type(e).__name__}: {e}"[:200]
@@ -616,6 +755,9 @@ def main():
     result["jobs"] = sorted(add_deadlines(jobs), key=order)
     result["funding"] = sorted(result["funding"], key=order)
     result["europe"] = sorted(EUROPE)
+    first.update({r["url"]: min(r["seen"], first.get(r["url"], r["seen"])) for k in ("jobs", "funding") for r in result[k]})
+    oldest = iso(TODAY - dt.timedelta(days=400))
+    json.dump({u: d for u, d in first.items() if d >= oldest}, open(FIRST, "w"), indent=0, sort_keys=True)
     with open(OUT, "w") as f:
         json.dump(result, f, ensure_ascii=False, indent=0)
     if not any(s["ok"] for s in result["sources"]):

@@ -1,18 +1,16 @@
-import importlib.util, re, gzip, urllib.request, time
+import importlib.util, time, urllib.request
 spec = importlib.util.spec_from_file_location("c", "scripts/collect.py"); c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
-raw = urllib.request.urlopen(urllib.request.Request("https://formas.se/sitemap1.xml.gz", headers={"User-Agent": c.UA}), timeout=60).read()
-t = (gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw).decode("utf-8", "replace")
-u = re.findall(r"<loc>([^<]+)</loc>", t); print(len(u))
-calls = [x for x in u if re.search(r"/calls/20\d\d-", x)]; print(len(calls)); print("\n".join(sorted(calls, key=lambda x: re.search(r"/calls/(20\S{8})", x).group(1))[-25:]))
-sq = lambda s: re.sub(r"\s+", " ", s)
-for x in ["https://formas.se/en/start-page/apply-for-funding/all-calls/calls/2026-12-04-career-grant-for-early-career-researchers.html"] + sorted([y for y in calls if "/en/" in y], key=lambda x: re.search(r"/calls/(20\S{8})", x).group(1))[-2:]:
-    p = c.get_page(x); m = re.search(r"<main.*?</main>", p, re.S) or re.search(r"<body.*", p, re.S)
-    print("==", x); print(c.clean(re.sub(r"<(script|style).*?</\1>", " ", m.group(0), flags=re.S))[:1800])
-for x in ["https://www.vr.se/english/applying-for-funding/calls/2026-11-11-starting-grant-within-natural-and-engineering-sciences.html",
-          "https://www.vr.se/english/applying-for-funding/calls/2026-10-19-project-grant-for-international-research-collaboration-within-antimicrobial-resistance-eup-ohamr.html",
-          "https://www.vr.se/english/applying-for-funding/calls/2026-11-11-research-project-grant-within-humanities-and-social-sciences.html"]:
-    p = c.get_page(x); i = p.find("<h1"); print("==", x); print(sq(p[i-1200:i+900])); time.sleep(1)
-for x in ["https://kaw.wallenberg.org/en/funding-guide/calls"]:
-    p = c.get_page(x)
-    print(sq(c.clean(re.search(r"<main.*?</main>", p, re.S).group(0)))[:3000])
-    i = p.find("pretty-date__day"); print(sq(p[i-2600:i+900]))
+for n in ("Swedish Research Council", "Formas", "NordForsk", "Nordic Innovation", "STINT", "Swedish Foundation for Strategic Research", "Knut and Alice Wallenberg Foundation", "Forte"):
+    t0 = time.time()
+    try: rows, e = c.FUNDING_SOURCES[n](), ""
+    except Exception as x: rows, e = [], repr(x)
+    print(f"## {n}: {len(rows)} {e} ({time.time()-t0:.0f}s)")
+    for r in rows: print("|".join([r["deadline"], r["fit"], r["title"][:110], r["note"][45:], r["url"], r["why"][:90]]))
+rows = c.madgex("Chronicle of Higher Education", "https://jobs.chronicle.com/jobsrss/"); print("chronicle", len(rows))
+for u in ["https://www.nordforsk.org/calls", "https://www.vr.se/english/applying-for-funding/calls-and-decisions.html", "https://formas.se/en/start-page/apply-for-funding/all-calls.html", "https://forte.se/en/funding/funding-opportunities",
+          "https://www.cancerfonden.se/forskning", "https://www.cancerfonden.se/for-forskare", "https://www.hjart-lungfonden.se/forskning/", "https://www.hjart-lungfonden.se/for-forskare/", "https://www.hjarnfonden.se/forskning/for-forskare/", "https://www.sls.se/vetenskap/sok-anslag",
+          "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/", "https://www.cost.eu/funding/", "https://www.interregaurora.eu/", "https://www.dfg.de/en/research-funding/funding-opportunities/funding", "https://www.snf.ch/en/bdZnPuKZmtIoMs84/page/funding/international",
+          "https://www.nordicinnovation.org/funding-opportunities", "https://www.jsps-sto.com/", "https://www.jsps.go.jp/english/e-fellow/", "https://www.stint.se/en/funding/external-programmes/jsps-postdoctoral-fellowship-program/", "https://www.kva.se/en/research-funding/"]:
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": c.UA}), timeout=40) as r: print(r.status, u, r.geturl() if r.geturl() != u else "")
+    except Exception as e: print("ERR", u, e)
