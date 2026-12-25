@@ -390,7 +390,7 @@ def econjobmarket():
 
 
 # ---------------------------------------------------------------- funding
-EARLY = re.compile(r"early[\s-]career|early[\s-]stage|post-?doc|starting grant|junior researcher|fellowship|young|career[\s-]start", re.I)
+EARLY = re.compile(r"early[\s-]career|early[\s-]stage|post[\s-]?doc|starting grant|junior researcher|newly qualified|fellowship|young|career[\s-]start", re.I)
 
 
 def call(funder, title, deadline, kind, why, url, source, region, status="", opens=None, context=""):
@@ -525,7 +525,7 @@ def vr():
         if closes and closes < TODAY:
             continue
         rows.append(swedish("Swedish Research Council (VR)", tag("title"), closes, opens, tag("description"), tag("link"),
-                            context=tag("searchedBy"), status="" if closes else "Dates not yet published."))
+                            context=tag("description"), status="" if closes else "Dates not yet published."))
     if not items:
         raise RuntimeError("the feed is empty")
     return rows
@@ -594,7 +594,7 @@ def ssf():
     items = re.findall(r'<a class="archive--link" href="([^"]+)">.*?<h2>(.*?)</h2>\s*(?:<p>(.*?)</p>)?.*?Last date for applications\s*([^<,]+)', t, re.S)
     if "archive--link" not in t:
         raise RuntimeError("call list not found; page layout may have changed")
-    return [swedish("Swedish Foundation for Strategic Research (SSF)", name, parse_date(d), None, about, url)
+    return [swedish("Swedish Foundation for Strategic Research (SSF)", name, parse_date(d), None, re.sub(r"^\s*he Found", "The Found", about), url)
             for url, name, about, d in items if parse_date(d) and parse_date(d) >= TODAY]
 
 
