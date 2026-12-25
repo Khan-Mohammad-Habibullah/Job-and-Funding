@@ -1,55 +1,22 @@
-
-OK https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/ 210459
-   .. pporting internationally mobile postdoctoral researchers in Europe and around the world Check eligibility Apply Applications accepted throughout the year (next cutoff date – hard deadline: Friday 22 January 2027, 14:00 CET) MENU MENU Benefits Eligibility Application Selection Research Integrity FAQs Related links EMBC Member
-   .. nally mobile postdoctoral researchers in Europe and around the world Check eligibility Apply Applications accepted throughout the year (next cutoff date – hard deadline: Friday 22 January 2027, 14:00 CET) MENU MENU Benefits Eligibility Application Selection Research Integrity FAQs Related links EMBC Member States EMBO Fellows 
-   .. toral researchers in Europe and around the world Check eligibility Apply Applications accepted throughout the year (next cutoff date – hard deadline: Friday 22 January 2027, 14:00 CET) MENU MENU Benefits Eligibility Application Selection Research Integrity FAQs Related links EMBC Member States EMBO Fellows EMBO Fellowship Com
-   .. Eligibility Application Selection Research Integrity FAQs IMPORTANT: Effective from the Autumn 2027 selection round (i.e., for all applications submitted after January 22, 2027, 14:00 CET), re-applications will no longer be permitted. After January 22, applicants may submit only one EMBO Fellowship Proposal: r esearchers who 
-
-OK https://brancoweissfellowship.org/ 163050
-   .. l sciences, engineering, social sciences, and humanities) may apply. Those in current postdoctoral positions are also eligible. The registration portal for the 2027 fellowship intake is now open and will close on January 15, 2027, 5 p.m. CET. To avoid server overload, please submit your application at least 1 to 2 days bef
-   .. ies) may apply. Those in current postdoctoral positions are also eligible. The registration portal for the 2027 fellowship intake is now open and will close on January 15, 2027, 5 p.m. CET. To avoid server overload, please submit your application at least 1 to 2 days before the deadline. Read all about eligibility for the fel
-   .. ly. Those in current postdoctoral positions are also eligible. The registration portal for the 2027 fellowship intake is now open and will close on January 15, 2027, 5 p.m. CET. To avoid server overload, please submit your application at least 1 to 2 days before the deadline. Read all about eligibility for the fellowship h
-   .. hip intake is now open and will close on January 15, 2027, 5 p.m. CET. To avoid server overload, please submit your application at least 1 to 2 days before the deadline. Read all about eligibility for the fellowship here . Latest News Branco Weiss alumnus Xavier Dumusque awarded ERC Synergy Grant 25.11.2026 09:01 Branco Weiss 
-
-ERR https://brancoweissfellowship.org/fellowship.html HTTPError HTTP Error 404: Not Found
-
-ERR https://phdfinder.com/2026/12/17/netherlands-faculty-positions-in-software-engineering-at-tu-e/ HTTPError HTTP Error 403: Forbidden
-
-ERR https://phdfinder.com/2026/12/17/netherlands-faculty-positions-in-software-engineering-at-tu-e/ HTTPError HTTP Error 403: Forbidden
-[]
-
-OK https://freehire.me/jobs/tenure-track-assistant-professor-in-computer-science-technical-university-of-denmark-wzllbzjq 108950
-   ..  find useful information on working in Denmark and at DTU at DTU – Moving to Denmark. Application procedure Please submit your online application no later than 7 February 2027 (23:59 Danish time) . Based on the collective agreement with the Danish Confederation of Professional Associations Skills AI ? Computer Vision ? Embedded 
-
-ERR https://www.informatics-europe.org/services/informatics-job-platform/item/assistant-professor-in-computer-science-at-aalto-university.html RuntimeError site did not answer when asked for its robots.txt
-
-OK https://www.egu.eu/jobs/8894/ 54090
-   .. ce and Society (GS) Geosciences Instrumentation and Data Systems (GI) Type Full time Level Experienced Salary Open Preferred education PhD Application deadline 26 January 2027 Posted 14 December 2026 Job description Tenure-track Assistant Professor or Associate Professor of GIS/ Geoinformatics Department of Geosciences and Natur
-   .. ualifications according to university guidelines Complete publication list Separate reprints of 5 particularly relevant papers The deadline for applications is 26 January 2027, 23:59 GMT +1. After the expiry of the deadline for applications, the authorized recruitment manager selects applicants for assessment on the advice of th
-
-OK https://akadeus.com/announcement/10023 37251
-   ..  reject your application without further notice. Applications received after the deadline will neither be considered nor evaluated. The application deadline is February 15, 2027 at 11.59 PM/23.59 (CET/CEST) If you experience technical problems, please contact hcm-support@sdu.dk . About SDU SDU is committed to fostering a diverse 
-
-OK https://careers.nus.edu.sg/job/Assistant-Professor%2C-School-of-Computing/30627-en_GB 39883
-
-ERR https://academicjobsonline.org/ajo/PennState/CSE/TT RuntimeError site did not answer when asked for its robots.txt
-
-OK https://cscan-infocan.ca/?post_type=job_listing 12048
-  pages [] feeds []
-
-OK https://cscan-infocan.ca/?feed=job_feed 12040
-<!DOCTYPE html> <html lang="en"> <head> <meta charset="utf8"> <meta name="viewport" content="width=device-width,initial-scale=1.0"> <script nonce="1feCoEJA4UEiHg9f2B0eEQ=="> (function(){ setTimeout(function(){ window.location.reload(); }, 5000); }()) </script> <link rel="icon" href="data:,"> <title>One moment, please...</title> <style nonce="1feCoEJA4UEiHg9f2B0eEQ=="> .spinner { -webkit-animation: spin 1s ease-out; animation: spin 1s ease-out; } @keyframes spin { 0% { -webkit-transform: rotate(0deg); -moz-transform: rotate(0deg); -ms-transform: rotate(0deg); -o-transform: rotate(0deg); transform: rotate(0deg); } 100% { -webkit-transform: rotate(360deg); -moz-transform: rotate(360deg); -ms-transform: rotate(360deg); -o-transform: rotate(360deg); transform: rotate(360deg); } } #outer-container { text-align: center; } #container { display: inline-block; height: 100px; } #text { float: left; height: 100px; line-height: 100px; font-size: 3rem; font-family: "Montserrat", sans-serif; font-optical-sizing: auto; font-weight: 400; font-style: normal; padding: 0 .4em 0 .2em; letter-spacing: 0.06em; color: rgba(38, 122, 72, 0.86); } @media (min-height: 180px) { #outer-container { margin-top: 0; } } @media (min-height: 360px) { #outer-container { margin-top: 5%; } } @media (min-height: 540px) { #outer-container { margin-top: 10%; } } @media (min-height: 720px) { #outer-container { margin-top: 20%; } } @media (min-width: 1450px) { .throbber { width: 90px; height: 90px; float: left; padding: 5px 0 5px 5px; opacity: 0.86; } #container { display: inline-block; border: 3px solid rgb(38, 122, 72, 0.86); border-radius: 51px; height: 100px; } } </style> </head> <body> <div id="outer-container"> <div id="container"> <div class="throbber"> <svg class="spinner" width="90px" height="90px" viewB 0
-
-OK https://cscan-infocan.ca/job/university-of-alberta-168-tenure-track-position-in-computer-systems-for-ai-and-high-performance-computing/ 12098
-
-OK https://cscan-infocan.ca/job/university-of-alberta-168-tenure-track-position-in-ai-for-health/ 12057
-
-ERR https://www.informatics-europe.org/services/informatics-job-platform.html RuntimeError site did not answer when asked for its robots.txt
-  items 0
-
-
-ERR https://academicjobsonline.org/ajo?joblist-0-0-0-0---0-p-- RuntimeError site did not answer when asked for its robots.txt
-
-
-ERR https://academicjobsonline.org/robots.txt RuntimeError site did not answer when asked for its robots.txt
-
+Technical University of Denmark | Tenure Track Researcher in Geodesy | https://www.jobs.ac.uk/job/DTY429/tenure-track-researcher-in-geodesy | country ['"Denmark"'] | through ['2026-12-31T00:00:00+00:00']
+    y and Earth Observation division at DTU Space"}},"jobLocation":[{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Lyngby","addressCountry":"Denmark"}}]}</script> <div class="grid grid__2-col grid__2-col--left grid__2-col--large-right ie11-min-width" style="display: -ms-grid; -ms-grid-columns: 8fr 3fr;"> <div class="sub-grid column-1 edge-span-2-mobile" style="display: -ms-grid"> <a style=" display:none;" id="returntosearch" class="row-1" href=""> <i class="fa fa-chevron-left">&nbsp;</i> B
+   L  <tr> <th class="j-advert-details__table-header">Location:</th> <td> Lyngby - Denmark </td> </tr> <tr> <th class="j-advert-details__table-header">Salary:</th> 
+The University of Hong Kong | Tenure-Track Professor/Associate Professor/Assista | https://www.jobs.ac.uk/job/DTY537/tenure-track-professor-associate-professor-assistant-professor-in-pharmacology-and-pharmacy | country ['"Hong Kong"'] | through ['2026-12-31T00:00:00+00:00']
+Durham University | Assistant Professor | https://www.jobs.ac.uk/job/DUB272/assistant-professor | country ['"United Kingdom"'] | through ['2027-01-08T00:00:00+00:00']
+Frankfurt School of Finance & Management | Assistant Professor of Philosophy | https://www.jobs.ac.uk/job/DTV704/assistant-professor-of-philosophy | country ['"Germany"'] | through ['2027-01-15T00:00:00+00:00']
+Stockholm School of Economics | Assistant or Associate Professor Faculty Position  | https://www.jobs.ac.uk/job/DTZ934/assistant-or-associate-professor-faculty-position-in-public-management-public-administration | country ['"Sweden"'] | through ['2027-01-19T00:00:00+00:00']
+University of Nottingham Ningbo China | Associate Professor / Assistant Professor (Teachin | https://www.jobs.ac.uk/job/DUB638/associate-professor-assistant-professor-teaching-and-learning-in-pharmacology | country [] | through []
+University of Nottingham Ningbo China | Associate Professor / Assistant Professor in Pharm | https://www.jobs.ac.uk/job/DUB631/associate-professor-assistant-professor-in-pharmacology | country [] | through []
+The Chinese University of Hong Kong | Associate Professor/ Assistant Professor in Compar | https://www.jobs.ac.uk/job/DTW167/associate-professor-assistant-professor-in-comparative-politics | country ['"Hong Kong"'] | through ['2027-02-02T00:00:00+00:00']
+The Chinese University of Hong Kong | Associate Professor/ Assistant Professor in Develo | https://www.jobs.ac.uk/job/DTW166/associate-professor-assistant-professor-in-development-studies-and-sustainability | country ['"Hong Kong"'] | through ['2027-02-02T00:00:00+00:00']
+The Chinese University of Hong Kong | Associate Professor/ Assistant Professor in Public | https://www.jobs.ac.uk/job/DTW169/associate-professor-assistant-professor-in-public-policy-and-public-administration | country ['"Hong Kong"'] | through ['2027-02-02T00:00:00+00:00']
+Zhejiang University-University of Edinburgh Institute (ZJU-UoE) | Faculty Position in Biomedical Sciences / Biomedic | https://www.jobs.ac.uk/job/DTV960/faculty-position-in-biomedical-sciences-biomedical-informatics-intelligent-healthcare | country ['"China"'] | through ['2027-02-02T00:00:00+00:00']
+The Chinese University of Hong Kong | Professor/ Associate Professor/ Assistant Professo | https://www.jobs.ac.uk/job/DTW155/professor-associate-professor-assistant-professor-in-international-relations | country ['"Hong Kong"'] | through ['2027-02-02T00:00:00+00:00']
+University of Cambridge | Assistant Professor of Eighteenth-Century European | https://www.jobs.ac.uk/job/DUB827/assistant-professor-of-eighteenth-century-european-history | country ['"United Kingdom"'] | through ['2027-02-07T00:00:00+00:00']
+Technical University of Denmark | Tenure Track Assistant Professor in Computer Scien | https://www.jobs.ac.uk/job/DTX973/tenure-track-assistant-professor-in-computer-science | country ['"Denmark"'] | through ['2027-02-07T00:00:00+00:00']
+Imperial College London | Assistant Professor / Associate Professor/ Profess | https://www.jobs.ac.uk/job/DUA083/assistant-professor-associate-professor-professor-chair-department-of-earth-science-and-engineering-preferred-appointment-at-associate-professor-level | country ['"United Kingdom"'] | through ['2027-02-12T00:00:00+00:00']
+Kyiv School of Economics | Professor (Tenure Track) in Mathematics or Mathema | https://www.jobs.ac.uk/job/DTY017/professor-tenure-track-in-mathematics-or-mathematical-physics | country ['"Ukraine"'] | through ['2027-02-14T00:00:00+00:00']
+University of Calgary | Assistant Professor of Architecture (Building Enve | https://www.jobs.ac.uk/job/DUA879/assistant-professor-of-architecture-building-envelope-design-performance-and-construction | country ['"Canada"'] | through ['2027-02-19T00:00:00+00:00']
+University of Calgary | Assistant Professor of Architecture (History and T | https://www.jobs.ac.uk/job/DUA885/assistant-professor-of-architecture-history-and-theory | country ['"Canada"'] | through ['2027-02-19T00:00:00+00:00']
+Xi'an Jiaotong - Liverpool University | Faculty Position in Quantum Science and Technology | https://www.jobs.ac.uk/job/DUB866/faculty-position-in-quantum-science-and-technology-full-rank | country [] | through []
+The University of Hong Kong | Tenure-track Professor / Associate Professor / Ass | https://www.jobs.ac.uk/job/DTX226/tenure-track-professor-associate-professor-assistant-professor | country ['"Hong Kong"'] | through ['2027-05-31T00:00:00+00:00']
