@@ -1,18 +1,18 @@
 {
-"updated": "2026-12-29T12:41:12Z",
+"updated": "2026-12-30T11:56:41Z",
 "sources": [
 {
 "name": "EURAXESS",
 "kind": "jobs",
-"ok": true,
+"ok": false,
 "count": 6,
-"error": ""
+"error": "RuntimeError: robots.txt does not allow this page"
 },
 {
 "name": "jobs.ac.uk",
 "kind": "jobs",
 "ok": true,
-"count": 20,
+"count": 21,
 "error": ""
 },
 {
@@ -33,28 +33,28 @@
 "name": "EconJobMarket",
 "kind": "jobs",
 "ok": true,
-"count": 60,
+"count": 59,
 "error": ""
 },
 {
 "name": "Science Careers",
 "kind": "jobs",
 "ok": true,
-"count": 120,
+"count": 118,
 "error": ""
 },
 {
 "name": "Chronicle of Higher Education",
 "kind": "jobs",
 "ok": true,
-"count": 422,
+"count": 419,
 "error": ""
 },
 {
 "name": "EU Funding & Tenders Portal",
 "kind": "funding",
 "ok": true,
-"count": 462,
+"count": 461,
 "error": ""
 },
 {
@@ -129,90 +129,6 @@
 }
 ],
 "jobs": [
-{
-"deadline": "2026-12-29",
-"country": "Not stated",
-"institution": "East Carolina University",
-"title": "Assistant Professor",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Assistant ProfessorAssistant Professor",
-"url": "https://jobs.chronicle.com/job/38058641/assistant-professor/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-30",
-"country": "United States",
-"institution": "Lewis & Clark College",
-"title": "Assistant Professor of Art Therapy (tenure track",
-"field": "Arts & humanities",
-"type": "Tenure track",
-"detail": "Lewis & Clark Graduate School of Education and Counseling At Lewis & Clark Graduate School of Education and Counseling, our mission-driven programs...",
-"url": "https://jobs.chronicle.com/job/38058414/assistant-professor-of-art-therapy-tenure-track/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
-},
-{
-"deadline": "2026-12-30",
-"country": "United States",
-"institution": "University of Montevallo",
-"title": "Assistant Professor of History - Tenure Track",
-"field": "Arts & humanities",
-"type": "Tenure track",
-"detail": "The Dept. of Behavioral and Social Sciences at the University of Montevallo invites applications for a full-time tenure-track Asst Professor, History.",
-"url": "https://jobs.chronicle.com/job/38058656/assistant-professor-of-history-tenure-track/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-31. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
-},
-{
-"deadline": "2026-12-30",
-"country": "United States",
-"institution": "University of Montevallo",
-"title": "Assistant Professor of Psychology - Tenure Track",
-"field": "Social sciences",
-"type": "Tenure track",
-"detail": "The University of Montevallo invites applications for a full-time tenure-track Assistant Professor of Psychology, beginning Fall 2027.",
-"url": "https://jobs.chronicle.com/job/38058657/assistant-professor-of-psychology-tenure-track/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-31. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
-},
-{
-"deadline": "2026-12-30",
-"country": "United States",
-"institution": "Seattle University College of Nursing and Health Sciences",
-"title": "Open Rank Tenure Track",
-"field": "Other / not stated",
-"type": "Tenure track",
-"detail": "Position Summary Seattle University invites applications for a 9-month, tenure-track faculty position (open rank) in the Department of Kinesiology,...",
-"url": "https://jobs.chronicle.com/job/38058647/open-rank-tenure-track/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-30. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-30",
-"country": "Lebanon",
-"institution": "Lebanese American University",
-"title": "Tenure-Track Faculty Position in Economics",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "Department of Economics",
-"url": "https://econjobmarket.org/positions/12675",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-21.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
 {
 "deadline": "2026-12-31",
 "country": "Spain",
@@ -690,6 +606,20 @@
 "seen": "2026-12-10"
 },
 {
+"deadline": "2027-01-03",
+"country": "United Kingdom",
+"institution": "University of Cambridge",
+"title": "University Assistant Professor",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Institute of Criminology. Location: Cambridge",
+"url": "https://www.jobs.ac.uk/job/DUB947/university-assistant-professor",
+"source": "jobs.ac.uk",
+"note": "Collected automatically, not checked by hand.",
+"feed": "jobs.ac.uk",
+"seen": "2026-12-30"
+},
+{
 "deadline": "2027-01-04",
 "country": "Portugal",
 "institution": "University of Lisbon",
@@ -856,6 +786,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-03.",
 "feed": "Swedish university vacancy feeds",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-06",
+"country": "United States",
+"institution": "University of St. Thomas (MN)",
+"title": "Tenure Track, Assistant Professor of Nursing",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "OVERVIEW The Susan S. Morrison School of Nursing (SON) in the Morrison Family College of Health at the University of St. Thomas invites applicants ...",
+"url": "https://jobs.chronicle.com/job/38062733/tenure-track-assistant-professor-of-nursing/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-06. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-28"
 },
 {
 "deadline": "2027-01-06",
@@ -2538,20 +2482,6 @@
 "seen": "2026-12-10"
 },
 {
-"deadline": "2027-01-30",
-"country": "United Kingdom",
-"institution": "University of Cambridge",
-"title": "University Assistant Professor",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Faculty of Economics",
-"url": "https://econjobmarket.org/positions/13147",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-25.",
-"feed": "EconJobMarket",
-"seen": "2026-12-26"
-},
-{
 "deadline": "2027-01-31",
 "country": "United States",
 "institution": "University of Maryland",
@@ -3912,20 +3842,6 @@
 {
 "deadline": "2027-02-08",
 "country": "United States",
-"institution": "Loyola University Chicago",
-"title": "Psychology, Assistant Professor of Clinical Psychology, Tenure Track",
-"field": "Medicine & health",
-"type": "Tenure track",
-"detail": "Position Details Position Details Job Title Psychology, Assistant Professor of Clinical Psychology, Tenure Track Position Title Psychology,",
-"url": "https://jobs.chronicle.com/job/38060206/psychology-assistant-professor-of-clinical-psychology-tenure-track/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-30. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-02-08",
-"country": "United States",
 "institution": "Indiana University Bloomington",
 "title": "Public Management, Tenure Track Faculty Position",
 "field": "Economics & business",
@@ -4930,6 +4846,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-17"
+},
+{
+"deadline": "2027-02-15",
+"country": "United States",
+"institution": "University of Texas at San Antonio",
+"title": "Assistant Professor (Space Systems",
+"field": "Engineering",
+"type": "Not stated",
+"detail": "Assistant Professor (Space Systems & Astronautics), Department of Mechanical, Aerospace, and Industrial Engineering, Klesse College of",
+"url": "https://jobs.chronicle.com/job/38080331/assistant-professor-space-systems/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-17. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-28"
 },
 {
 "deadline": "2027-02-15",
@@ -6221,20 +6151,6 @@
 },
 {
 "deadline": "2027-02-24",
-"country": "United States",
-"institution": "Indiana University Bloomington",
-"title": "Tenure-Track Assistant Professor Faculty Position in RNA Biology",
-"field": "Life sciences",
-"type": "Tenure track",
-"detail": "Posting Details Position Details Title Tenure-Track Assistant Professor Faculty Position in RNA Biology Appointment Status Tenure Track",
-"url": "https://jobs.chronicle.com/job/38045652/tenure-track-assistant-professor-faculty-position-in-rna-biology/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-30. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
-},
-{
-"deadline": "2027-02-24",
 "country": "Hong Kong",
 "institution": "University of Hong Kong",
 "title": "Tenure-Track Clinical Assistant Professor",
@@ -6330,6 +6246,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-28. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-29"
+},
+{
+"deadline": "2027-02-26",
+"country": "United States",
+"institution": "Governors State University",
+"title": "Assistant Professor of Film (Tenure Track)",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Description Governors State University (University Park, IL)",
+"url": "https://jobs.chronicle.com/job/38078576/assistant-professor-of-film-tenure-track-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-15. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-28"
 },
 {
 "deadline": "2027-02-26",
@@ -6446,6 +6376,20 @@
 {
 "deadline": "2027-02-27",
 "country": "United States",
+"institution": "University of Utah",
+"title": "Assistant Professor in the Tenure Track",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "Assistant Professor in the Tenure Track Details The Department of Human Genetics at the University of Utah is continuing a multi-year",
+"url": "https://jobs.chronicle.com/job/38083733/assistant-professor-in-the-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-30"
+},
+{
+"deadline": "2027-02-27",
+"country": "United States",
 "institution": "Northern State University",
 "title": "Assistant Professor of Economics",
 "field": "Economics & business",
@@ -6470,6 +6414,34 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-29. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-29"
+},
+{
+"deadline": "2027-02-27",
+"country": "United States",
+"institution": "University at Buffalo",
+"title": "Assistant Professor; Department of Neurosurgery",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Assistant Professor; Department of Neurosurgery Position Information Position Title: Assistant Professor; Department of Neurosurgery",
+"url": "https://jobs.chronicle.com/job/38083665/assistant-professor-department-of-neurosurgery/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-30"
+},
+{
+"deadline": "2027-02-27",
+"country": "United States",
+"institution": "College of Southern Nevada",
+"title": "Instructor, Chemistry - Tenure Track - Fall 2027",
+"field": "Chemistry",
+"type": "Tenure track",
+"detail": "Instructor, Chemistry - Tenure Track - Fall 2027 Job Description About the College of Southern Nevada Founded in 1971 and situated in the",
+"url": "https://jobs.chronicle.com/job/38083741/instructor-chemistry-tenure-track-fall-2027/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-30"
 },
 {
 "deadline": "2027-02-27",
@@ -8181,20 +8153,6 @@
 },
 {
 "deadline": "See advert",
-"country": "China",
-"institution": "The Chinese Institute for Brain Research,Beijing",
-"title": "Principal Investigators in Neuroscience",
-"field": "Life sciences",
-"type": "Not stated",
-"detail": "The Chinese Institute for Brain Research (CIBR), is excited to announce openings for faculty positions at all levels, including Research Fellows.",
-"url": "https://jobs.sciencecareers.org/job/680462/principal-investigators-in-neuroscience/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-30.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
 "country": "Switzerland",
 "institution": "ETH Zurich",
 "title": "Professor / Assistant Professor (Tenure Track) of Sustainable Materials Technology",
@@ -8498,20 +8456,6 @@
 "url": "https://jobs.sciencecareers.org/job/680813/tenure-track-faculty-positions-in-school-of-physical-science-and-technology-/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-10-20.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "University of Texas at Austin",
-"title": "Tenure/Tenure Track Assistant or Associate Professor",
-"field": "Other / not stated",
-"type": "Tenure track",
-"detail": "Tenure/Tenure Track Assistant or Associate Professor",
-"url": "https://jobs.sciencecareers.org/job/681043/tenure-tenure-track-assistant-or-associate-professor/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-30.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -13411,20 +13355,6 @@
 "fit": "Not rated",
 "why": "HORIZON-JU-SNS-2027-STREAM-D-03. HORIZON-JU-SNS-2027",
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-03",
-"source": "EU Funding & Tenders Portal",
-"region": "eu",
-"note": "Collected automatically, not checked by hand. Opens 2027-01-14.",
-"feed": "EU Funding & Tenders Portal",
-"seen": "2026-12-18"
-},
-{
-"funder": "EU – HORIZON",
-"title": "Optical Connectivity for Massive AI",
-"deadline": "2027-04-15",
-"type": "HORIZON JU Research and Innovation Actions",
-"fit": "Not rated",
-"why": "HORIZON-JU-SNS-2027-STREAM-B-06. HORIZON-JU-SNS-2027",
-"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
 "source": "EU Funding & Tenders Portal",
 "region": "eu",
 "note": "Collected automatically, not checked by hand. Opens 2027-01-14.",
