@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:56:41Z",
+"updated": "2026-12-31T12:25:18Z",
 "sources": [
 {
 "name": "EURAXESS",
@@ -33,21 +33,21 @@
 "name": "EconJobMarket",
 "kind": "jobs",
 "ok": true,
-"count": 59,
+"count": 52,
 "error": ""
 },
 {
 "name": "Science Careers",
 "kind": "jobs",
 "ok": true,
-"count": 118,
+"count": 117,
 "error": ""
 },
 {
 "name": "Chronicle of Higher Education",
 "kind": "jobs",
 "ok": true,
-"count": 419,
+"count": 420,
 "error": ""
 },
 {
@@ -145,48 +145,6 @@
 },
 {
 "deadline": "2026-12-31",
-"country": "Luxembourg",
-"institution": "University of Luxembourg",
-"title": "Assistant Professor in Finance",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Faculty of Law, Economics and Finance",
-"url": "https://econjobmarket.org/positions/13081",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-27.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-31",
-"country": "United States",
-"institution": "University of Michigan",
-"title": "Assistant Professor of Economics - Any Field",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "Department of Economics",
-"url": "https://econjobmarket.org/positions/12669",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-28.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-31",
-"country": "United States",
-"institution": "Columbia University",
-"title": "Assistant Professor/Associate Professor (tenure-track)",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "Economics",
-"url": "https://econjobmarket.org/positions/12750",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-02.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-31",
 "country": "Canada",
 "institution": "Simon Fraser University",
 "title": "Assistant/Associate Professor",
@@ -196,48 +154,6 @@
 "url": "https://econjobmarket.org/positions/12554",
 "source": "EconJobMarket",
 "note": "Collected automatically, not checked by hand. Posted 2026-08-18.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-31",
-"country": "India",
-"institution": "Shiv Nadar University Chennai",
-"title": "Faculty Recruitment | Center for Economic Analysis and Applied Data Science",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Center for Economic Analysis and Applied Data Science",
-"url": "https://econjobmarket.org/positions/13010",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-12.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-31",
-"country": "Belgium",
-"institution": "Université Libre de Bruxelles",
-"title": "Full-Time Academic Position in Machine Learning, Data Analytics & AI",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "Solvay Brussels School Economics and Management",
-"url": "https://econjobmarket.org/positions/13079",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-27.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-31",
-"country": "Israel",
-"institution": "Ben-Gurion University of the Negev",
-"title": "Open-rank Tenure-Track position in Economics",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "Department of Economics",
-"url": "https://econjobmarket.org/positions/12668",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-09-22.",
 "feed": "EconJobMarket",
 "seen": "2026-12-10"
 },
@@ -294,20 +210,6 @@
 "url": "https://econjobmarket.org/positions/12995",
 "source": "EconJobMarket",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-07.",
-"feed": "EconJobMarket",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2026-12-31",
-"country": "China",
-"institution": "New York University Shanghai",
-"title": "Tenured/Tenure-Track Position in Economics",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "Various departments",
-"url": "https://econjobmarket.org/positions/13073",
-"source": "EconJobMarket",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-01.",
 "feed": "EconJobMarket",
 "seen": "2026-12-10"
 },
@@ -2414,20 +2316,6 @@
 {
 "deadline": "2027-01-30",
 "country": "United States",
-"institution": "San Diego State University, School of Public Affairs",
-"title": "Assistant Professor in Criminal Justice",
-"field": "Other / not stated",
-"type": "Tenure track",
-"detail": "The San Diego State University School of Public Affairs seeks to hire a tenure-track Assistant Professor with expertise in Criminal Justice. The po...",
-"url": "https://jobs.chronicle.com/job/38071808/assistant-professor-in-criminal-justice/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-01. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-30",
-"country": "United States",
 "institution": "Delta State University",
 "title": "Assistant Professor of English",
 "field": "Arts & humanities",
@@ -4358,6 +4246,20 @@
 "seen": "2026-12-25"
 },
 {
+"deadline": "2027-02-12",
+"country": "United States",
+"institution": "St. Catherine University",
+"title": "Assistant Professor of Chemistry",
+"field": "Chemistry",
+"type": "Not stated",
+"detail": "Assistant Professor of Chemistry Division: Academic Affairs Department/Office: Chemistry Advertisement: The Chemistry Department at St.",
+"url": "https://jobs.chronicle.com/job/38078238/assistant-professor-of-chemistry/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-14. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-31"
+},
+{
 "deadline": "2027-02-13",
 "country": "United States",
 "institution": "Miami University (Ohio)",
@@ -5028,6 +4930,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-17. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-18"
+},
+{
+"deadline": "2027-02-16",
+"country": "United States",
+"institution": "Auburn University",
+"title": "Assistant Professor of Architecture, Tenure Track",
+"field": "Arts & humanities",
+"type": "Tenure track",
+"detail": "Job Description Overview The School of Architecture, Planning and Landscape Architecture (APLA) at Auburn University, a comprehensive land-grant",
+"url": "https://jobs.chronicle.com/job/38050858/assistant-professor-of-architecture-tenure-track/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-12. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-31"
 },
 {
 "deadline": "2027-02-16",
@@ -5926,20 +5842,6 @@
 "seen": "2026-12-25"
 },
 {
-"deadline": "2027-02-23",
-"country": "United States",
-"institution": "University of Minnesota",
-"title": "Visiting Assistant Professor",
-"field": "Social sciences",
-"type": "Fixed term",
-"detail": "About the Job University of Minnesota Law School Visiting Assistant Professorship Program Visiting Assistant Professor, 9403V Visiting",
-"url": "https://jobs.chronicle.com/job/38046611/visiting-assistant-professor/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-01. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
-},
-{
 "deadline": "2027-02-24",
 "country": "United States",
 "institution": "University of Maryland, Baltimore",
@@ -6022,34 +5924,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-10-28. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-25"
-},
-{
-"deadline": "2027-02-24",
-"country": "United States",
-"institution": "Slippery Rock University",
-"title": "Construction Management | Assistant Professor Tenure Track Fall 2027| I02579",
-"field": "Economics & business",
-"type": "Tenure track",
-"detail": "Posting Details Position Details Posting Number I02579 Classification Title Assistant Professor Working Title Construction Management |",
-"url": "https://jobs.chronicle.com/job/38045783/construction-management-assistant-professor-tenure-track-fall-2027-i02579/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-01. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-26"
-},
-{
-"deadline": "2027-02-24",
-"country": "United States",
-"institution": "Slippery Rock University",
-"title": "Electrical Engineering | Assistant Professor Tenure Track Fall 2027| I02573",
-"field": "Engineering",
-"type": "Tenure track",
-"detail": "Posting Details Position Details Posting Number I02573 Classification Title Assistant Professor Working Title Electrical Engineering |",
-"url": "https://jobs.chronicle.com/job/38045708/electrical-engineering-assistant-professor-tenure-track-fall-2027-i02573/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-01. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-26"
 },
 {
 "deadline": "2027-02-24",
@@ -6540,6 +6414,34 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-08-10.",
 "feed": "EconJobMarket",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-03-01",
+"country": "United States",
+"institution": "Pellissippi State Community College",
+"title": "Civil Engineering Technology 9/10 Month Tenure Track Faculty (Fall 2027)",
+"field": "Engineering",
+"type": "Tenure track",
+"detail": "Title: Civil Engineering Technology 9/10 Month Tenure Track Faculty (Fall 2027) Number of Positions: 1 School: School of Technology, Engineering",
+"url": "https://jobs.chronicle.com/job/38083772/civil-engineering-technology-9-10-month-tenure-track-faculty-fall-2027-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-31"
+},
+{
+"deadline": "2027-03-01",
+"country": "United States",
+"institution": "Pellissippi State Community College",
+"title": "Welding 9/10 Month Tenure Track Faculty (Fall 2027)",
+"field": "Engineering",
+"type": "Tenure track",
+"detail": "Title: Welding 9/10 Month Tenure Track Faculty (Fall 2027) Number of Positions: 1 School: School of Technology, Engineering and Mathematics",
+"url": "https://jobs.chronicle.com/job/38083771/welding-9-10-month-tenure-track-faculty-fall-2027-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-30. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-31"
 },
 {
 "deadline": "2027-03-07",
@@ -7672,20 +7574,6 @@
 "url": "https://jobs.sciencecareers.org/job/681462/empire-innovation-program-faculty-position-biochemistry-and-molecular-biology/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-02.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "Institute for Cancer Research",
-"title": "Faculty -Cancer Epigenetics Institute and Nuclear Dynamics and Cancer Program",
-"field": "Other / not stated",
-"type": "Tenure track",
-"detail": "The Fox Chase Cancer Center invites applicants for tenure-track faculty positions at the level of assistant professor and associate professor",
-"url": "https://jobs.sciencecareers.org/job/680492/faculty-cancer-epigenetics-institute-and-nuclear-dynamics-and-cancer-program/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-10-01.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
