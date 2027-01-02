@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T12:53:37Z",
+"updated": "2027-01-02T11:33:44Z",
 "sources": [
 {
 "name": "EURAXESS",
@@ -40,14 +40,14 @@
 "name": "Science Careers",
 "kind": "jobs",
 "ok": true,
-"count": 115,
+"count": 105,
 "error": ""
 },
 {
 "name": "Chronicle of Higher Education",
 "kind": "jobs",
 "ok": true,
-"count": 417,
+"count": 416,
 "error": ""
 },
 {
@@ -88,16 +88,16 @@
 {
 "name": "NordForsk",
 "kind": "funding",
-"ok": true,
+"ok": false,
 "count": 2,
-"error": ""
+"error": "RuntimeError: site did not answer when asked for its robots.txt"
 },
 {
 "name": "Nordic Innovation",
 "kind": "funding",
-"ok": true,
+"ok": false,
 "count": 4,
-"error": ""
+"error": "RuntimeError: site did not answer when asked for its robots.txt"
 },
 {
 "name": "STINT",
@@ -129,160 +129,6 @@
 }
 ],
 "jobs": [
-{
-"deadline": "2027-01-01",
-"country": "Not stated",
-"institution": "Mercer University",
-"title": "Assistant Professor of Physics",
-"field": "Physics & astronomy",
-"type": "Not stated",
-"detail": "Assistant Professor of PhysicsAssistant Professor of Physics",
-"url": "https://jobs.chronicle.com/job/38058909/assistant-professor-of-physics/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-01",
-"country": "Not stated",
-"institution": "Mercer University",
-"title": "Assistant Professor, Biomedical Engineering",
-"field": "Engineering",
-"type": "Not stated",
-"detail": "Assistant Professor, Biomedical EngineeringAssistant Professor, Biomedical Engineering",
-"url": "https://jobs.chronicle.com/job/38058912/assistant-professor-biomedical-engineering/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-02",
-"country": "United States",
-"institution": "Kenyon College",
-"title": "Assistant Professor in Photography, tenure track",
-"field": "Arts & humanities",
-"type": "Tenure track",
-"detail": "Kenyon welcomes applications for a full-time tenure-track Assistant Professor of Photography in the Studio Art Department beginning July 2027.",
-"url": "https://jobs.chronicle.com/job/38058924/assistant-professor-in-photography-tenure-track/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
-},
-{
-"deadline": "2027-01-02",
-"country": "United States",
-"institution": "University of Washington, Department of Civil & Environmental Engineering",
-"title": "Assistant Professor in Transportation Engineering (Tenure Track)",
-"field": "Engineering",
-"type": "Tenure track",
-"detail": "The University of WA (Seattle Campus) is hiring an Assistant Professor in Transportation Engineering (Tenure Track)",
-"url": "https://jobs.chronicle.com/job/38059450/assistant-professor-in-transportation-engineering-tenure-track-/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-02",
-"country": "United States",
-"institution": "University of Oregon",
-"title": "Assistant Professor of Accounting",
-"field": "Economics & business",
-"type": "Not stated",
-"detail": "Assistant Professor of Accounting Department: Lundquist College of Business, School of Accounting Rank: Assistant Professor Annual Basis: 9",
-"url": "https://jobs.chronicle.com/job/38060005/assistant-professor-of-accounting/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-02",
-"country": "United States",
-"institution": "California State University, Fullerton",
-"title": "Assistant Professor of Journalism",
-"field": "Social sciences",
-"type": "Not stated",
-"detail": "Assistant Professor of Journalism Department of Communications College of Communications Assistant Professor of Journalism Fall 2027 The",
-"url": "https://jobs.chronicle.com/job/38060043/assistant-professor-of-journalism/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-02",
-"country": "United States",
-"institution": "California State University, Fullerton",
-"title": "Assistant Professor of Public Relations",
-"field": "Social sciences",
-"type": "Not stated",
-"detail": "Assistant Professor of Public Relations Department of Communications College of Communications Assistant Professor of Public RelationsFall 2027",
-"url": "https://jobs.chronicle.com/job/38060041/assistant-professor-of-public-relations/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-25"
-},
-{
-"deadline": "2027-01-02",
-"country": "Not stated",
-"institution": "Wilberforce University",
-"title": "Assistant Professor of Rehabilitation Counseling",
-"field": "Earth & environment",
-"type": "Not stated",
-"detail": "The assistant professor will provide academic guidance, supervise students in their practicum and internship environments, and conduct site visits.",
-"url": "https://jobs.chronicle.com/job/38059095/assistant-professor-of-rehabilitation-counseling/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-27"
-},
-{
-"deadline": "2027-01-02",
-"country": "United States",
-"institution": "University of North Dakota",
-"title": "Assistant Professor, Tenure Track, Chemistry",
-"field": "Chemistry",
-"type": "Tenure track",
-"detail": "The Department of Chemistry at the University of North Dakota invites applications for a 9-month, tenure-track Assistant Professor.",
-"url": "https://jobs.chronicle.com/job/38059118/assistant-professor-tenure-track-chemistry/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-02",
-"country": "United States",
-"institution": "Ramapo College of NJ",
-"title": "Ramapo College of New Jersey - Tenure Track Faculty Openings for 2027/2028 Academic Year",
-"field": "Arts & humanities",
-"type": "Tenure track",
-"detail": "Tenure-track Faculty Positions beginning Fall 2027 at Ramapo College of New Jersey, a premier public liberal arts institution.",
-"url": "https://jobs.chronicle.com/job/38059249/ramapo-college-of-new-jersey-tenure-track-faculty-openings-for-2027-2028-academic-year/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-27"
-},
-{
-"deadline": "2027-01-02",
-"country": "United States",
-"institution": "Bentley University",
-"title": "Tenure Track Assistant Professor, Experience Design",
-"field": "Arts & humanities",
-"type": "Tenure track",
-"detail": "Position Title: Tenure Track Assistant Professor, Experience Design Req ID: R0006447 Time Type: Full time Location: Waltham, MA Description: Job",
-"url": "https://jobs.chronicle.com/job/38059520/tenure-track-assistant-professor-experience-design/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-03. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
 {
 "deadline": "2027-01-03",
 "country": "United States",
@@ -422,6 +268,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-04. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-25"
+},
+{
+"deadline": "2027-01-05",
+"country": "United States",
+"institution": "Eastern Kentucky University",
+"title": "Assistant Professor of Biomedical Sciences",
+"field": "Other / not stated",
+"type": "Not stated",
+"detail": "Assistant Professor of Biomedical Sciences Eastern Kentucky University Title: Assistant Professor of Biomedical Sciences Position Type:",
+"url": "https://jobs.chronicle.com/job/38062693/assistant-professor-of-biomedical-sciences/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-06. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
 },
 {
 "deadline": "2027-01-05",
@@ -870,6 +730,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-11-12. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-12",
+"country": "United States",
+"institution": "University of Delaware",
+"title": "Assistant Professor (Tenure Track), Department of Biological Sciences",
+"field": "Life sciences",
+"type": "Tenure track",
+"detail": "University of Delaware Equal Employment Opportunity Statement The University of Delaware is an Equal Opportunity Employer which encourages",
+"url": "https://jobs.chronicle.com/job/38065620/assistant-professor-tenure-track-department-of-biological-sciences/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-13. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
 },
 {
 "deadline": "2027-01-12",
@@ -1500,6 +1374,20 @@
 "note": "Collected automatically, not checked by hand.",
 "feed": "jobs.ac.uk",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-01-20",
+"country": "United States",
+"institution": "Rochester Instistute of Technology",
+"title": "Assistant Professor of Sustainability",
+"field": "Earth & environment",
+"type": "Tenure track",
+"detail": "Tenure Track opening for Assistant Professor of Sustainability at Rochester Institute of Technology (Rochester, NY)",
+"url": "https://jobs.chronicle.com/job/38069067/assistant-professor-of-sustainability/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-20. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-01-20",
@@ -2441,20 +2329,6 @@
 },
 {
 "deadline": "2027-01-31",
-"country": "United States",
-"institution": "University of North Florida",
-"title": "Tenure-track Assistant Professor of Molecular and Cell Biology and/or Biotechnology",
-"field": "Life sciences",
-"type": "Tenure track",
-"detail": "The Department of Biology invites applications for a tenure-track assistant professor position in molecular and cell biology and/or biotechnology.",
-"url": "https://jobs.chronicle.com/job/38072225/tenure-track-assistant-professor-of-molecular-and-cell-biology-and-or-biotechnology/",
-"source": "Chronicle of Higher Education",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-01. Deadline is the advert's listed end date.",
-"feed": "Chronicle of Higher Education",
-"seen": "2026-12-10"
-},
-{
-"deadline": "2027-01-31",
 "country": "Australia",
 "institution": "University of New South Wales (UNSW), Sydney",
 "title": "Tenure-track faculty in Finance, UNSW Business School",
@@ -2606,6 +2480,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-03. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-01",
+"country": "United States",
+"institution": "University at Buffalo",
+"title": "Tenured and Tenure-Track Nursing Faculty, School of Nursing",
+"field": "Medicine & health",
+"type": "Tenure track",
+"detail": "Tenured and Tenure-Track Nursing Faculty, School of Nursing Position Information Position Title: Tenured and Tenure-Track Nursing Faculty,",
+"url": "https://jobs.chronicle.com/job/38073506/tenured-and-tenure-track-nursing-faculty-school-of-nursing/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-03. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
 },
 {
 "deadline": "2027-02-02",
@@ -3183,6 +3071,20 @@
 },
 {
 "deadline": "2027-02-08",
+"country": "United States",
+"institution": "Appalachian State University",
+"title": "Assistant Professor of Critical Minerals and Environmental Geochemistry",
+"field": "Earth & environment",
+"type": "Tenure track",
+"detail": "Assistant Professor of Critical Minerals and Environmental Geochemistry Tenure Status: Tenure Track Department: Geological and Environmental",
+"url": "https://jobs.chronicle.com/job/38076427/assistant-professor-of-critical-minerals-and-environmental-geochemistry/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
+},
+{
+"deadline": "2027-02-08",
 "country": "Not stated",
 "institution": "Boston University",
 "title": "Assistant Professor of International History",
@@ -3222,6 +3124,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-10-05. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-10"
+},
+{
+"deadline": "2027-02-08",
+"country": "United States",
+"institution": "Appalachian State University",
+"title": "Assistant Professor of Psychology (Developmental Psychology)",
+"field": "Social sciences",
+"type": "Tenure track",
+"detail": "Assistant Professor of Psychology (Developmental Psychology) Tenure Status: Tenure Track Department: Psychology - 250800 Minimum",
+"url": "https://jobs.chronicle.com/job/38076408/assistant-professor-of-psychology-developmental-psychology-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-10. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
 },
 {
 "deadline": "2027-02-08",
@@ -4542,6 +4458,20 @@
 {
 "deadline": "2027-02-14",
 "country": "United States",
+"institution": "Emerson College",
+"title": "Open Rank (Term or Tenure-Track/Tenured) | On-Camera Acting and Scene Study",
+"field": "Other / not stated",
+"type": "Tenure track",
+"detail": "Open Rank (Term or Tenure-Track/Tenured) | On-Camera Acting and Scene Study Join our community and experience Emerson College! The Department",
+"url": "https://jobs.chronicle.com/job/38079451/open-rank-term-or-tenure-track-tenured-on-camera-acting-and-scene-study/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
+},
+{
+"deadline": "2027-02-14",
+"country": "United States",
 "institution": "University of North Carolina Wilmington",
 "title": "Open Rank Tenure Track, School of Nursing",
 "field": "Medicine & health",
@@ -4664,6 +4594,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-24"
+},
+{
+"deadline": "2027-02-15",
+"country": "United States",
+"institution": "SUNY Geneseo School of Business",
+"title": "Assistant Professor of Financial Planning",
+"field": "Economics & business",
+"type": "Tenure track",
+"detail": "Tenure-track Assistant Professor in Financial Planning to support the MS in Financial Planning and Wealth Management and BS in Finance programs.",
+"url": "https://jobs.chronicle.com/job/38079312/assistant-professor-of-financial-planning/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-16. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2026-12-25"
 },
 {
 "deadline": "2027-02-15",
@@ -4818,6 +4762,20 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-10-12. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2026-12-31"
+},
+{
+"deadline": "2027-02-16",
+"country": "United States",
+"institution": "California State University, Monterey Bay",
+"title": "Assistant Professor of Computer Science",
+"field": "Computer science & AI",
+"type": "Tenure track",
+"detail": "Cal State Monterey Bay invites applications for a tenure-track Assistant Professor position in Computer Science. Undergrad and grad level teaching",
+"url": "https://jobs.chronicle.com/job/38080456/assistant-professor-of-computer-science/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-18. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
 },
 {
 "deadline": "2027-02-16",
@@ -6125,6 +6083,20 @@
 "deadline": "2027-02-27",
 "country": "United States",
 "institution": "University of Utah",
+"title": "Assistant Professor for Chemistry",
+"field": "Chemistry",
+"type": "Tenure track",
+"detail": "Assistant Professor for Chemistry Details CHEMISTRY, UNIVERSITY OF UTAH Tenure-Track Faculty Position in Experimental Inorganic, Analytical,",
+"url": "https://jobs.chronicle.com/job/38083732/assistant-professor-for-chemistry/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-12-29. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
+},
+{
+"deadline": "2027-02-27",
+"country": "United States",
+"institution": "University of Utah",
 "title": "Assistant Professor in the Tenure Track",
 "field": "Life sciences",
 "type": "Tenure track",
@@ -6358,6 +6330,48 @@
 "note": "Collected automatically, not checked by hand. Posted 2027-01-01. Deadline is the advert's listed end date.",
 "feed": "Chronicle of Higher Education",
 "seen": "2027-01-01"
+},
+{
+"deadline": "2027-03-03",
+"country": "United States",
+"institution": "Washburn University",
+"title": "Assistant Professor (Molecular Biology)",
+"field": "Life sciences",
+"type": "Not stated",
+"detail": "Position Title: Assistant Professor (Molecular Biology) Department: Biology Campus Location: Washburn University Position Summary: Washburn",
+"url": "https://jobs.chronicle.com/job/38048280/assistant-professor-molecular-biology-/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-05. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
+},
+{
+"deadline": "2027-03-03",
+"country": "United States",
+"institution": "Ball State University",
+"title": "Assistant Professor of Economics",
+"field": "Economics & business",
+"type": "Not stated",
+"detail": "Position Title: Assistant Professor of Economics Compensation: $90,000-$110,000 Department: Economics Start Date: 08/01/2027 About this",
+"url": "https://jobs.chronicle.com/job/38065646/assistant-professor-of-economics/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-11-12. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
+},
+{
+"deadline": "2027-03-03",
+"country": "United States",
+"institution": "Xavier University",
+"title": "Assistant Professor, Psychology",
+"field": "Social sciences",
+"type": "Not stated",
+"detail": "Current Xavier University employees must apply to the internal career site by logging into Workday Assistant Professor, Psychology ‌ The <a",
+"url": "https://jobs.chronicle.com/job/38048243/assistant-professor-psychology/",
+"source": "Chronicle of Higher Education",
+"note": "Collected automatically, not checked by hand. Posted 2026-10-05. Deadline is the advert's listed end date.",
+"feed": "Chronicle of Higher Education",
+"seen": "2027-01-02"
 },
 {
 "deadline": "2027-03-07",
@@ -6697,20 +6711,6 @@
 },
 {
 "deadline": "See advert",
-"country": "Canada",
-"institution": "School of Molecular Life Sciences, University of Victoria",
-"title": "Assistant Professor",
-"field": "Life sciences",
-"type": "Tenure track",
-"detail": "Tenure-track Assistant Professor position in the School of Molecular Life Sciences at the University of Victoria.",
-"url": "https://jobs.sciencecareers.org/job/681094/assistant-professor/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
 "country": "United States",
 "institution": "UNC Charlotte",
 "title": "Assistant Professor",
@@ -6824,20 +6824,6 @@
 {
 "deadline": "See advert",
 "country": "United States",
-"institution": "University of Delaware",
-"title": "Assistant Professor (Tenure Track), Department of Biological Sciences",
-"field": "Life sciences",
-"type": "Tenure track",
-"detail": "The University of Delaware is an Equal Opportunity Employer which encourages applications from Minority Group Members, Women, Individuals",
-"url": "https://jobs.sciencecareers.org/job/681465/assistant-professor-tenure-track-department-of-biological-sciences/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-02.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
 "institution": "Northwestern University Feinberg School of Medicine",
 "title": "Assistant Professor (Tenure Track), Department of Microbiology-Immunology",
 "field": "Life sciences",
@@ -6916,20 +6902,6 @@
 "url": "https://jobs.sciencecareers.org/job/681543/assistant-professor-air-quality-and-climate-canada-impact-emerging-leaders-award-/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-08.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "Canada",
-"institution": "The Donnelly Centre for Cellular and Biomolecular Research, University of Toronto",
-"title": "Assistant Professor - Genotype-to-Phenotype Biology (Canada Impact+ Emerging Leaders Award)",
-"field": "Life sciences",
-"type": "Not stated",
-"detail": "University of Toronto, St. George Campus invite applications for a full-time tenure stream position to advance transformational research projects",
-"url": "https://jobs.sciencecareers.org/job/681087/assistant-professor-genotype-to-phenotype-biology-canada-impact-emerging-leaders-award-/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -7042,20 +7014,6 @@
 "url": "https://jobs.sciencecareers.org/job/681527/assistant-professor-of-biological-sciences-tenure-track-/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-07.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "Not stated",
-"institution": "Eastern Kentucky University",
-"title": "Assistant Professor of Biomedical Sciences",
-"field": "Other / not stated",
-"type": "Not stated",
-"detail": "Assistant Professor of Biomedical Sciences Eastern Kentucky University Title: Assistant Professor of Biomedical Sciences Position Type: Ful",
-"url": "https://jobs.sciencecareers.org/job/681468/assistant-professor-of-biomedical-sciences/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-03.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -7184,20 +7142,6 @@
 "note": "Collected automatically, not checked by hand. Posted 2026-12-22.",
 "feed": "Science Careers",
 "seen": "2026-12-23"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "Xavier University of Louisiana",
-"title": "Assistant Professor, Pharmacology",
-"field": "Medicine & health",
-"type": "Not stated",
-"detail": "The Division of Basic Pharmaceutical Sciences in the College of Pharmacy at Xavier University of Louisiana invites applications for two full-time tenu",
-"url": "https://jobs.sciencecareers.org/job/681082/assistant-professor-pharmacology/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
 },
 {
 "deadline": "See advert",
@@ -7341,20 +7285,6 @@
 },
 {
 "deadline": "See advert",
-"country": "United States",
-"institution": "Oregon Health & Science University, Vaccine & Gene Therapy Institute",
-"title": "Associate Professor to Professor - Human Translational Infectious Disease and Immunology",
-"field": "Medicine & health",
-"type": "Not stated",
-"detail": "The Vaccine & Gene Therapy Institute (VGTI) at Oregon Health & Science University (OHSU) invites applications for a faculty position at the rank of...",
-"url": "https://jobs.sciencecareers.org/job/681092/associate-professor-to-professor-human-translational-infectious-disease-and-immunology/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
 "country": "Singapore",
 "institution": "Lee Kong Chian School of Medicine",
 "title": "Associate/Assistant Professor of Microbiome",
@@ -7462,20 +7392,6 @@
 "url": "https://jobs.sciencecareers.org/job/681530/chair-professor-professor-associate-professor-assistant-professor/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-10.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "SUNY Upstate Medical University",
-"title": "Empire Innovation Program Faculty Position, Biochemistry and Molecular Biology",
-"field": "Life sciences",
-"type": "Tenure track",
-"detail": "Upstate Medical University seeks a tenure-track faculty in Biochemistry & Molecular Biology department as a SUNY Empire Innovation Program Scholar",
-"url": "https://jobs.sciencecareers.org/job/681462/empire-innovation-program-faculty-position-biochemistry-and-molecular-biology/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-02.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -7672,20 +7588,6 @@
 "url": "https://jobs.sciencecareers.org/job/681494/faculty-professor-associate-full-time/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-12-04.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "CHIP at Boston Children's Hospital",
-"title": "Full-time Instructor or Assistant Professor",
-"field": "Computer science & AI",
-"type": "Not stated",
-"detail": "Faculty Position in Clinical Informatics and Real-World Implementation of Artificial Intelligence Full-time Instructor or Assistant Professor The C...",
-"url": "https://jobs.sciencecareers.org/job/681079/full-time-instructor-or-assistant-professor/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
@@ -8176,34 +8078,6 @@
 "url": "https://jobs.sciencecareers.org/job/681382/tenure-track-investigators-/",
 "source": "Science Careers",
 "note": "Collected automatically, not checked by hand. Posted 2026-11-25.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "United States",
-"institution": "Harvard Quantum Initiative",
-"title": "Tenure-Track Professor in Quantum Science and Engineering",
-"field": "Engineering",
-"type": "Tenure track",
-"detail": "The successful candidate will hold an academic appointment in either the Department of Chemistry and Chemical Biology or the Department of Physics.",
-"url": "https://jobs.sciencecareers.org/job/681070/tenure-track-professor-in-quantum-science-and-engineering/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-11-02.",
-"feed": "Science Careers",
-"seen": "2026-12-10"
-},
-{
-"deadline": "See advert",
-"country": "Hong Kong",
-"institution": "The University of Hong Kong",
-"title": "Tenure-Track Professoriate Positions in Chemistry (Multiple Areas)",
-"field": "Chemistry",
-"type": "Tenure track",
-"detail": "THE UNIVERSITY OF HONG KONG Tenure-Track Professoriate Positions in Chemistry (Multiple Areas) The Department of Chemistry at The University of Hon...",
-"url": "https://jobs.sciencecareers.org/job/681434/tenure-track-professoriate-positions-in-chemistry-multiple-areas-/",
-"source": "Science Careers",
-"note": "Collected automatically, not checked by hand. Posted 2026-12-02.",
 "feed": "Science Careers",
 "seen": "2026-12-10"
 },
